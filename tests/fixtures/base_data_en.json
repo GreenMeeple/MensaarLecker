@@ -1,0 +1,309 @@
+{
+  "locations": {
+    "sb": {
+      "displayName": "Mensa/Mensacafé Saarbrücken",
+      "description": "Mensa and Mensacafé Saarbrücken are in building D4.1. It´s a listed building with a lot of interesting arts. Every day you can choose until thirteen different meals."
+    },
+    "hom": {
+      "displayName": "Mensa Homburg",
+      "description": "Mensa in Homburg and Cafete are in the area of the clinic centre of Saarland University , building 74. In our Mensa the guests can choose between 4 different meals for lunchtime."
+    },
+    "musiksb": {
+      "displayName": "Cafeteria Hochschule für Musik Saar",
+      "description": "This cafeteria is in the building of Hochschule für Musik und Theater. We offer you different  meals, cake, snacks and drinks every day during semester."
+    },
+    "htwgtb": {
+      "displayName": "Cafeteria HTW Göttelborn",
+      "description": "This Cafeteria is in the building of htw saar in Göttelborn. We offer you different  meals, cake, snacks and drinks every day during semester."
+    },
+    "mensagarten": {
+      "displayName": "Mensagarden",
+      "description": "The Mensa Garden is a food truck located in the middle of the former botanical garden of the UdS. In this beautiful and quiet place, we offer daily changing pizza and pasta dishes in a beer garden atmosphere from April to October. The Mensa garden is closed in late fall and winter."
+    },
+    "htwcas": {
+      "displayName": "Mensa HTW Saar CAS",
+      "description": "The new cafeteria of htw saar is located in Building 10 on the Campus Alt-Saarbrücken.Our guests can choose between vegetarian and non-vegetarian meals. In addition, we also offer a self-service counter at noon. A salad bar,sandwiches and snacks are also available."
+    },
+    "htwcrb": {
+      "displayName": "Mensa HTW Saar CRB",
+      "description": "The cafeteria of htw saar Campus Rotenbühl can be found in building B in the basement. In the bright and friendly furnished rooms. Our guests can choose between two meals daily. In addition, we offer salad buffet where guests have variation of choice. Sandwiches, cold and hot drinks are also available. We invites you to relax on our outdoor terrace."
+    },
+    "b4r1sta": {
+      "displayName": "Café B4.r1sta",
+      "description": "Café B4.r1sta is located on the second floor of building B4.1 (Law and Business). With modern furnishing and great offers for the small hunger in between and a dish at lunchtime, the café sets a highlight in the culinary offer of the campus. Stop by!"
+    },
+    "hbk": {
+      "displayName": "University of Fine Arts Saar HBK",
+      "description": "The University of Fine Arts Saar is the only art college in Saarland"
+    }
+  },
+  "priceTiers": {
+    "s": {
+      "displayName": "Studenten"
+    },
+    "m": {
+      "displayName": "Bedienstete"
+    },
+    "g": {
+      "displayName": "Gäste"
+    }
+  },
+  "knownMeals": {},
+  "notices": {
+    "fs": {
+      "displayName": "artificial colouring",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "ks": {
+      "displayName": "preservatives",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "ao": {
+      "displayName": "antioxidants",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "gv": {
+      "displayName": "flavour enhancer",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "su": {
+      "displayName": "sulphurised",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "bl": {
+      "displayName": "blackened",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "gw": {
+      "displayName": "waxed",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "ph": {
+      "displayName": "phosphate",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "sm": {
+      "displayName": "sweetener",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "pa": {
+      "displayName": "Brazil nuts",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "me": {
+      "displayName": "lactoprotein",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "gf": {
+      "displayName": "poultry",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "swf": {
+      "displayName": "pork",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "al": {
+      "displayName": "alcohol",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "nu": {
+      "displayName": "Nuts",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "nsf": {
+      "displayName": "without pork",
+      "isAllergen": false,
+      "isNegated": true
+    },
+    "kn": {
+      "displayName": "garlic",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "ve": {
+      "displayName": "vegetarian",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "bio": {
+      "displayName": "organic food",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "ba": {
+      "displayName": "raising agent",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "nla": {
+      "displayName": "lactose-free",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "vn": {
+      "displayName": "vegan dish",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "fnf": {
+      "displayName": "fish from sustainable fishing",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "azf": {
+      "displayName": "partially finely crushed fish",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "gl": {
+      "displayName": "gluten",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "kr": {
+      "displayName": "Crustaceans (Crustaceans and shellfish)",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "ei": {
+      "displayName": "Chicken Egg",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "fi": {
+      "displayName": "Fish",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "en": {
+      "displayName": "Peanut",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "so": {
+      "displayName": "Soya",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "la": {
+      "displayName": "Milk and lactose",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "lab": {
+      "displayName": "with animal LAB",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "sl": {
+      "displayName": "Celery",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "snf": {
+      "displayName": "Mustard",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "se": {
+      "displayName": "Sesame",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "sw": {
+      "displayName": "sulfur dioxide / sulfides",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "lu": {
+      "displayName": "Lupins",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "wt": {
+      "displayName": "Molluscs",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "we": {
+      "displayName": "Wheat",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "ro": {
+      "displayName": "Rye",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "ge": {
+      "displayName": "Barley",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "ha": {
+      "displayName": "Oats",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "di": {
+      "displayName": "Spelt",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "ka": {
+      "displayName": "Kamut (Khorasan wheat)",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "ma": {
+      "displayName": "Almonds",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "has": {
+      "displayName": "Hazelnuts",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "wa": {
+      "displayName": "Walnuts",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "kas": {
+      "displayName": "Cashew nuts",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "pe": {
+      "displayName": "Pecans",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "pi": {
+      "displayName": "Pistachios",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "mq": {
+      "displayName": "Macadamia nuts",
+      "isAllergen": true,
+      "isNegated": false
+    }
+  }
+}

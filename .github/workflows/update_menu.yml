@@ -2,58 +2,65 @@ name: Update Mensaar Menu
 
 on:
   schedule:
-    - cron: "0 10 * * 1-5"  # Weekdays at 10 AM UTC
+    # Weekdays at 06:00 and 10:00 UTC (breakfast + pre-lunch in CET/CEST)
+    - cron: "0 6,10 * * 1-5"
   workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-mensaar-menu
+  cancel-in-progress: true
 
 jobs:
   update:
     runs-on: ubuntu-latest
 
     steps:
-      - name: 📥 Checkout repo
-        uses: actions/checkout@v2
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
-          token: ${{ secrets.GITHUB_TOKEN }}
+          python-version: "3.12"
+          cache: pip
 
-      - name: 🛠 Set up Python
-        uses: actions/setup-python@v4
-        with:
-          python-version: "3.x"
-
-      - name: 📦 Install dependencies
+      - name: Install dependencies
         run: |
-          pip install requests selenium webdriver-manager gspread oauth2client
+          python -m pip install --upgrade pip
+          pip install requests gspread tzdata
 
-      - name: 🔐 Decode credentials.json
+      - name: Decode optional Google Sheets credentials
+        env:
+          GOOGLE_CREDENTIALS_JSON: ${{ secrets.GOOGLE_CREDENTIALS_JSON }}
         run: |
+          if [ -n "$GOOGLE_CREDENTIALS_JSON" ]; then
             echo "$GOOGLE_CREDENTIALS_JSON" | base64 -d > credentials.json
-        env:
-            GOOGLE_CREDENTIALS_JSON: ${{ secrets.GOOGLE_CREDENTIALS_JSON }}
+            echo "Google Sheets credentials configured."
+          else
+            echo "GOOGLE_CREDENTIALS_JSON not set; skipping optional Google Sheets sync."
+          fi
 
-      - name: 🚀 Run Mensaar Scraper (update Google Sheets)
+      - name: Sync live mensaar.de JSON API & archive data
+        run: python Mensaar_scraper.py
+
+      - name: Remove temporary credentials
+        if: always()
+        run: rm -f credentials.json parsed_credentials.json
+
+      - name: Generate static web app (index.html)
+        run: python generate_menu.py
+
+      - name: Commit & push updated data and site
         run: |
-          echo "🧪 Starting Mensaar_scraper..."
-          python Mensaar_scraper.py
-          echo "✅ Scraper completed."
-
-      - name: ⏳ Wait for Google Sheets update
-        run: sleep 30
-
-      - name: 🖼️ Run HTML Generator
-        run: |
-          echo "🧪 Generating index.html & menu.html"
-          python generate_menu.py
-
-      - name: 🧪 List current files
-        run: ls -la
-
-      - name: 📤 Commit & Push HTML files
-        run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.html || true
-          git status
-          git diff --cached --quiet || git commit -m "🔄 Auto-update Mensaar Menu"
-          git push
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/meta.json data/current.json data/history.json index.html
+          if git diff --cached --quiet; then
+            echo "No menu changes to commit."
+          else
+            git commit -m "🔄 Auto-update Mensaar Menu"
+            git push
+          fi

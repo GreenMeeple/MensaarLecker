@@ -1,0 +1,309 @@
+{
+  "locations": {
+    "sb": {
+      "displayName": "Mensa / Mensacafe Saarbrücken",
+      "description": "Die Mensa auf dem Campus Saarbrücken befindet sich in Gebäude D 4.1. In der denkmalgeschützten, künstlerisch sehr interessanten Mensa bieten wir Ihnen täglich die Möglichkeit, aus bis zu dreizehen verschiedenen Essen auszuwählen."
+    },
+    "hom": {
+      "displayName": "Mensa Homburg",
+      "description": "Die Mensa in Homburg und die Cafete befinden sich auf dem Gelände des Universitätsklinikums des Saarlandes, Gebäude 74.\nIn der Mensa können unsere Gäste mittags zwischen dem Komplettmenü, dem vegetarischen Menü, dem Wahlessen und dem Tellergericht wählen."
+    },
+    "musiksb": {
+      "displayName": "Cafeteria Hochschule für Musik Saar",
+      "description": "Die Cafeteria befindet sich im Gebäude der Hochschule für Musik und Theater. Hier bieten wir nur während der Vorlesungszeit täglich warme Gerichte, Kuchen, Snacks und Getränke an."
+    },
+    "htwgtb": {
+      "displayName": "Cafeteria HTW Göttelborn",
+      "description": "Die Cafeteria befindet sich im Gebäude der HTW in Göttelborn. Hier bieten wir durchgehend warme Gerichte, Kuchen, Snacks und Getränke an, sowie über die Mittagszeit ein Komplettmenü und ein vegetarisches Menü."
+    },
+    "mensagarten": {
+      "displayName": "Mensagarten",
+      "description": "Der Mensagarten ist ein Foodtruck, der sich auf dem „Französischen Platz“ der UdS befindet. An dieser schönen chill-out area bieten wir an schönen Tagen in der Zeit von Mai bis Oktober täglich wechselnde Gerichte aus dem Ofen an. Im Spätherbst und Winter ist der Mensagarten geschlossen."
+    },
+    "htwcas": {
+      "displayName": "Mensa HTW Saar CAS",
+      "description": "Die neue Mensa der htw saar befindet sich  im Gebäude 10 auf dem Campus Alt-Saarbrücken. Dort können unsere Gäste mittags neben dem Komplettmenü und dem vegetarischen Menü auch zwischen Angeboten aus der Aktions- und einer Selbstbedienungstheke wählen. Eine Salatbar steht ebenfalls zur Verfügung. Außerdem bieten wir auch belegte Brötchen, Snacks und Backwaren an."
+    },
+    "htwcrb": {
+      "displayName": "Mensa HTW Saar CRB",
+      "description": "Die Mensa am Campus Rotenbühl finden Sie im Gebäude B im Untergeschoss. In den hell und freundlich eingerichteten Räumen gibt es täglich zwei Gerichte zur Auswahl. Besonders schön ist die Außenterrasse, die ganz im Grünen gelegen, zum Entspannen einlädt."
+    },
+    "b4r1sta": {
+      "displayName": "Café B4.r1sta",
+      "description": "Café B4.r1sta befindet sich im Erdgeschoss des Gebäude B4.1 (Rechts- und Wirtschaftswissenschaften). Mit modernem Mobiliar und tollen Angeboten für den kleinen Hunger zwischendurch und einem Gericht zur Mittagszeit setzt das Café ein Highlight im Gastroangebot des Campus. Schaut vorbei!."
+    },
+    "hbk": {
+      "displayName": "Hochschule der Bildenden Künste Saar HBK",
+      "description": "Die Hochschule der Bildenden Künste Saar in Saarbrücken ist die einzige Kunsthochschule des Saarlandes"
+    }
+  },
+  "priceTiers": {
+    "s": {
+      "displayName": "Studenten"
+    },
+    "m": {
+      "displayName": "Bedienstete"
+    },
+    "g": {
+      "displayName": "Gäste"
+    }
+  },
+  "knownMeals": {},
+  "notices": {
+    "fs": {
+      "displayName": "Farbstoff",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "ks": {
+      "displayName": "Konservierungsstoff",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "ao": {
+      "displayName": "Antioxidationsmittel",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "gv": {
+      "displayName": "Geschmacksverstärker",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "su": {
+      "displayName": "geschwefelt",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "bl": {
+      "displayName": "geschwärzt",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "gw": {
+      "displayName": "gewachst",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "ph": {
+      "displayName": "Phosphat",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "sm": {
+      "displayName": "Süßungsmittel",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "pa": {
+      "displayName": "Paranüsse",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "me": {
+      "displayName": "Milcheiweiß",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "gf": {
+      "displayName": "Geflügel",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "swf": {
+      "displayName": "Schweinefleisch",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "al": {
+      "displayName": "Alkohol",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "nu": {
+      "displayName": "Schalenfrüchte (Nüsse)",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "nsf": {
+      "displayName": "ohne Schweinefleisch",
+      "isAllergen": false,
+      "isNegated": true
+    },
+    "kn": {
+      "displayName": "Knoblauch",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "ve": {
+      "displayName": "vegetarisch",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "bio": {
+      "displayName": "biologisches Esses",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "ba": {
+      "displayName": "Backtriebmittel",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "nla": {
+      "displayName": "laktosefrei",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "vn": {
+      "displayName": "vegan",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "fnf": {
+      "displayName": "Fisch aus nachhaltigem Fang",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "azf": {
+      "displayName": "aus zum Teil fein zerkleinertem Fleisch",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "gl": {
+      "displayName": "Gluten",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "kr": {
+      "displayName": "Krebstiere, Krusten- und Schalentiere",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "ei": {
+      "displayName": "Ei",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "fi": {
+      "displayName": "Fisch",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "en": {
+      "displayName": "Erdnüsse",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "so": {
+      "displayName": "Soja",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "la": {
+      "displayName": "Milch und Laktose",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "lab": {
+      "displayName": "mit tierischem LAB",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "sl": {
+      "displayName": "Sellerie",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "snf": {
+      "displayName": "Senf",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "se": {
+      "displayName": "Sesamsamen",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "sw": {
+      "displayName": "Schwefeldioxid / Sulfite",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "lu": {
+      "displayName": "Lupinen",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "wt": {
+      "displayName": "Weichtiere",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "we": {
+      "displayName": "Weizen",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "ro": {
+      "displayName": "Roggen",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "ge": {
+      "displayName": "Gerste",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "ha": {
+      "displayName": "Hafer",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "di": {
+      "displayName": "Dinkel",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "ka": {
+      "displayName": "Kamut",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "ma": {
+      "displayName": "Mandeln",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "has": {
+      "displayName": "Haselnüsse",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "wa": {
+      "displayName": "Walnüsse",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "kas": {
+      "displayName": "Kaschunüsse",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "pe": {
+      "displayName": "Pecannüsse",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "pi": {
+      "displayName": "Pistazien",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "mq": {
+      "displayName": "Macadamia-oder-Queenslandnüsse",
+      "isAllergen": true,
+      "isNegated": false
+    }
+  }
+}

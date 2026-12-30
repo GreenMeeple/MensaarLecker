@@ -1,0 +1,152 @@
+{
+  "days": [
+    {
+      "date": "2027-01-04T00:00:00.000Z",
+      "isPast": false,
+      "counters": [
+        {
+          "id": "Menü 1",
+          "displayName": "Menü 1",
+          "description": "",
+          "openingHours": {
+            "start": "1970-01-01T11:00:00.000Z",
+            "end": "1970-01-01T14:15:00.000Z"
+          },
+          "color": {
+            "r": 238,
+            "g": 238,
+            "b": 0
+          },
+          "feedback": {
+            "start": "2027-01-04T10:00:00.000Z",
+            "end": "2027-01-05T13:15:00.000Z"
+          },
+          "meals": [
+            {
+              "name": "Paniertes Seelachsfilet",
+              "notices": [
+                "ba",
+                "fnf",
+                "fi",
+                "la",
+                "snf",
+                "we"
+              ],
+              "components": [
+                {
+                  "name": "Kartoffeln in Sahnelauchsoße",
+                  "notices": [
+                    "la"
+                  ]
+                },
+                {
+                  "name": "Blattsalat",
+                  "notices": []
+                },
+                {
+                  "name": "Dressing mit Saure Sahne",
+                  "notices": [
+                    "fs",
+                    "sm",
+                    "ei",
+                    "la",
+                    "snf",
+                    "we"
+                  ]
+                },
+                {
+                  "name": "Tagesdessert",
+                  "notices": []
+                }
+              ],
+              "prices": {
+                "s": "3,60",
+                "m": "6,70",
+                "g": "9,35"
+              }
+            }
+          ]
+        },
+        {
+          "id": "Menü 2",
+          "displayName": "Menü 2",
+          "description": "",
+          "openingHours": {
+            "start": "1970-01-01T11:00:00.000Z",
+            "end": "1970-01-01T14:15:00.000Z"
+          },
+          "color": {
+            "r": 255,
+            "g": 193,
+            "b": 37
+          },
+          "feedback": {
+            "start": "2027-01-04T10:00:00.000Z",
+            "end": "2027-01-05T13:15:00.000Z"
+          },
+          "meals": [
+            {
+              "name": "„rein pflanzlich“ Chili-Gemüse",
+              "notices": [
+                "ks"
+              ],
+              "components": [
+                {
+                  "name": "Cous Cous",
+                  "notices": [
+                    "we"
+                  ]
+                },
+                {
+                  "name": "Blattsalat",
+                  "notices": []
+                },
+                {
+                  "name": "Obst",
+                  "notices": []
+                }
+              ],
+              "prices": {
+                "s": "3,10",
+                "m": "5,60",
+                "g": "7,80"
+              }
+            }
+          ]
+        },
+        {
+          "id": "Wahlessen",
+          "displayName": "Wahlessen",
+          "description": "",
+          "openingHours": {
+            "start": "1970-01-01T11:00:00.000Z",
+            "end": "1970-01-01T14:15:00.000Z"
+          },
+          "color": {
+            "r": 16,
+            "g": 107,
+            "b": 10
+          },
+          "feedback": {
+            "start": "2027-01-04T10:00:00.000Z",
+            "end": "2027-01-05T13:15:00.000Z"
+          },
+          "meals": [
+            {
+              "name": "Gebratener Chilli Lyoner mit Ketchup oder Senf",
+              "notices": [],
+              "components": [
+                {
+                  "name": "Bratkartoffeln",
+                  "notices": [
+                    "snf"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
