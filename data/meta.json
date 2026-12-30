@@ -1,0 +1,591 @@
+{
+  "updated_at": "2026-12-30T21:33:34+01:00",
+  "timezone": "Europe/Berlin",
+  "locations": {
+    "sb": {
+      "id": "sb",
+      "short_name": "UdS Saarbrücken",
+      "name_de": "Mensa / Mensacafé Saarbrücken (UdS)",
+      "name_en": "Saarbrücken Mensa / Mensacafé (UdS)",
+      "description_de": "Die Mensa auf dem Campus Saarbrücken befindet sich in Gebäude D 4.1. In der denkmalgeschützten, künstlerisch sehr interessanten Mensa bieten wir Ihnen täglich die Möglichkeit, aus bis zu dreizehen verschiedenen Essen auszuwählen.",
+      "description_en": "Mensa and Mensacafé Saarbrücken are in building D4.1. It´s a listed building with a lot of interesting arts. Every day you can choose until thirteen different meals.",
+      "group": "UdS",
+      "primary": true,
+      "default_hours": {
+        "start": "11:30",
+        "end": "14:15"
+      },
+      "web_url": "https://mensaar.de/#/menu/sb"
+    },
+    "htwcrb": {
+      "id": "htwcrb",
+      "short_name": "HTW CRB",
+      "name_de": "Mensa HTW Saar CRB",
+      "name_en": "HTW Saar CRB Mensa",
+      "description_de": "Die Mensa am Campus Rotenbühl finden Sie im Gebäude B im Untergeschoss. In den hell und freundlich eingerichteten Räumen gibt es täglich zwei Gerichte zur Auswahl. Besonders schön ist die Außenterrasse, die ganz im Grünen gelegen, zum Entspannen einlädt.",
+      "description_en": "The cafeteria of htw saar Campus Rotenbühl can be found in building B in the basement. In the bright and friendly furnished rooms. Our guests can choose between two meals daily. In addition, we offer salad buffet where guests have variation of choice. Sandwiches, cold and hot drinks are also available. We invites you to relax on our outdoor terrace.",
+      "group": "HTW",
+      "primary": true,
+      "default_hours": {
+        "start": "11:00",
+        "end": "14:15"
+      },
+      "web_url": "https://mensaar.de/#/menu/htwcrb"
+    },
+    "hom": {
+      "id": "hom",
+      "short_name": "UdS Homburg",
+      "name_de": "Mensa Homburg (UdS)",
+      "name_en": "Homburg Mensa (UdS Medical)",
+      "description_de": "Die Mensa in Homburg und die Cafete befinden sich auf dem Gelände des Universitätsklinikums des Saarlandes, Gebäude 74.\nIn der Mensa können unsere Gäste mittags zwischen dem Komplettmenü, dem vegetarischen Menü, dem Wahlessen und dem Tellergericht wählen.",
+      "description_en": "Mensa in Homburg and Cafete are in the area of the clinic centre of Saarland University , building 74. In our Mensa the guests can choose between 4 different meals for lunchtime.",
+      "group": "UdS",
+      "primary": true,
+      "default_hours": {
+        "start": "11:15",
+        "end": "14:00"
+      },
+      "web_url": "https://mensaar.de/#/menu/hom"
+    },
+    "htwcas": {
+      "id": "htwcas",
+      "short_name": "HTW CAS",
+      "name_de": "Mensa HTW Saar CAS",
+      "name_en": "HTW Saar CAS Mensa",
+      "description_de": "Die neue Mensa der htw saar befindet sich  im Gebäude 10 auf dem Campus Alt-Saarbrücken. Dort können unsere Gäste mittags neben dem Komplettmenü und dem vegetarischen Menü auch zwischen Angeboten aus der Aktions- und einer Selbstbedienungstheke wählen. Eine Salatbar steht ebenfalls zur Verfügung. Außerdem bieten wir auch belegte Brötchen, Snacks und Backwaren an.",
+      "description_en": "The new cafeteria of htw saar is located in Building 10 on the Campus Alt-Saarbrücken.Our guests can choose between vegetarian and non-vegetarian meals. In addition, we also offer a self-service counter at noon. A salad bar,sandwiches and snacks are also available.",
+      "group": "HTW",
+      "primary": true,
+      "default_hours": {
+        "start": "11:00",
+        "end": "14:15"
+      },
+      "web_url": "https://mensaar.de/#/menu/htwcas"
+    },
+    "b4r1sta": {
+      "id": "b4r1sta",
+      "short_name": "Café B4.r1sta",
+      "name_de": "Café B4.r1sta (UdS)",
+      "name_en": "Café B4.r1sta (UdS)",
+      "description_de": "Café B4.r1sta befindet sich im Erdgeschoss des Gebäude B4.1 (Rechts- und Wirtschaftswissenschaften). Mit modernem Mobiliar und tollen Angeboten für den kleinen Hunger zwischendurch und einem Gericht zur Mittagszeit setzt das Café ein Highlight im Gastroangebot des Campus. Schaut vorbei!.",
+      "description_en": "Café B4.r1sta is located on the second floor of building B4.1 (Law and Business). With modern furnishing and great offers for the small hunger in between and a dish at lunchtime, the café sets a highlight in the culinary offer of the campus. Stop by!",
+      "group": "UdS",
+      "primary": true,
+      "default_hours": {
+        "start": "11:30",
+        "end": "14:30"
+      },
+      "web_url": "https://mensaar.de/#/menu/b4r1sta"
+    },
+    "htwgtb": {
+      "id": "htwgtb",
+      "short_name": "HTW Göttelborn",
+      "name_de": "Cafeteria HTW Göttelborn",
+      "name_en": "HTW Göttelborn Cafeteria",
+      "description_de": "Die Cafeteria befindet sich im Gebäude der HTW in Göttelborn. Hier bieten wir durchgehend warme Gerichte, Kuchen, Snacks und Getränke an, sowie über die Mittagszeit ein Komplettmenü und ein vegetarisches Menü.",
+      "description_en": "This Cafeteria is in the building of htw saar in Göttelborn. We offer you different  meals, cake, snacks and drinks every day during semester.",
+      "group": "HTW",
+      "primary": false,
+      "default_hours": {
+        "start": "11:30",
+        "end": "14:00"
+      },
+      "web_url": "https://mensaar.de/#/menu/htwgtb"
+    },
+    "hbk": {
+      "id": "hbk",
+      "short_name": "HBK Saar",
+      "name_de": "Cafeteria HBK Saar",
+      "name_en": "HBK Saar Cafeteria",
+      "description_de": "Die Hochschule der Bildenden Künste Saar in Saarbrücken ist die einzige Kunsthochschule des Saarlandes",
+      "description_en": "The University of Fine Arts Saar is the only art college in Saarland",
+      "group": "Other",
+      "primary": false,
+      "default_hours": {
+        "start": "11:30",
+        "end": "14:00"
+      },
+      "web_url": "https://mensaar.de/#/menu/hbk"
+    },
+    "mensagarten": {
+      "id": "mensagarten",
+      "short_name": "Mensagarten",
+      "name_de": "Mensagarten (UdS)",
+      "name_en": "Mensagarten Foodtruck (UdS)",
+      "description_de": "Der Mensagarten ist ein Foodtruck, der sich auf dem „Französischen Platz“ der UdS befindet. An dieser schönen chill-out area bieten wir an schönen Tagen in der Zeit von Mai bis Oktober täglich wechselnde Gerichte aus dem Ofen an. Im Spätherbst und Winter ist der Mensagarten geschlossen.",
+      "description_en": "The Mensa Garden is a food truck located in the middle of the former botanical garden of the UdS. In this beautiful and quiet place, we offer daily changing pizza and pasta dishes in a beer garden atmosphere from April to October. The Mensa garden is closed in late fall and winter.",
+      "group": "UdS",
+      "primary": false,
+      "default_hours": {
+        "start": "11:30",
+        "end": "14:30"
+      },
+      "web_url": "https://mensaar.de/#/menu/mensagarten"
+    },
+    "musiksb": {
+      "id": "musiksb",
+      "short_name": "HfM Saar",
+      "name_de": "Cafeteria Hochschule für Musik Saar",
+      "name_en": "University of Music Saar Cafeteria",
+      "description_de": "Die Cafeteria befindet sich im Gebäude der Hochschule für Musik und Theater. Hier bieten wir nur während der Vorlesungszeit täglich warme Gerichte, Kuchen, Snacks und Getränke an.",
+      "description_en": "This cafeteria is in the building of Hochschule für Musik und Theater. We offer you different  meals, cake, snacks and drinks every day during semester.",
+      "group": "Other",
+      "primary": false,
+      "default_hours": {
+        "start": "11:30",
+        "end": "14:00"
+      },
+      "web_url": "https://mensaar.de/#/menu/musiksb"
+    }
+  },
+  "notices": {
+    "fs": {
+      "de": "Farbstoff",
+      "en": "artificial colouring",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "ks": {
+      "de": "Konservierungsstoff",
+      "en": "preservatives",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "ao": {
+      "de": "Antioxidationsmittel",
+      "en": "antioxidants",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "gv": {
+      "de": "Geschmacksverstärker",
+      "en": "flavour enhancer",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "su": {
+      "de": "geschwefelt",
+      "en": "sulphurised",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "bl": {
+      "de": "geschwärzt",
+      "en": "blackened",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "gw": {
+      "de": "gewachst",
+      "en": "waxed",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "ph": {
+      "de": "Phosphat",
+      "en": "phosphate",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "sm": {
+      "de": "Süßungsmittel",
+      "en": "sweetener",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "pa": {
+      "de": "Paranüsse",
+      "en": "Brazil nuts",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "me": {
+      "de": "Milcheiweiß",
+      "en": "lactoprotein",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "gf": {
+      "de": "Geflügel",
+      "en": "poultry",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "swf": {
+      "de": "Schweinefleisch",
+      "en": "pork",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "al": {
+      "de": "Alkohol",
+      "en": "alcohol",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "nu": {
+      "de": "Schalenfrüchte (Nüsse)",
+      "en": "Nuts",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "nsf": {
+      "de": "ohne Schweinefleisch",
+      "en": "without pork",
+      "isAllergen": false,
+      "isNegated": true
+    },
+    "kn": {
+      "de": "Knoblauch",
+      "en": "garlic",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "ve": {
+      "de": "vegetarisch",
+      "en": "vegetarian",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "bio": {
+      "de": "biologisches Esses",
+      "en": "organic food",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "ba": {
+      "de": "Backtriebmittel",
+      "en": "raising agent",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "nla": {
+      "de": "laktosefrei",
+      "en": "lactose-free",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "vn": {
+      "de": "vegan",
+      "en": "vegan dish",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "fnf": {
+      "de": "Fisch aus nachhaltigem Fang",
+      "en": "fish from sustainable fishing",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "azf": {
+      "de": "aus zum Teil fein zerkleinertem Fleisch",
+      "en": "partially finely crushed fish",
+      "isAllergen": false,
+      "isNegated": false
+    },
+    "gl": {
+      "de": "Gluten",
+      "en": "gluten",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "kr": {
+      "de": "Krebstiere, Krusten- und Schalentiere",
+      "en": "Crustaceans (Crustaceans and shellfish)",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "ei": {
+      "de": "Ei",
+      "en": "Chicken Egg",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "fi": {
+      "de": "Fisch",
+      "en": "Fish",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "en": {
+      "de": "Erdnüsse",
+      "en": "Peanut",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "so": {
+      "de": "Soja",
+      "en": "Soya",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "la": {
+      "de": "Milch und Laktose",
+      "en": "Milk and lactose",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "lab": {
+      "de": "mit tierischem LAB",
+      "en": "with animal LAB",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "sl": {
+      "de": "Sellerie",
+      "en": "Celery",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "snf": {
+      "de": "Senf",
+      "en": "Mustard",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "se": {
+      "de": "Sesamsamen",
+      "en": "Sesame",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "sw": {
+      "de": "Schwefeldioxid / Sulfite",
+      "en": "sulfur dioxide / sulfides",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "lu": {
+      "de": "Lupinen",
+      "en": "Lupins",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "wt": {
+      "de": "Weichtiere",
+      "en": "Molluscs",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "we": {
+      "de": "Weizen",
+      "en": "Wheat",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "ro": {
+      "de": "Roggen",
+      "en": "Rye",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "ge": {
+      "de": "Gerste",
+      "en": "Barley",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "ha": {
+      "de": "Hafer",
+      "en": "Oats",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "di": {
+      "de": "Dinkel",
+      "en": "Spelt",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "ka": {
+      "de": "Kamut",
+      "en": "Kamut (Khorasan wheat)",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "ma": {
+      "de": "Mandeln",
+      "en": "Almonds",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "has": {
+      "de": "Haselnüsse",
+      "en": "Hazelnuts",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "wa": {
+      "de": "Walnüsse",
+      "en": "Walnuts",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "kas": {
+      "de": "Kaschunüsse",
+      "en": "Cashew nuts",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "pe": {
+      "de": "Pecannüsse",
+      "en": "Pecans",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "pi": {
+      "de": "Pistazien",
+      "en": "Pistachios",
+      "isAllergen": true,
+      "isNegated": false
+    },
+    "mq": {
+      "de": "Macadamia-oder-Queenslandnüsse",
+      "en": "Macadamia nuts",
+      "isAllergen": true,
+      "isNegated": false
+    }
+  },
+  "price_tiers": {
+    "s": {
+      "de": "Studierende",
+      "en": "Students"
+    },
+    "m": {
+      "de": "Bedienstete",
+      "en": "Staff"
+    },
+    "g": {
+      "de": "Gäste",
+      "en": "Guests"
+    }
+  },
+  "allergen_groups": [
+    {
+      "id": "gluten",
+      "emoji": "🌾",
+      "label_de": "Gluten",
+      "label_en": "Gluten",
+      "codes": [
+        "gl",
+        "we",
+        "ro",
+        "ge",
+        "ha",
+        "di",
+        "ka"
+      ]
+    },
+    {
+      "id": "lactose",
+      "emoji": "🥛",
+      "label_de": "Milch / Laktose",
+      "label_en": "Milk / Lactose",
+      "codes": [
+        "la",
+        "me"
+      ]
+    },
+    {
+      "id": "egg",
+      "emoji": "🥚",
+      "label_de": "Ei",
+      "label_en": "Egg",
+      "codes": [
+        "ei"
+      ]
+    },
+    {
+      "id": "nuts",
+      "emoji": "🥜",
+      "label_de": "Nüsse & Erdnüsse",
+      "label_en": "Nuts & Peanuts",
+      "codes": [
+        "nu",
+        "en",
+        "ma",
+        "has",
+        "wa",
+        "kas",
+        "pe",
+        "pi",
+        "mq",
+        "pa"
+      ]
+    },
+    {
+      "id": "soy",
+      "emoji": "🫘",
+      "label_de": "Soja",
+      "label_en": "Soy",
+      "codes": [
+        "so"
+      ]
+    },
+    {
+      "id": "fish",
+      "emoji": "🐟",
+      "label_de": "Fisch & Meeresfrüchte",
+      "label_en": "Fish & Seafood",
+      "codes": [
+        "fi",
+        "kr",
+        "wt"
+      ]
+    },
+    {
+      "id": "celery",
+      "emoji": "🥬",
+      "label_de": "Sellerie",
+      "label_en": "Celery",
+      "codes": [
+        "sl"
+      ]
+    },
+    {
+      "id": "mustard",
+      "emoji": "🟡",
+      "label_de": "Senf",
+      "label_en": "Mustard",
+      "codes": [
+        "snf"
+      ]
+    },
+    {
+      "id": "sesame",
+      "emoji": "⚪",
+      "label_de": "Sesam",
+      "label_en": "Sesame",
+      "codes": [
+        "se"
+      ]
+    },
+    {
+      "id": "sulfites",
+      "emoji": "🧪",
+      "label_de": "Sulfite",
+      "label_en": "Sulfites",
+      "codes": [
+        "sw"
+      ]
+    },
+    {
+      "id": "alcohol",
+      "emoji": "🍷",
+      "label_de": "Alkohol",
+      "label_en": "Alcohol",
+      "codes": [
+        "al"
+      ]
+    },
+    {
+      "id": "pork",
+      "emoji": "🐷",
+      "label_de": "Schweinefleisch",
+      "label_en": "Pork",
+      "codes": [
+        "swf"
+      ]
+    }
+  ]
+}

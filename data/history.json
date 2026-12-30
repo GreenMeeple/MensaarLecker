@@ -1,0 +1,7814 @@
+[
+  {
+    "date": "2024-09-25",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "KlimaTeller: Türkische Pizza Lahmacun",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2024-09-25",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Portugiesische Reispfanne mit Kräuterdip (Ohne Dip Vegan)",
+    "components": [
+      "Bunt gemischter Blattsalat",
+      "Obst (Apfel aus biologischem Anbau)",
+      "Klare Salatsoße",
+      "Weiße Salatsoße Dressing"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2024-09-25",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Köttbullar und Rahmsoße mit Champignons",
+    "components": [
+      "Reis (aus biologischem Anbau)",
+      "Karottensalat mit Erbsen",
+      "Obst"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "beef"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2024-09-26",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Flammkuchen mit Tomaten und Rucola",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2024-09-26",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Flammkuchen „Mexikanische Art“",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2024-09-26",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "KlimaTeller: Broccoli und Cheese Nuggets mit Chili-Kräuterdip",
+    "components": [
+      "Pommes Frites",
+      "Karottensalat",
+      "Bananenquark"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2024-09-26",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Hähnchenschnitzel „Wiener Art“ mit Paprikarahmsoße",
+    "components": [
+      "Reis (aus biologischem Anbau)",
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße Dressing",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2024-09-27",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Pasta mit Argentinischer Hackfleischsoße",
+    "components": [
+      "Geriebener Käse"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2024-09-27",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Pasta mit Tomatensoße",
+    "components": [
+      "Geriebener Käse"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2024-09-27",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "KlimaTeller: Hausgemachte vegetarische Kartoffelsuppe",
+    "components": [
+      "Brötchen",
+      "Bunt gemischter Blattsalat",
+      "Weiße Salatsoße Dressing",
+      "Klare Salatsoße",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "vegetarian"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2024-09-27",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "KlimaTeller: Gebackenes Seelachsfilet mit Remouladensoße",
+    "components": [
+      "Petersilienkartoffel (aus biologischem Anbau)",
+      "Karottensalat",
+      "Schokoladenpudding"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "fish"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2024-09-30",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Bami Goreng mit Nudeln",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2024-09-30",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "KlimaTeller: Bami Goreng mit Nudeln",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2024-09-30",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "KlimaTeller: Grüne Bohnensuppe",
+    "components": [
+      "Brötchen",
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße Dressing",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2024-09-30",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Fleischkäsenudeln mit Vitaminsalat",
+    "components": [
+      "Himbeer-Vanillejoghurt"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2024-10-01",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Pizza mit frischen Champignons und Gorgonzola",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2024-10-01",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Gemüsespätzle",
+    "components": [
+      "Gurken-Bohnen-Tomatensalat",
+      "Pfirsich-Joghurtcreme"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2024-10-01",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Thai Gemüsecurry mit Basmatireis (aus biologischem Anbau)",
+    "components": [
+      "Bunt gemischter Blattsalat",
+      "Weiße Salatsoße Dressing",
+      "Klare Salatsoße",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "organic"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2024-10-02",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "KlimaTeller: Tomatensuppe",
+    "components": [
+      "Brötchen"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2024-10-02",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Tomatensuppe",
+    "components": [
+      "Wiener Würstchen",
+      "Brötchen"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2024-10-02",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "KlimaTeller: Tomatenmakkaroni mit geriebenem Käse",
+    "components": [
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße Dressing",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2024-10-02",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Cevapcici mit scharfer Gemüsesoße",
+    "components": [
+      "Reis",
+      "Salat Esterhazy",
+      "Sahnepudding"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-03-20",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "10. Saarländische Hülsenfrüchtewochen",
+    "components": [
+      "Veganes Kartoffel-Linsen Gratin",
+      "Bunt gemischter Blattsalat",
+      "Balsamico-Dressing"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-03-20",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Reisgericht mit Pilzen",
+    "components": [
+      "Chili-Kräuterdip",
+      "Karottensalat",
+      "Obst"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-03-20",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Hähnchenschnitzel Wiener Art",
+    "components": [
+      "Paprikarahmsoße",
+      "Reis (aus biologischem Anbau)",
+      "Karottensalat",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-03-21",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Kartoffel-Möhren-Kichererbsen-Eintopf",
+    "components": [
+      "Wiener Würstchen",
+      "Brötchen"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-03-21",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Grünkernbolognaise, Penne Rigate (aus biologischem Anbau)",
+    "components": [
+      "Geriebener Käse",
+      "Bunt gemischter Blattsalat",
+      "Weiße Salatsoße Dressing",
+      "Klare Salatsoße",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "organic"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-03-21",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Gebackenes Seelachsfilet mit Remouladensoße",
+    "components": [
+      "Petersilienkartoffel (aus biologischem Anbau)",
+      "Karotten",
+      "Schokoladenpudding"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "fish"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-03-24",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Bami Goreng mit Nudeln",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-03-24",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "KlimaTeller: Vegan Bami Goreng mit Nudeln",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-03-24",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Vegetarischer Bohneneintopf",
+    "components": [
+      "Brötchen",
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße Dressing",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "vegetarian"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-03-24",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Jägerpfanne",
+    "components": [
+      "Spätzle",
+      "Krautsalat Maryland",
+      "Milchreis mit Zimt und Zucker"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-03-25",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Spaghetti (aus biologischem Anbau), Soja Bolognaise",
+    "components": [
+      "Vegan: Geriebener Käse"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "organic"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-03-25",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Gemüsespätzle",
+    "components": [
+      "Gurken-Bohnen-Tomatensalat",
+      "Pfirsich-Joghurtcreme"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-03-25",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Thai Gemüsecurry mit Reis (aus biologischem Anbau)",
+    "components": [
+      "Bunt gemischter Blattsalat",
+      "Weiße Salatsoße Dressing",
+      "Klare Salatsoße",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "organic"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-03-26",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Bratwurst mit Currysoße",
+    "components": [
+      "Pommes Frites"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "pork"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-03-26",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Tomatenmakkaroni mit geriebenem Käse",
+    "components": [
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße Dressing",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-03-26",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Cevapcici mit scharfer Gemüsesoße",
+    "components": [
+      "Pommes Frites",
+      "Salat Esterhazy",
+      "Grießpudding"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-03-27",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Buchweizen mit Schweingeschnetzeltem und Kräuterschmand",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "pork"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-03-27",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Buchweizen mit Sojageschnetzeltem und Kräuterschmand",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-03-27",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Linsen-Gemüse-Chili",
+    "components": [
+      "Reis (aus biologischem Anbau)",
+      "Gurkensalat Toskana",
+      "Stracciatella-Kirschquark"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-03-27",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Hähnchenbrustfilet mit Soße Piselli (mit Erbsen)",
+    "components": [
+      "Cous-Cous (aus biologischem Anbau)",
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße Dressing",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-03-28",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Hausgemachte Erbsensuppe",
+    "components": [
+      "Brötchen"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-03-28",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Hausgemachte Erbsensuppe mit Wiener Würstchen",
+    "components": [
+      "Brötchen"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-03-28",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Kaisergemüse mit gebackenem Tofu",
+    "components": [
+      "Penne Rigate (aus biologischem Anbau)",
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße Dressing",
+      "Nuss-Nougatpudding"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-03-28",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Paniertes Schnitzel vom Schwein mit Ketchup",
+    "components": [
+      "Pommes Frites",
+      "Bunt gemischter Blattsalat",
+      "Weiße Salatsoße Dressing",
+      "Klare Salatsoße",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "pork"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-03-31",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Rumänisches Kartoffelgulasch",
+    "components": [
+      "Reis (aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-03-31",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Rumänisches Putengulasch",
+    "components": [
+      "Reis (aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-03-31",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Chili-Pasta mit Knoblauch und Hartkäse",
+    "components": [
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße Dressing",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-03-31",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Currywurst",
+    "components": [
+      "Pommes Frites",
+      "Alternativbeilage",
+      "Bunter Weißkrautsalat",
+      "Schokoladenpudding"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "pork"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-01",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "KlimaTeller: Pfannengyros mit Hähnchen oder Soja und Knoblauchsoße",
+    "components": [
+      "Krautsalat",
+      "Pommes Frites"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-01",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Chili sin carne mit Nachos",
+    "components": [
+      "Karottensalat",
+      "Sahnepudding"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-01",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Hähnchenbrustfilet „Toscana“ mit Tomatensoße und Gemüse",
+    "components": [
+      "Reis (aus biologischem Anbau)",
+      "Alternativbeilage",
+      "Bunt gemischter Blattsalat",
+      "Weiße Salatsoße Dressing",
+      "Klare Salatsoße",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-02",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Brüsseler Waffeln mit Kirschen und Sahne",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-02",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Bunter Blattsalatteller mit Balsamico-Dressing",
+    "components": [
+      "Hähnchenschnitzel „Wiener Art“"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-02",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "KlimaTeller: Bunter Blattsalatteller mit Balsamico-Dressing",
+    "components": [
+      "Kartoffeltaschen mit Käse-Kräuterfüllung"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-02",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Punjabi Rajama (Indisches Gericht)",
+    "components": [
+      "Reis (aus biologischem Anbau)",
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße Dressing",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-02",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Gebackener Fleischkäse „Hawaii“ mit Ketchup",
+    "components": [
+      "Pommes Frites",
+      "Alternativbeilage",
+      "Jagsttalersalat",
+      "Himbeerquark"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-03",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Erdnusspfännchen mit Gemüse und Tofu",
+    "components": [
+      "Risoni"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-03",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Gemüse-Paella mit Kräuterdip",
+    "components": [
+      "Rohkostsalat",
+      "Mandarinenquark"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-03",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Ungarisches Gulasch von der Pute",
+    "components": [
+      "Salzkartoffeln (aus biologischem Anbau)",
+      "Bunt gemischter Blattsalat",
+      "Weiße Salatsoße Dressing",
+      "Klare Salatsoße",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-04",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "KlimaTeller: Pasta Boccolotti mit Kürbis-Currysoße",
+    "components": [
+      "Geriebener Käse"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-04",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Pasta Boccolotti „Carbonara“ (Schinkensahnesoße)",
+    "components": [
+      "Geriebener Käse"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-04",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Kartoffelauflauf mit Blumenkohl und Broccoli",
+    "components": [
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße Dressing",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-04",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Penne Rigate (aus biologischem Anbau) mit Bolognese Soße",
+    "components": [
+      "Geriebener Käse",
+      "Bohnensalat „Mexiko“",
+      "Pudding Karamel"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "organic"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-07",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Chili-Cheese-Fritten",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-07",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Chili-Cheese-Fritten mit Rinderhackfleisch",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "beef"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-07",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Gemüseragout mit Gerstoni",
+    "components": [
+      "Bunter Rohkostsalat",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-07",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Paniertes Schnitzel vom Schwein mit „Balkan Art“ Soße",
+    "components": [
+      "Tomatenreis",
+      "Bunt gemischter Blattsalat",
+      "Weiße Salatsoße Dressing",
+      "Klare Salatsoße",
+      "Schokoladenpudding"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "pork"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-08",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Brüsseler Waffel mit Kirschen und Sahne",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-08",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Vietnamesische Nudel-Bowl mit gebratenem Tofu",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-08",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Penne all`Arrabiata mit scharfer Tomatensoße",
+    "components": [
+      "Bunt gemischter Blattsalat",
+      "Weiße Salatsoße Dressing",
+      "Klare Salatsoße",
+      "Himbeer-Vanillejoghurt"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-08",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "KlimaTeller: Vegane Fingers „Chicken Style“ mit veganem scharfen Chili-Dip",
+    "components": [
+      "Pommes Frites",
+      "Gazpachosalat",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-09",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "KlimaTeller: mensaVital: Pikante Sesamnudeln mit 8 Schätzen",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-09",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Pikante Sesamnudeln mit 8 Schätzen und Putengeschnetzeltes",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-09",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "KlimaTeller: Indisches Linsencurry",
+    "components": [
+      "Reis (aus biologischem Anbau)",
+      "Karottensalat",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-09",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Gulasch vom Schwein „Gärtnerin Art“",
+    "components": [
+      "Spätzle",
+      "Alternativbeilage",
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße Dressing",
+      "Milchreis mit Zimt und Zucker"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "pork"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-10",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Crêpes mit Zimt und Zucker oder Nusscremefüllung",
+    "components": [
+      "Zimt und Zucker S: 2,20 € B: 2,20 € G: 2,80 €; Nusscremefüllung S: 2,50 € B: 2,50 € G: 3,10 €"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-10",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Maultaschen mit Hähnchenfüllung und gebratenem Gemüse",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-10",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Vegane Maultaschen „Napoli“ mit gebratenem Gemüse",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-10",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Kartoffel-Möhren-Kichererbsen-Eintopf",
+    "components": [
+      "Brötchen",
+      "Bunt gemischter Blattsalat",
+      "Weiße Salatsoße Dressing",
+      "Klare Salatsoße",
+      "Ananasquark mit Kokos"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-10",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Hausgemachte Frikadelle mit Rahmsoße",
+    "components": [
+      "Pommes Frites",
+      "Bunter Zucchinisalat",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-11",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Bunter Blattsalatteller mit klarer Salatsoße",
+    "components": [
+      "Hähnchenschnitzel",
+      "Zitrone"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-11",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "KlimaTeller: Bunter Blattsalatteller mit klarer Salatsoße",
+    "components": [
+      "Vegetarischer Spinat-Karotten-Rösti"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-11",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "KlimaTeller: Vegetarische Frühlingsrolle mit süß-sauer Soße",
+    "components": [
+      "Tomatenreis",
+      "Pusztasalat",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "vegetarian"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-11",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Rindergeschnetzeltes",
+    "components": [
+      "Fusilli",
+      "Alternativbeilage",
+      "Bunt gemischter Blattsalat",
+      "Weiße Salatsoße Dressing",
+      "Klare Salatsoße",
+      "Mandarinenquark"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "beef"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-14",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Bratwurst",
+    "components": [
+      "Senf/Ketchup/Mayonnaise",
+      "Kartoffelsalat"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "pork"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-14",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "KlimaTeller: Vegane Bratwurst",
+    "components": [
+      "Senf/Ketchup/Mayonnaise",
+      "Kartoffelsalat"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-14",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Pasta „Boccolotti“",
+    "components": [
+      "Tomaten-Zucchini-Bechamelsoße",
+      "Bunt gemischter Blattsalat",
+      "Weiße Salatsoße Dressing",
+      "Klare Salatsoße",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-14",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "„Picadillo“ Argentinisches Hackfleischgericht",
+    "components": [
+      "Cous-Cous (aus biologischem Anbau)",
+      "Alternativbeilage",
+      "Pusztasalat",
+      "Mandarinenquark"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-15",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "KlimaTeller: Kichererbsencurry mit Jasmin Reis",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-15",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Vegetarisches Paprikaragout mit Reis",
+    "components": [
+      "Karottensalat",
+      "Milchreis mit Zimt und Zucker"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "vegetarian"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-15",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "KlimaTeller: Fischfilet im Backteig mit Remouladensoße",
+    "components": [
+      "Petersilienkartoffel (aus biologischem Anbau)",
+      "Alternativbeilage",
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße Dressing",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "fish"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-16",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "KlimaTeller: Spargelragout",
+    "components": [
+      "Vollkornnudeln"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-16",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Pellkartoffeln mit Kräuterquark",
+    "components": [
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße Dressing",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-16",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Hähnchengyros mit Balkangemüse und Knoblauchsoße",
+    "components": [
+      "Pommes Frites",
+      "Alternativbeilage",
+      "Grieß-Pudding"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-17",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "KlimaTeller: Fagottoni mit Tomaten-Basilikumfüllung und Spinat-Tomatensoße",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-17",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Vegetarisches Gemüse Cous-Cous mit Harissa",
+    "components": [
+      "Bunter Rohkostsalat",
+      "Hefe-Osterhase"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "vegetarian"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-17",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Paniertes Schnitzel vom Schwein",
+    "components": [
+      "Nudelsalat",
+      "Alternativbeilage",
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße Dressing",
+      "Hefe-Osterhase"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "pork"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-22",
+    "location": "htwcrb",
+    "counter": "Menü 1",
+    "meal": "Pasta mit Zucchini, Tomaten, Mandeln und Kräutern",
+    "components": [
+      "Blattsalat",
+      "Kräuterdressing",
+      "Obst"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-22",
+    "location": "htwcrb",
+    "counter": "Menü 2",
+    "meal": "Linsencurry",
+    "components": [
+      "Reis",
+      "Blattsalat",
+      "Dressing mit Saure Sahne",
+      "Dessert siehe Aushang"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-22",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Aubergine in Backteig",
+    "components": [
+      "Knoblauch-Dip",
+      "Salzkartoffeln"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-22",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Ravioli mit Gemüsefüllung",
+    "components": [
+      "Tomatensoße mit Gemüse"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-22",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Erdnusssuppe mit Kartoffeln und Pak Choi",
+    "components": [
+      "Brötchen",
+      "Bohnensalat",
+      "Erdbeerquark"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-22",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Gemüseschnitzel",
+    "components": [
+      "Rahmsoße mit Champignons",
+      "Spätzle",
+      "Alternativbeilage",
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße Dressing",
+      "Obst (Äpfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-23",
+    "location": "htwcrb",
+    "counter": "Menü 1",
+    "meal": "Gebratene Nudeln mit Gemüse",
+    "components": [
+      "Blattsalat",
+      "Kräuterdressing",
+      "Obst"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-23",
+    "location": "htwcrb",
+    "counter": "Menü 2",
+    "meal": "Hähnchenbrustfilet",
+    "components": [
+      "Pfeffer-Rahmsoße",
+      "Nudel oder Reis",
+      "Blattsalat",
+      "Dressing mit Saure Sahne",
+      "Dessert siehe Aushang"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-23",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Lasagne",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-23",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "KlimaTeller: Penne mit Spinat-Erdnusssoße",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-23",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "PastaBoccolotti, Soße alla romana",
+    "components": [
+      "Geriebener Käse",
+      "Bunt gemischter Blattsalat",
+      "Weiße Salatsoße Dressing",
+      "Klare Salatsoße",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-23",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Rindergeschnetzeltes süß-sauer",
+    "components": [
+      "Reis (aus biologischem Anbau)",
+      "Alternativbeilage",
+      "Rohkostsalat",
+      "Grieß-Pudding"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "beef"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-24",
+    "location": "htwcrb",
+    "counter": "Menü 1",
+    "meal": "Broccoli-Nussecke mit Karottenpesto",
+    "components": [
+      "Salzkartoffeln",
+      "Blattsalat",
+      "Kräuterdressing",
+      "Obst"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-24",
+    "location": "htwcrb",
+    "counter": "Menü 2",
+    "meal": "Reispfanne mit Putenstreifen",
+    "components": [
+      "Blattsalat",
+      "Dressing mit Saure Sahne",
+      "Dessert siehe Aushang"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-24",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Rindergeschnetzeltes mit Gemüsestreifen",
+    "components": [
+      "Nudeln"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "beef"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-24",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Rotes Linsengemüse mit Kichererbsen (Mediterran)",
+    "components": [
+      "Basmatireis (aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-24",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Schupfnudeln mit buntem Gemüse",
+    "components": [
+      "Bunter Rohkostsalat",
+      "Haselnuss-Nougatquark"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-24",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Gebackene Hähnchenkeule mit Chili-Kräuterdip",
+    "components": [
+      "Pommes Frites",
+      "Alternativbeilage",
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße Dressing",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-25",
+    "location": "htwcrb",
+    "counter": "Menü 1",
+    "meal": "Gemüsebolognese mit Pasta und Käse",
+    "components": [
+      "Blattsalat",
+      "Kräuterdressing",
+      "Obst"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-25",
+    "location": "htwcrb",
+    "counter": "Menü 2",
+    "meal": "Seelachsfilet im Tempurateig",
+    "components": [
+      "Curry-Dip",
+      "Kartoffeln oder Reis",
+      "Blattsalat",
+      "Dressing mit Saure Sahne",
+      "Dessert siehe Aushang"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "fish"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-25",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Pizza „Salami“ mit Salami und Paprika",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "pork"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-25",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Reispfanne mit Putenstreifen",
+    "components": [
+      "Solange der Vorrat reicht!"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-25",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Bunter Blattsalatteller",
+    "components": [
+      "Balsamico-Dressing",
+      "Hühnernuggets im Tempurateig",
+      "Zitrone"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-25",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "KlimaTeller: Bunter Blattsalatteller",
+    "components": [
+      "Balsamico-Dressing",
+      "Kartoffeltaschen mit Käse-Kräuterfüllung"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-25",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Mac&Cheese",
+    "components": [
+      "Bunt gemischter Blattsalat",
+      "Weiße Salatsoße Dressing",
+      "Klare Salatsoße",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-25",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Paniertes Schnitzel vom Schwein",
+    "components": [
+      "Jägersoße",
+      "Pommes Frites",
+      "Krautsalat",
+      "Schoko-Bananen-Quark"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "pork"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-28",
+    "location": "htwcrb",
+    "counter": "Menü 1",
+    "meal": "Zucchini-Paprika-Ragout (Vegan)",
+    "components": [
+      "Reis oder Ebly",
+      "Blattsalat",
+      "Kräuterdressing",
+      "Obst"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-28",
+    "location": "htwcrb",
+    "counter": "Menü 2",
+    "meal": "Bolognese",
+    "components": [
+      "Nudeln",
+      "Blattsalat",
+      "Dressing mit Saure Sahne",
+      "Dessert siehe Aushang"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-28",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Merguezfrikadelle",
+    "components": [
+      "Bratkartoffeln",
+      "Blattsalat",
+      "Dressing mit Saure Sahne",
+      "Kräuterdressing"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-28",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Brüsseler Waffel mit Sahne und heißen Kirschen",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-28",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "KlimaTeller: Schnittlauch-Eiersalat mit Pommes Frites",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-28",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Wurstsalat nach Art des Hauses mit Pommes Frites",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-28",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "KlimaTeller: Rigatoni (biologischer Anbau) mit Tomaten-Bechamelsoße",
+    "components": [
+      "Geriebener Käse",
+      "Bunt gemischter Blattsalat",
+      "Weiße Salatsoße Dressing",
+      "Klare Salatsoße",
+      "Obst (Äpfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "organic"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-28",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Pfannengyros vom Schwein mit Knoblauchsoße",
+    "components": [
+      "Pommes Frites",
+      "Krautsalat",
+      "Vanillepudding"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "pork"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-29",
+    "location": "htwcrb",
+    "counter": "Menü 1",
+    "meal": "KlimaTeller: Kartoffel-Gemüsepfanne mit Knoblauch-Dip",
+    "components": [
+      "Blattsalat",
+      "Kräuterdressing",
+      "Obst"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-29",
+    "location": "htwcrb",
+    "counter": "Menü 2",
+    "meal": "Gebackene Hähnchenkeule mit Paprikasoße",
+    "components": [
+      "Reis",
+      "Blattsalat",
+      "Dressing mit Saure Sahne",
+      "Dessert siehe Aushang"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-29",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Rotbarschfilet natur",
+    "components": [
+      "Lauchgemüse",
+      "Butter-Kartoffeln"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-29",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "KlimaTeller: Veganer Kartoffel-Gemüse Gratin",
+    "components": [
+      "Bunt gemischter Blattsalat",
+      "Balsamico-Dressing"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-29",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "KlimaTeller: Blumenkohl-Käse-Medaillon mit Tomatensoße oder Knoblauchsoße",
+    "components": [
+      "Pommes Frites",
+      "Krautsalat",
+      "Schoko-Birnen-Quark"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-29",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Scharfes Hühnercurry",
+    "components": [
+      "Reis (aus biologischem Anbau)",
+      "Bunt gemischter Blattsalat",
+      "Weiße Salatsoße Dressing",
+      "Klare Salatsoße",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-30",
+    "location": "htwcrb",
+    "counter": "Menü 1",
+    "meal": "KlimaTeller: 3 Kartoffeltaschen",
+    "components": [
+      "Weisskrautsalat",
+      "Karottensalat",
+      "Obst"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-30",
+    "location": "htwcrb",
+    "counter": "Menü 2",
+    "meal": "Ungarisches Rindergulasch",
+    "components": [
+      "Fusilli (aus biologischem Anbau)",
+      "Blattsalat",
+      "Dressing mit Saure Sahne",
+      "Dessert siehe Aushang"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "beef"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-30",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Hähnchenbrustfilet überbacken mit Tomaten-Mozzarella und Tomatensoße",
+    "components": [
+      "Reis oder Nudeln"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-30",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "KlimaTeller: Grüne Tortellini mit Gemüsefüllung und Soße „Florentiner Art“",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-30",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "KlimaTeller: Portugiesische Reispfanne (Ohne Dip vegan) mit Kräuterdip",
+    "components": [
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße Dressing",
+      "Obst (Äpfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-04-30",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Köttbullar und Rahmsoße mit Champignons",
+    "components": [
+      "Salzkartoffeln (aus biologischem Anbau)",
+      "Karottensalat mit Erbsen",
+      "Milchreis mit Zimt und Zucker"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "beef"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-02",
+    "location": "htwcrb",
+    "counter": "Menü 1",
+    "meal": "Gemüselasagne",
+    "components": [
+      "Blattsalat",
+      "Kräuterdressing",
+      "Obst"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-02",
+    "location": "htwcrb",
+    "counter": "Menü 2",
+    "meal": "Seelachsfilet natur mit Kräutersoße",
+    "components": [
+      "Salzkartoffeln",
+      "Blattsalat",
+      "Dressing mit Saure Sahne",
+      "Dessert siehe Aushang"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "fish"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-02",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Paniertes Schweineschnitzel in Käse-Sahnesoße und Schinken",
+    "components": [
+      "Nudeln"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "pork"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-02",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Rindergeschnetzeltes mit Beilage",
+    "components": [
+      "Solange der Vorrat reicht!"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "beef"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-02",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Hausgemachte Erbsensuppe",
+    "components": [
+      "Wiener Würstchen",
+      "Brötchen"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-02",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "KlimaTeller: Hausgemachte Erbsensuppe",
+    "components": [
+      "Brötchen"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-02",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Hausgemachte vegetarische Kartoffelsuppe",
+    "components": [
+      "Brötchen",
+      "Bunt gemischter Blattsalat",
+      "Weiße Salatsoße Dressing",
+      "Klare Salatsoße",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "vegetarian"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-02",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Gebackenes Seelachsfilet mit Remouladensoße",
+    "components": [
+      "Petersilienkartoffel (aus biologischem Anbau)",
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße Dressing",
+      "Schokoladenpudding"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "fish"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-05",
+    "location": "htwcrb",
+    "counter": "Menü 1",
+    "meal": "KlimaTeller: Blumenkohl-Käse-Medaillon mit Kräuter-Dip",
+    "components": [
+      "Salzkartoffeln",
+      "Blattsalat",
+      "Kräuterdressing",
+      "Obst"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-05",
+    "location": "htwcrb",
+    "counter": "Menü 2",
+    "meal": "Putengeschnetzeltes in Rahmsoße",
+    "components": [
+      "Spätzle",
+      "Blattsalat",
+      "Dressing mit Saure Sahne",
+      "Dessert siehe Aushang"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-05",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Pangasius Fischfilet auf Karotten-Ingwer-Gemüse",
+    "components": [
+      "Reis"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "fish"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-05",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Bami Goreng mit Nudeln",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-05",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "KlimaTeller: Bami Goreng mit Nudeln",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-05",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "KlimaTeller: Kartoffel-Möhren-Kichererbsen-Eintopf",
+    "components": [
+      "Brötchen",
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße Dressing",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-05",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Jägerpfanne",
+    "components": [
+      "Reis (aus biologischem Anbau)",
+      "Vitaminsalat",
+      "Grieß-Pudding"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-06",
+    "location": "htwcrb",
+    "counter": "Menü 1",
+    "meal": "KlimaTeller: Chili sin Carne (Vegan)",
+    "components": [
+      "Reis",
+      "Blattsalat",
+      "Kräuterdressing",
+      "Obst"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-06",
+    "location": "htwcrb",
+    "counter": "Menü 2",
+    "meal": "Nudel-Gemüsepfanne mit Tomatensoße",
+    "components": [
+      "Blattsalat",
+      "Dressing mit Saure Sahne",
+      "Dessert siehe Aushang"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-06",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Gemüselasagne oder Blumenkohl-Käse-Medaillon mit Reis",
+    "components": [
+      "Solange der Vorrat reicht!"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-06",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Panierter Fetakäse mit Tomatensoße",
+    "components": [
+      "Salzkartoffeln"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-06",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "KlimaTeller: Quinoa-Kürbis-Bowl mit gerösteten Pinienkernen und veganem Knoblauch-Kräuter-Dip",
+    "components": [
+      "Vegan: Gebackene Falafel"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-06",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Gemüsespätzle",
+    "components": [
+      "Gurken-Bohnen-Tomatensalat",
+      "Pfirsich-Joghurtcreme"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-06",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "KlimaTeller: Vegane Fingers „Chicken Style“ mit Chili-Kräuterdip",
+    "components": [
+      "Pommes Frites",
+      "Bunt gemischter Blattsalat",
+      "Weiße Salatsoße Dressing",
+      "Klare Salatsoße",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-07",
+    "location": "htwcrb",
+    "counter": "Menü 1",
+    "meal": "Pasta mit Ratatouillegemüse und Käse (Vegan)",
+    "components": [
+      "Blattsalat",
+      "Kräuterdressing",
+      "Obst"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-07",
+    "location": "htwcrb",
+    "counter": "Menü 2",
+    "meal": "Geschnetzeltes vom Schwein und Pute",
+    "components": [
+      "Reis",
+      "Blattsalat",
+      "Dressing mit Saure Sahne",
+      "Dessert siehe Aushang"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-07",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Hähnchenbrustfilet in Frischkäse-Paprika-Tomatensoße",
+    "components": [
+      "Basmatireis (aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-07",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Rote-Beete Sandwich mit veganem Kräuter-Dip",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-07",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Tomatenmakkaroni mit geriebenem Käse",
+    "components": [
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße Dressing",
+      "Obst (Äpfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-07",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Cevapcici mit scharfer Gemüsesoße",
+    "components": [
+      "Pommes Frites",
+      "Salat Esterhazy",
+      "Sahnepudding"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-08",
+    "location": "htwcrb",
+    "counter": "Menü 1",
+    "meal": "KlimaTeller: Bunte Paprikapfanne mit Ingwer, Bambus, Ebly (Vegan) und Curry-Dip",
+    "components": [
+      "Blattsalat",
+      "Kräuterdressing",
+      "Obst"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-08",
+    "location": "htwcrb",
+    "counter": "Menü 2",
+    "meal": "Paniertes Hähnchenschnitzel mit Currysoße",
+    "components": [
+      "Pommes Frites",
+      "Blattsalat",
+      "Dressing mit Saure Sahne",
+      "Dessert siehe Aushang"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-08",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Pasta mit Schweinefilet in Gorgonzola-Käse-Soße",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "pork"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-08",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "KlimaTeller: Gemüse-Rohkost Bowl mit Bulgur und Sojastreifen",
+    "components": [
+      "Vegan: Knoblauch-Kräuter-Dip"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-08",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "KlimaTeller: Linsen-Gemüse-Chili",
+    "components": [
+      "Vollkorn Pasta",
+      "Rohkostsalat",
+      "Stracciatella-Bananen-Sahnequark"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-08",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Hähnchenbrustfilet „Toscana“ mit Paprikarahmsoße",
+    "components": [
+      "Reis (aus biologischem Anbau)",
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße Dressing",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-09",
+    "location": "htwcrb",
+    "counter": "Menü 1",
+    "meal": "Thai Gemüsecurry mit Reis (Vegan) oder Asia Nudeln",
+    "components": [
+      "Blattsalat",
+      "Kräuterdressing",
+      "Obst"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-09",
+    "location": "htwcrb",
+    "counter": "Menü 2",
+    "meal": "Seelachsfilet paniert mit Dill-Knoblauch-Dip",
+    "components": [
+      "Salzkartoffeln",
+      "Blattsalat",
+      "Dressing mit Saure Sahne",
+      "Dessert siehe Aushang"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "fish"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-09",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Putensteak mit Dill-Senfsoße",
+    "components": [
+      "Rösti"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-09",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Schweinefilet-Nudelpfanne überbacken",
+    "components": [
+      "Solange der Vorrat reicht!"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "pork"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-09",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Bunter Blattsalatteller mit klarer Salatsoße",
+    "components": [
+      "Schwenkbraten"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-09",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "KlimaTeller: Bunter Blattsalatteller mit klarer Salatsoße",
+    "components": [
+      "Gebackener Hetaxkäse in Blätterteig"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-09",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Kaisergemüse mit Linsen und gebackenem Tofu und Vollkornpasta (So,La,We,17,)",
+    "components": [
+      "Reis",
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße Dressing",
+      "Pudding"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-09",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Paniertes Schnitzel vom Schwein mit Ketchup",
+    "components": [
+      "Pommes Frites",
+      "Bunt gemischter Blattsalat",
+      "Weiße Salatsoße Dressing",
+      "Klare Salatsoße",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "pork"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-12",
+    "location": "htwcrb",
+    "counter": "Menü 1",
+    "meal": "KlimaTeller: Gemüse-Nudel mit Pilzen (Vegan)",
+    "components": [
+      "Blattsalat",
+      "Kräuterdressing",
+      "Obst"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-12",
+    "location": "htwcrb",
+    "counter": "Menü 2",
+    "meal": "Spaghetti mit Pesto-Soße und Putenstreifen",
+    "components": [
+      "Blattsalat",
+      "Dressing mit Saure Sahne",
+      "Dessert siehe Aushang"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-12",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Frischer Spargel mit Sauce Hollandaise und Kartoffeln",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-13",
+    "location": "htwcrb",
+    "counter": "Menü 1",
+    "meal": "Paprikaragout",
+    "components": [
+      "Ebly",
+      "Blattsalat",
+      "Kräuterdressing",
+      "Obst"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-13",
+    "location": "htwcrb",
+    "counter": "Menü 2",
+    "meal": "Hähnchen Cordon bleu mit Bratensoße",
+    "components": [
+      "Gemüsereis",
+      "Blattsalat",
+      "Dressing mit Saure Sahne",
+      "Dessert siehe Aushang"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-13",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Schweinefilet-Spargel-Pfännchen mit Bandnudeln",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "pork"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-13",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Zucchinigemüse mit Linsen, Rucola auf Penne Rigate (biologischer Anbau)",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "organic"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-13",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Chili sin carne mit Nachos",
+    "components": [
+      "Karottensalat",
+      "Sahnepudding"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-13",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Gebackenes Hähnchenbrustfilet und Tomatensoße mit Gemüse",
+    "components": [
+      "Reis (aus biologischem Anbau)",
+      "Alternativbeilage",
+      "Bunt gemischter Blattsalat",
+      "Weiße Salatsoße Dressing",
+      "Klare Salatsoße",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-14",
+    "location": "htwcrb",
+    "counter": "Menü 1",
+    "meal": "Mediterranes Gemüse",
+    "components": [
+      "Chili-Bratkartoffeln",
+      "Karottensalat",
+      "Obst"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-14",
+    "location": "htwcrb",
+    "counter": "Menü 2",
+    "meal": "Currywurst",
+    "components": [
+      "Pommes Frites",
+      "Currysoße",
+      "Blattsalat",
+      "Dressing mit Saure Sahne",
+      "Dessert siehe Aushang"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "pork"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-14",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Überbackener Spargel mit Sauce Hollandaise, Schinken und Käse, dazu Kartoffeln",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "pork"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-14",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Bunter Blattsalatteller mit Balsamico-Dressing",
+    "components": [
+      "Kartoffeltaschen mit Käse-Kräuterfüllung"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-14",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Punjabi Rajama (Indisches Gericht)",
+    "components": [
+      "Reis (aus biologischem Anbau)",
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße Dressing",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-14",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Köttbullar mit Rahmsoße",
+    "components": [
+      "Salzkartoffeln (aus biologischem Anbau)",
+      "Alternativbeilage",
+      "Bohnensalat",
+      "Himbeerquark"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "beef"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-15",
+    "location": "htwcrb",
+    "counter": "Menü 1",
+    "meal": "KlimaTeller: Gemüseragout mit Rote Beete",
+    "components": [
+      "Cous Cous",
+      "Blattsalat",
+      "Kräuterdressing",
+      "Obst"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-15",
+    "location": "htwcrb",
+    "counter": "Menü 2",
+    "meal": "Köttbullar mit Rahmsoße „Crema“",
+    "components": [
+      "Hausgemachter Kartoffelstampf",
+      "Blattsalat",
+      "Dressing mit Saure Sahne",
+      "Dessert siehe Aushang"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "beef"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-15",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Hähnchenbrust mit Spargel, Erbsen und Champignon in Sahnesoße dazu Reis",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-15",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Erdnusspfännchen mit Gemüse",
+    "components": [
+      "Basmatireis (aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-15",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Gemüsenudeln mit Hirtenkäse",
+    "components": [
+      "Pusztasalat",
+      "Pudding Karamel"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-15",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Gulasch vom Schwein „Gärtnerin Art“",
+    "components": [
+      "Spätzle",
+      "Alternativbeilage",
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße Dressing",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "pork"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-16",
+    "location": "htwcrb",
+    "counter": "Menü 1",
+    "meal": "Risotto con funghi",
+    "components": [
+      "Blattsalat",
+      "Kräuterdressing",
+      "Obst"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-16",
+    "location": "htwcrb",
+    "counter": "Menü 2",
+    "meal": "Nudelgratin mit Seelachs und Blattspinat",
+    "components": [
+      "Blattsalat",
+      "Dressing mit Saure Sahne",
+      "Dessert siehe Aushang"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "fish"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-16",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Frischer Spargel mit Sauce Hollandaise und Kartoffeln",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-16",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Pasta Boccolotti mit Tomatensoße",
+    "components": [
+      "Geriebener Käse"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-16",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Pasta Boccolotti „Carbonara“ (Schinkensahnesoße)",
+    "components": [
+      "Geriebener Käse"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-16",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Kartoffelauflauf mit Blumenkohl und Broccoli",
+    "components": [
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße Dressing",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-16",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Cevapcici mit Tzatziki",
+    "components": [
+      "Pommes Frites",
+      "Alternativbeilage",
+      "Weisskrautsalat",
+      "Mandarinenquark"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-19",
+    "location": "htwcrb",
+    "counter": "Menü 1",
+    "meal": "„Asiawoche“ - Gebratene Nudeln mit Gemüse",
+    "components": [
+      "Blattsalat",
+      "Kräuterdressing",
+      "Obst"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-19",
+    "location": "htwcrb",
+    "counter": "Menü 2",
+    "meal": "„Asiawoche“ - Gebratene Nudeln mit Gemüse und Rindfleisch",
+    "components": [
+      "Blattsalat",
+      "Dressing mit Saure Sahne",
+      "Dessert siehe Aushang"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "beef"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-19",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Bratwurstschnecke mit Bratensoße",
+    "components": [
+      "Kartoffelpüree"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-19",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Nudelgratin mit Seelachs und Blattspinat",
+    "components": [
+      "Solange der Vorrat reicht!"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "fish"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-19",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Spargelragout mit Reis (aus biologischem Anbau)",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "organic"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-19",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Spargelragout mit vegetarischen Spinat-Karotten-Rösti",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "vegetarian"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-19",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "KlimaTeller: Bandnudeln mit Tomate, Zucchini und Hartkäse",
+    "components": [
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße Dressing",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-19",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Paniertes Schnitzel vom Schwein mit Soße „Balkan Art“",
+    "components": [
+      "Tomatenreis",
+      "Bunter Rohkostsalat",
+      "Schokoladenpudding"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "pork"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-20",
+    "location": "htwcrb",
+    "counter": "Menü 1",
+    "meal": "KlimaTeller: „Asia-Woche“ Vegane Mini Frühlingsrolle mit Süß-Sauersoße",
+    "components": [
+      "Reis",
+      "Blattsalat",
+      "Kräuterdressing",
+      "Obst"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-20",
+    "location": "htwcrb",
+    "counter": "Menü 2",
+    "meal": "„Asia-Woche“ Gebratener Reis",
+    "components": [
+      "Blattsalat",
+      "Dressing mit Saure Sahne",
+      "Dessert siehe Aushang"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-20",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "KlimaTeller: Gemüse Bowl mit Cous-Cous und Chili Dip",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-20",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "„Asia-Woche“ Gebratene Nudeln mit Gemüse",
+    "components": [
+      "Solange der Vorrat reicht!"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-20",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "KlimaTeller: mensaVital: Tomaten-Chili-Knoblauch-Spaghetti mit gräuchertem Tofu",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-20",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Germknödel mit Fruchtfüllung und Vanillesoße",
+    "components": [
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße Dressing",
+      "Tomatensuppe"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-20",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "KlimaTeller: Gemüse-Köttbullar mit Champignonrahmsoße",
+    "components": [
+      "Bandnudel mit Gemüse",
+      "Gazpachosalat",
+      "Himbeer-Vanillejoghurt"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "beef"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-21",
+    "location": "htwcrb",
+    "counter": "Menü 1",
+    "meal": "Pilzpfanne",
+    "components": [
+      "Curry-Bratkartoffeln",
+      "Blattsalat",
+      "Kräuterdressing",
+      "Obst"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-21",
+    "location": "htwcrb",
+    "counter": "Menü 2",
+    "meal": "Asiawoche Paniertes Schweineschnitzel",
+    "components": [
+      "Gemüse-Kokos-Soße",
+      "Cous Cous",
+      "Blattsalat",
+      "Dressing mit Saure Sahne",
+      "Dessert siehe Aushang"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "pork"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-21",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Frikadelle (Rind)",
+    "components": [
+      "Nudelsalat",
+      "Senf/Ketchup/Mayonnaise"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "beef"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-21",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Sesam-Knusper Sandwich „Veggie Style“ mit Coleslaw Topping",
+    "components": [
+      "Vegan: Cocktailsoße"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "vegetarian"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-21",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Grüne Pasta in Tomaten Gemüsebechamel",
+    "components": [
+      "Bunt gemischter Blattsalat",
+      "Weiße Salatsoße Dressing",
+      "Klare Salatsoße",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-21",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Ungarisches Gulasch von der Pute",
+    "components": [
+      "Reis (aus biologischem Anbau)",
+      "Jagsttalersalat",
+      "Aprikosenquark"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-22",
+    "location": "htwcrb",
+    "counter": "Menü 1",
+    "meal": "KlimaTeller: „Asia-Woche“ Aisa-Gemüse Bowl mit Glasnudeln",
+    "components": [
+      "Blattsalat",
+      "Kräuterdressing",
+      "Obst"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-22",
+    "location": "htwcrb",
+    "counter": "Menü 2",
+    "meal": "„Asia-Woche“ Putengeschnetzeltes „Teriyaki“",
+    "components": [
+      "Reisnudeln",
+      "Blattsalat",
+      "Dressing mit Saure Sahne",
+      "Dessert siehe Aushang"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-22",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "„Asia-Woche“ Hähnchenbrustfilet in Backteig mit Süß-Sauersoße",
+    "components": [
+      "Reis"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-22",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "KlimaTeller: Penne mit Spinat-Erdnusssoße",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-22",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "KlimaTeller: Indisches Linsencurry",
+    "components": [
+      "Reis (aus biologischem Anbau)",
+      "Karottensalat",
+      "Milchreis mit Zimt und Zucker"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-22",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Hausgemachte Frikadelle mit Rahmsoße",
+    "components": [
+      "Pommes Frites",
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße Dressing",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-23",
+    "location": "htwcrb",
+    "counter": "Menü 1",
+    "meal": "Gebratener Blumenkohl mit Chili Dip",
+    "components": [
+      "Pommes Wedges",
+      "Blattsalat",
+      "Kräuterdressing",
+      "Obst"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-23",
+    "location": "htwcrb",
+    "counter": "Menü 2",
+    "meal": "„Asia-Woche“ Seelachsfilet mit Asia Gemüsesoße",
+    "components": [
+      "Reis",
+      "Blattsalat",
+      "Dressing mit Saure Sahne",
+      "Dessert siehe Aushang"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "fish"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-23",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Flammkuchen „Elsässer Art“",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-23",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Hähnchenbrustfilet in Backteig dazu Glasnudelsalat",
+    "components": [
+      "Solange der Vorrat reicht!"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-23",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Bunter Blattsalatteller mit klarer Salatsoße",
+    "components": [
+      "Vegan: Rote Bete Puffer paniert mit Dip"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-23",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Frühlingsrolle vegetarisch mit süß-sauer Soße",
+    "components": [
+      "Reis",
+      "Karottensalat",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "vegetarian"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-23",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Penne Rigate (aus biologischem Anbau) mit Bolognese Soße",
+    "components": [
+      "Geriebener Käse",
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße Dressing",
+      "Sahnepudding"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "organic"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-26",
+    "location": "htwcrb",
+    "counter": "Menü 1",
+    "meal": "KlimaTeller: Gemüse-Paella",
+    "components": [
+      "Blattsalat",
+      "Kräuterdressing",
+      "Obst"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-26",
+    "location": "htwcrb",
+    "counter": "Menü 2",
+    "meal": "Hähnchenbrustfilet mit Paprikasoße",
+    "components": [
+      "Fusilli (aus biologischem Anbau)",
+      "Blattsalat",
+      "Dressing mit Saure Sahne",
+      "Dessert siehe Aushang"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-26",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Putengeschnetzeltes mit Cous Cous",
+    "components": [
+      "Solange der Vorrat reicht!"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-26",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Rindergeschnetzeltes mit Bohnen und Zwiebeln",
+    "components": [
+      "Reis"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "beef"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-26",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Kartoffelsalat mit Bratwurst",
+    "components": [
+      "Senf/Ketchup"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "pork"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-26",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "KlimaTeller: Kartoffelsalat mit veganer Bratwurst",
+    "components": [
+      "Senf/Ketchup"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-26",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Pasta „Boccolotti“ mit Tomaten-Zucchini-Bechamelsoße",
+    "components": [
+      "Bunt gemischter Blattsalat",
+      "Weiße Salatsoße Dressing",
+      "Klare Salatsoße",
+      "Obst (Äpfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-26",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "„Picadillo“ Argentinisches Hackfleischgericht",
+    "components": [
+      "Cous-Cous (aus biologischem Anbau)",
+      "Alternativbeilage",
+      "Pusztasalat",
+      "Grieß-Pudding"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-27",
+    "location": "htwcrb",
+    "counter": "Menü 1",
+    "meal": "Pasta gratiniert mit Mozzarella",
+    "components": [
+      "Blattsalat",
+      "Kräuterdressing",
+      "Obst"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-27",
+    "location": "htwcrb",
+    "counter": "Menü 2",
+    "meal": "KlimaTeller: Lyonerpfanne mit Bratkartoffeln",
+    "components": [
+      "Weisskrautsalat",
+      "Dessert siehe Aushang"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-27",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "KlimaTeller: Gebackene Hähnchenkeule mit Chili Dip",
+    "components": [
+      "Cous-Cous mit Rosinen"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-27",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "KlimaTeller: Grünkohl-Hanf-Bratling mit veganer brauner Soße",
+    "components": [
+      "Vegan: Hausgemachter Kartoffelstampf mit Erbsen"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-27",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Vegetarisches Paprikaragout mit Reis",
+    "components": [
+      "Karottensalat",
+      "Schokoladenpudding"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "vegetarian"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-27",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "KlimaTeller: Fischfilet im Backteig mit Remouladensoße",
+    "components": [
+      "Pommes Frites",
+      "Alternativbeilage",
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße Dressing",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "fish"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-28",
+    "location": "htwcrb",
+    "counter": "Menü 1",
+    "meal": "Spätzle-Gemüsepfanne",
+    "components": [
+      "Blattsalat",
+      "Kräuterdressing",
+      "Obst"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-28",
+    "location": "htwcrb",
+    "counter": "Menü 2",
+    "meal": "Seelachsfilet paniert oder Natur mit Tomatensoße",
+    "components": [
+      "Reis",
+      "Blattsalat",
+      "Dressing mit Saure Sahne",
+      "Dessert siehe Aushang"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "fish"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-28",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Paniertes Putenschnitzel und Kartoffelsalat mit Schnittlauch",
+    "components": [
+      "Zitrone"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-28",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "KlimaTeller: Kichererbsencurry",
+    "components": [
+      "Jasmin Reis"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-28",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "KlimaTeller: Vegetarische Gulaschsuppe mit vegetarischem Würstchen (Ohne Brötchen vegan)",
+    "components": [
+      "Brötchen",
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße Dressing",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-28",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Hähnchengyros mit Balkangemüse und Knoblauchsoße",
+    "components": [
+      "Pommes Frites",
+      "Alternativbeilage",
+      "Nuss-Nougatpudding"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-30",
+    "location": "htwcrb",
+    "counter": "Menü 1",
+    "meal": "Broccoli-Karottengemüse mit Sahnesoße",
+    "components": [
+      "Reis",
+      "Blattsalat",
+      "Kräuterdressing",
+      "Obst"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-30",
+    "location": "htwcrb",
+    "counter": "Menü 2",
+    "meal": "Chili con carne",
+    "components": [
+      "Reis oder Nudeln",
+      "Blattsalat",
+      "Dressing mit Saure Sahne",
+      "Dessert siehe Aushang"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-30",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Schweinebraten mit Zwiebelsoße",
+    "components": [
+      "Bratkartoffeln"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "pork"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-30",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Bunter Blattsalatteller mit Balsamico-Dressing",
+    "components": [
+      "Gemüseschnitzel"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-30",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Penne Rigate (aus biologischem Anbau) mit Karotten in Käse-Béchamel-Soße",
+    "components": [
+      "Geriebener Käse",
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße Dressing",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "organic"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-05-30",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Bratwurst mit Currysoße",
+    "components": [
+      "Pommes Frites",
+      "Alternativbeilage",
+      "Gazpachosalat",
+      "Bananenquark"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "pork"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-02",
+    "location": "htwcrb",
+    "counter": "Menü 1",
+    "meal": "KlimaTeller: Grünkernbolognaise",
+    "components": [
+      "Penne (aus biologischem Anbau)",
+      "Blattsalat",
+      "Kräuterdressing",
+      "Obst"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-02",
+    "location": "htwcrb",
+    "counter": "Menü 2",
+    "meal": "Cevapcici mit Tzatziki",
+    "components": [
+      "Reis",
+      "Blattsalat",
+      "Dressing mit Saure Sahne",
+      "Dessert siehe Aushang"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-02",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Gnocchi mit Tomatensoße, Käse und Rucola",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-02",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Chili Cheese Fries mit Rinderhackfleisch",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "beef"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-02",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Chili-Cheese-Fritten",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-02",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Süßkartoffel-Curry",
+    "components": [
+      "Brötchen",
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße Dressing",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-02",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Wikingertopf",
+    "components": [
+      "Salzkartoffeln (aus biologischem Anbau)",
+      "Alternativbeilage",
+      "Karottensalat",
+      "Panna Cotta"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-03",
+    "location": "htwcrb",
+    "counter": "Menü 1",
+    "meal": "Veggie Day - KlimaTeller: Gemüsecurry, Reis, Blattsalat, Kräuterdressing, Obst",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "vegetarian"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-03",
+    "location": "htwcrb",
+    "counter": "Menü 2",
+    "meal": "KlimaTeller: Kartoffel-Frischkäse-Pfanne mit Zucchini und karamelliesierter Ananas",
+    "components": [
+      "Blattsalat",
+      "Dressing mit Saure Sahne",
+      "Dessert siehe Aushang"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-03",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Gebackener Camembert mit Wildpreiselbeeren",
+    "components": [
+      "Salzkartoffeln"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-03",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "KlimaTeller: Penne (aus biologischem Anbau) mit Grünkernbolognaise",
+    "components": [
+      "Solange der Vorrat reicht!"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "organic"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-03",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "KlimaTeller: Burrito mit Grünkernfüllung",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-03",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Schupfnudeln mit buntem Gemüse",
+    "components": [
+      "Bunter Rohkostsalat",
+      "Haselnuss-Nougatquark"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-03",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "KlimaTeller: Gemüseschnitzel und Rahmsoße mit Champignons",
+    "components": [
+      "Spätzle",
+      "Alternativbeilage",
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße Dressing",
+      "Obst (Apfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-04",
+    "location": "htwcrb",
+    "counter": "Menü 1",
+    "meal": "KlimaTeller: Ebly-Gemüse-Pfanne mit Joghurt-Dip und Minze",
+    "components": [
+      "Blattsalat",
+      "Kräuterdressing",
+      "Obst"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-04",
+    "location": "htwcrb",
+    "counter": "Menü 2",
+    "meal": "Schaschlik vom Schwein",
+    "components": [
+      "Reis",
+      "Blattsalat",
+      "Dressing mit Saure Sahne",
+      "Dessert siehe Aushang"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "pork"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-04",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "KlimaTeller: Chickenburger",
+    "components": [
+      "Pommes Frites"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-04",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "KlimaTeller: Knusperfrikadelle mit veganer Pfefferrahmsoße",
+    "components": [
+      "Steakhouse Pommes"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-04",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Rindfleischfrikadelle mit Pfefferrahmsoße",
+    "components": [
+      "Steakhouse Pommes"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "beef"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-04",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "KlimaTeller: Pasta „Boccolotti“ mit veganer Soße „alla romana“",
+    "components": [
+      "Geriebener Käse",
+      "Bunt gemischter Blattsalat",
+      "Weiße Salatsoße Dressing",
+      "Klare Salatsoße",
+      "Obst (Äpfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-04",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Mini Bifteki vom Schwein und Rind mit Knoblauchsoße",
+    "components": [
+      "Reis (aus biologischem Anbau)",
+      "Alternativbeilage",
+      "Rohkostsalat",
+      "Grieß-Pudding"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "beef"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-05",
+    "location": "htwcrb",
+    "counter": "Menü 1",
+    "meal": "Gemüseschnitzel mit Tomatensoße",
+    "components": [
+      "Reis",
+      "Karottensalat",
+      "Obst"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-05",
+    "location": "htwcrb",
+    "counter": "Menü 2",
+    "meal": "Paniertes Hähnchenschnitzel mit Rahmsoße „Crema“",
+    "components": [
+      "Bratkartoffeln",
+      "Blattsalat",
+      "Dressing mit Saure Sahne",
+      "Dessert siehe Aushang"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-05",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Lasagne",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-05",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Rotes Linsengemüse(Mediterran)",
+    "components": [
+      "Basmatireis (aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-05",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Veganer Linseneintopf",
+    "components": [
+      "Brötchen",
+      "Bohnensalat",
+      "Erdbeerquark"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-05",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Gebackene Hähnchenkeule mit Chili-Kräuterdip",
+    "components": [
+      "Pommes Frites",
+      "Alternativbeilage",
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße Dressing",
+      "Obst (Äpfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-06",
+    "location": "htwcrb",
+    "counter": "Menü 1",
+    "meal": "Allgäuer Käsespätzle mit Zwiebeln und Petersilie",
+    "components": [
+      "Blattsalat",
+      "Kräuterdressing",
+      "Obst"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-06",
+    "location": "htwcrb",
+    "counter": "Menü 2",
+    "meal": "Seelachsfilet „paniert“ mit Kräuter-Dip",
+    "components": [
+      "Salzkartoffeln",
+      "Blattsalat",
+      "Dressing mit Saure Sahne",
+      "Dessert siehe Aushang"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "fish"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-06",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Lammhüfte in Tomaten-Curry-Buttersoße",
+    "components": [
+      "Jasminreis"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "beef"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-06",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Schaschlik vom Schwein mit Bratkartoffeln",
+    "components": [
+      "Solange der Vorrat reicht!"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "pork"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-06",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "KlimaTeller: Bunter Blattsalatteller mit Balsamico-Dressing",
+    "components": [
+      "Gebackenes Fischfilet",
+      "Zitrone"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-06",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Mac & Cheese",
+    "components": [
+      "Bunt gemischter Blattsalat",
+      "Weiße Salatsoße Dressing",
+      "Klare Salatsoße",
+      "Obst (Äpfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-06",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Paniertes Schnitzel vom Schwein mit Jägersoße",
+    "components": [
+      "Pommes Frites",
+      "Krautsalat",
+      "Schoko-Quark"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "pork"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-10",
+    "location": "htwcrb",
+    "counter": "Menü 1",
+    "meal": "KlimaTeller: Spaghetti mit Zucchini, Paprika, Tomaten und Käse",
+    "components": [
+      "Blattsalat",
+      "Kräuterdressing",
+      "Obst"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-10",
+    "location": "htwcrb",
+    "counter": "Menü 2",
+    "meal": "Pfannengyros (Putenfleisch) mit Tzatziki",
+    "components": [
+      "Reis",
+      "Weisskrautsalat",
+      "Dessert siehe Aushang"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-10",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Lachsfilet mit Dill-Sahnesoße",
+    "components": [
+      "Cous Cous „a la Fenchel“"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "fish"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-10",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Lammhüfte in Tomaten-Curry-Buttersoße mit Jasminreis",
+    "components": [
+      "Solange der Vorrat reicht!"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "beef"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-10",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "KlimaTeller: Veganer Kartoffel-Gemüse Gratin",
+    "components": [
+      "Bunt gemischter Blattsalat",
+      "Balsamico-Dressing"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-10",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Broccoli-Käse-Medaillon mit Chili-Kräuterdip",
+    "components": [
+      "Pommes Frites",
+      "Bohnensalat",
+      "Schoko-Birnen-Quark"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "sheets"
+  },
+  {
+    "date": "2025-06-10",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Scharfes Hühnercurry",
+    "components": [
+      "Reis (aus biologischem Anbau)",
+      "Bunt gemischter Blattsalat",
+      "Weiße Salatsoße Dressing",
+      "Klare Salatsoße",
+      "Obst (Äpfel aus biologischem Anbau)"
+    ],
+    "prices": {},
+    "notices": [],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "sheets"
+  },
+  {
+    "date": "2027-01-04",
+    "location": "b4r1sta",
+    "counter": "Café B4.r1sta",
+    "meal": "Chili-Pasta mit Knoblauch",
+    "components": [],
+    "prices": {},
+    "notices": [
+      "kn",
+      "pi",
+      "vn",
+      "we"
+    ],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-04",
+    "location": "b4r1sta",
+    "counter": "Café B4.r1sta (Abendessen)",
+    "meal": "„rein pflanzlich“ Chili sin carne",
+    "components": [
+      "Nachos"
+    ],
+    "prices": {},
+    "notices": [
+      "fs",
+      "gv",
+      "kn",
+      "ve",
+      "vn"
+    ],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-04",
+    "location": "hbk",
+    "counter": "Menü 1",
+    "meal": "„rein pflanzlich“ Hackrolle mit Tomaten-Füllung",
+    "components": [
+      "Hausgemachter Kartoffelstampf",
+      "Braune Soße"
+    ],
+    "prices": {
+      "s": "3,65",
+      "m": "6,70",
+      "g": "9,35"
+    },
+    "notices": [
+      "ha",
+      "snf",
+      "so",
+      "vn",
+      "we"
+    ],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-04",
+    "location": "hbk",
+    "counter": "Menü 2",
+    "meal": "Chili-Pasta mit Knoblauch",
+    "components": [
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße",
+      "Obst"
+    ],
+    "prices": {
+      "s": "3,10",
+      "m": "5,60",
+      "g": "7,80"
+    },
+    "notices": [
+      "fs",
+      "kn",
+      "la",
+      "pi",
+      "snf",
+      "vn",
+      "we"
+    ],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-04",
+    "location": "hom",
+    "counter": "Menü 1",
+    "meal": "Rote Currywurst",
+    "components": [
+      "Pommes Frites/Alternative",
+      "Salat",
+      "Dressing",
+      "Dessert"
+    ],
+    "prices": {
+      "s": "3,65",
+      "m": "6,70",
+      "g": "9,35"
+    },
+    "notices": [
+      "gv",
+      "kn",
+      "la",
+      "sl",
+      "sm",
+      "snf",
+      "so",
+      "sw",
+      "swf",
+      "we"
+    ],
+    "dietary": [
+      "pork"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-04",
+    "location": "hom",
+    "counter": "Menü 2",
+    "meal": "Gerstoni-Kürbispfanne rein pflanzlich",
+    "components": [
+      "mit Kräutern",
+      "Mandelsahne",
+      "Salat",
+      "Dressing",
+      "Obst"
+    ],
+    "prices": {
+      "s": "3,10",
+      "m": "5,60",
+      "g": "7,80"
+    },
+    "notices": [
+      "ge",
+      "gl",
+      "kn",
+      "ma",
+      "sl",
+      "snf",
+      "sw"
+    ],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-04",
+    "location": "hom",
+    "counter": "Wahlessen",
+    "meal": "Bunter Salatteller",
+    "components": [
+      "mit geriebenem Cheddar",
+      "und Brötchen"
+    ],
+    "prices": {
+      "s": "4,50",
+      "m": "5,65",
+      "g": "6,35"
+    },
+    "notices": [
+      "gl",
+      "la",
+      "se"
+    ],
+    "dietary": [],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-04",
+    "location": "htwcas",
+    "counter": "Menü 1",
+    "meal": "Kassler (Schwein)",
+    "components": [
+      "mit einer Honig-Senfsoße",
+      "dazu Kartoffel-Wirsing-Pfanne aus dem Ofen gebacken",
+      "Blattsalat",
+      "Joghurtdressing",
+      "Kräuterdressing",
+      "Tagesdessert"
+    ],
+    "prices": {
+      "s": "3,60",
+      "m": "6,70",
+      "g": "9,35"
+    },
+    "notices": [
+      "fs",
+      "gv",
+      "kn",
+      "la",
+      "snf",
+      "su",
+      "sw",
+      "swf",
+      "we"
+    ],
+    "dietary": [
+      "pork"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-04",
+    "location": "htwcas",
+    "counter": "Menü 2",
+    "meal": "„rein pflanzlich“:",
+    "components": [
+      "Pasta mit gerösteter Paprikasoße und knusprigen Kichererbsen",
+      "Blattsalat",
+      "Joghurtdressing",
+      "Kräuterdressing",
+      "Obst"
+    ],
+    "prices": {
+      "s": "3,10",
+      "m": "5,60",
+      "g": "7,80"
+    },
+    "notices": [
+      "fs",
+      "gv",
+      "kn",
+      "ks",
+      "la",
+      "snf",
+      "su",
+      "sw",
+      "we"
+    ],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-04",
+    "location": "htwcas",
+    "counter": "Wahlessen",
+    "meal": "Gebratene Kartoffelgnocchi",
+    "components": [
+      "mit einer Frischkäse-Creme",
+      "dazu Rucola"
+    ],
+    "prices": {},
+    "notices": [
+      "la",
+      "we"
+    ],
+    "dietary": [],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-04",
+    "location": "htwcas",
+    "counter": "Wahlessen",
+    "meal": "Tagesaktuell",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-04",
+    "location": "htwcrb",
+    "counter": "Menü 1",
+    "meal": "Paniertes Seelachsfilet",
+    "components": [
+      "Kartoffeln in Sahnelauchsoße",
+      "Blattsalat",
+      "Dressing mit Saure Sahne",
+      "Tagesdessert"
+    ],
+    "prices": {
+      "s": "3,60",
+      "m": "6,70",
+      "g": "9,35"
+    },
+    "notices": [
+      "ba",
+      "ei",
+      "fi",
+      "fnf",
+      "fs",
+      "la",
+      "sm",
+      "snf",
+      "we"
+    ],
+    "dietary": [
+      "fish"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-04",
+    "location": "htwcrb",
+    "counter": "Menü 2",
+    "meal": "„rein pflanzlich“ Chili-Gemüse",
+    "components": [
+      "Cous Cous",
+      "Blattsalat",
+      "Obst"
+    ],
+    "prices": {
+      "s": "3,10",
+      "m": "5,60",
+      "g": "7,80"
+    },
+    "notices": [
+      "ks",
+      "we"
+    ],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-04",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Gebratener Chilli Lyoner mit Ketchup oder Senf",
+    "components": [
+      "Bratkartoffeln"
+    ],
+    "prices": {},
+    "notices": [
+      "snf"
+    ],
+    "dietary": [],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-04",
+    "location": "htwgtb",
+    "counter": "Menü 1",
+    "meal": "Mini Bifteki vom Rind",
+    "components": [
+      "Chili-Kräuterdip",
+      "Pommes Frites",
+      "Alternativbeilage",
+      "Bunter Weißkrautsalat",
+      "Grieß-Pudding"
+    ],
+    "prices": {
+      "s": "3,65",
+      "m": "6,70",
+      "g": "9,35"
+    },
+    "notices": [
+      "azf",
+      "ba",
+      "ei",
+      "la",
+      "sm",
+      "snf",
+      "so",
+      "we"
+    ],
+    "dietary": [
+      "beef"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-04",
+    "location": "htwgtb",
+    "counter": "Menü 2",
+    "meal": "Chili-Pasta mit Knoblauch",
+    "components": [
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße",
+      "Obst"
+    ],
+    "prices": {
+      "s": "3,10",
+      "m": "5,60",
+      "g": "7,80"
+    },
+    "notices": [
+      "fs",
+      "kn",
+      "la",
+      "pi",
+      "snf",
+      "vn",
+      "we"
+    ],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-04",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Pfannengyros Hähnchen/Soja",
+    "components": [
+      "Knoblauchsoße",
+      "Krautsalat",
+      "Pommes Frites"
+    ],
+    "prices": {},
+    "notices": [
+      "azf",
+      "ba",
+      "ei",
+      "fs",
+      "gf",
+      "kn",
+      "la",
+      "sl",
+      "sm",
+      "snf",
+      "so",
+      "we"
+    ],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-04",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Mini Bifteki vom Rind",
+    "components": [
+      "Chili-Kräuterdip",
+      "Pommes Frites",
+      "Alternativbeilage",
+      "Bunter Weißkrautsalat",
+      "Grieß-Pudding"
+    ],
+    "prices": {
+      "s": "3,65",
+      "m": "6,70",
+      "g": "9,35"
+    },
+    "notices": [
+      "azf",
+      "ba",
+      "ei",
+      "la",
+      "sm",
+      "snf",
+      "so",
+      "we"
+    ],
+    "dietary": [
+      "beef"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-04",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Chili-Pasta mit Knoblauch",
+    "components": [
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße",
+      "Obst"
+    ],
+    "prices": {
+      "s": "3,10",
+      "m": "5,60",
+      "g": "7,80"
+    },
+    "notices": [
+      "fs",
+      "kn",
+      "la",
+      "pi",
+      "snf",
+      "vn",
+      "we"
+    ],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-04",
+    "location": "sb",
+    "counter": "Wahlessen",
+    "meal": "Indisches Butter Chicken",
+    "components": [
+      "Basmatireis"
+    ],
+    "prices": {},
+    "notices": [
+      "gf",
+      "kn",
+      "la"
+    ],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-04",
+    "location": "sb",
+    "counter": "Wahlessen",
+    "meal": "Salatbuffet",
+    "components": [
+      "Tomatensalat",
+      "Weisskraut",
+      "Gurken",
+      "Zwiebelringe",
+      "Karotten",
+      "Gemischter Paprika",
+      "Mais",
+      "Peperoni",
+      "Lollo Bianco",
+      "Lollo Rosso",
+      "Radicchio",
+      "Klare Salatsoße"
+    ],
+    "prices": {
+      "s": "3,70",
+      "m": "4,90",
+      "g": "5,70"
+    },
+    "notices": [
+      "snf"
+    ],
+    "dietary": [],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-04",
+    "location": "sb",
+    "counter": "Wahlessen",
+    "meal": "„rein pflanzlich“ Hackrolle mit Tomaten-Füllung",
+    "components": [
+      "Hausgemachter Kartoffelstampf",
+      "Braune Soße"
+    ],
+    "prices": {},
+    "notices": [
+      "ha",
+      "snf",
+      "so",
+      "vn",
+      "we"
+    ],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-05",
+    "location": "b4r1sta",
+    "counter": "Café B4.r1sta",
+    "meal": "Chili sin carne",
+    "components": [
+      "Nachos"
+    ],
+    "prices": {},
+    "notices": [
+      "fs",
+      "gv",
+      "kn",
+      "ve",
+      "vn"
+    ],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-05",
+    "location": "b4r1sta",
+    "counter": "Café B4.r1sta (Abendessen)",
+    "meal": "„rein pflanzlich“ Fagottini mit Tomaten-Basilikumfüllung",
+    "components": [
+      "Gemüse-Tomatensoße",
+      "Geriebener Käse"
+    ],
+    "prices": {},
+    "notices": [
+      "fs",
+      "kn",
+      "la",
+      "vn",
+      "we"
+    ],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-05",
+    "location": "hbk",
+    "counter": "Menü 1",
+    "meal": "Chili sin carne",
+    "components": [
+      "Nachos",
+      "Karottensalat",
+      "Sahnepudding"
+    ],
+    "prices": {
+      "s": "3,65",
+      "m": "6,70",
+      "g": "9,35"
+    },
+    "notices": [
+      "ei",
+      "fs",
+      "gv",
+      "kn",
+      "la",
+      "sm",
+      "snf",
+      "ve",
+      "vn",
+      "we"
+    ],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-05",
+    "location": "hbk",
+    "counter": "Menü 2",
+    "meal": "Pasta„Boccolotti“",
+    "components": [
+      "Tomatensoße",
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Obst"
+    ],
+    "prices": {
+      "s": "3,65",
+      "m": "6,70",
+      "g": "9,35"
+    },
+    "notices": [
+      "fs",
+      "snf",
+      "we"
+    ],
+    "dietary": [],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-05",
+    "location": "hom",
+    "counter": "Menü 1",
+    "meal": "Veggie Day: Feurige Paprika-Pilzpfanne",
+    "components": [
+      "Reis oder Dampfkartoffel",
+      "Salat",
+      "Dressing",
+      "Dessert"
+    ],
+    "prices": {
+      "s": "3,65",
+      "m": "6,70",
+      "g": "9,35"
+    },
+    "notices": [
+      "kn",
+      "sl",
+      "snf",
+      "sw"
+    ],
+    "dietary": [
+      "vegetarian"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-05",
+    "location": "hom",
+    "counter": "Menü 2",
+    "meal": "Veggie Day: Cheese-Teigwaren mit Röstzwiebeln",
+    "components": [
+      "Salat",
+      "Dressing",
+      "Obst"
+    ],
+    "prices": {
+      "s": "3,10",
+      "m": "5,60",
+      "g": "7,80"
+    },
+    "notices": [
+      "gl",
+      "kn",
+      "la",
+      "sl",
+      "snf",
+      "we"
+    ],
+    "dietary": [
+      "vegetarian"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-05",
+    "location": "hom",
+    "counter": "Wahlessen",
+    "meal": "Bunter Salatteller mit Chili-Glasnudeln",
+    "components": [
+      "und Avocado-Quinoa Topping",
+      "Brötchen"
+    ],
+    "prices": {
+      "s": "4,50",
+      "m": "5,65",
+      "g": "6,35"
+    },
+    "notices": [
+      "ao",
+      "fs",
+      "gl",
+      "kn",
+      "su",
+      "sw"
+    ],
+    "dietary": [],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-05",
+    "location": "hom",
+    "counter": "Wahlessen",
+    "meal": "Pizza vegetarisch",
+    "components": [
+      "auf Vorbestellung",
+      "bis spätestens 10:45 Uhr (06841 1627486)"
+    ],
+    "prices": {
+      "s": "4,60",
+      "m": "5,75",
+      "g": "6,45"
+    },
+    "notices": [],
+    "dietary": [
+      "vegetarian"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-05",
+    "location": "htwcas",
+    "counter": "Menü 1",
+    "meal": "Pasta „Spaghetti“",
+    "components": [
+      "mit Bolognesesoße vom Rind dazu geriebener Käse",
+      "Blattsalat",
+      "Joghurtdressing",
+      "Kräuterdressing",
+      "Tagesdessert"
+    ],
+    "prices": {
+      "s": "3,60",
+      "m": "6,70",
+      "g": "9,35"
+    },
+    "notices": [
+      "fs",
+      "gv",
+      "kn",
+      "ks",
+      "la",
+      "sl",
+      "snf",
+      "su",
+      "sw",
+      "we"
+    ],
+    "dietary": [],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-05",
+    "location": "htwcas",
+    "counter": "Menü 2",
+    "meal": "„rein pflanzlich“: Gemüse-Paella mit Oliven und Artischocken",
+    "components": [
+      "Blattsalat",
+      "Joghurtdressing",
+      "Kräuterdressing",
+      "Obst"
+    ],
+    "prices": {
+      "s": "3,10",
+      "m": "5,60",
+      "g": "7,80"
+    },
+    "notices": [
+      "al",
+      "bl",
+      "fs",
+      "gv",
+      "kn",
+      "la",
+      "snf",
+      "su",
+      "sw",
+      "we"
+    ],
+    "dietary": [
+      "vegan",
+      "vegetarian",
+      "alcohol"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-05",
+    "location": "htwcas",
+    "counter": "Wahlessen",
+    "meal": "Hähnchenbrustfilet in Tomaten-Sahnesoße mit Hartkäse",
+    "components": [
+      "dazu Pasta „Penne“"
+    ],
+    "prices": {},
+    "notices": [
+      "gf",
+      "kn",
+      "la",
+      "we"
+    ],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-05",
+    "location": "htwcas",
+    "counter": "Wahlessen",
+    "meal": "Tagesaktuell",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-05",
+    "location": "htwcrb",
+    "counter": "Menü 1",
+    "meal": "Gebratene Käsewurst",
+    "components": [
+      "Senf/Ketchup/Mayonnaise",
+      "Pommes Wedges",
+      "Karottensalat",
+      "Tagesdessert"
+    ],
+    "prices": {
+      "s": "3,60",
+      "m": "6,70",
+      "g": "9,35"
+    },
+    "notices": [
+      "ei",
+      "kn",
+      "la",
+      "ph",
+      "sm",
+      "snf",
+      "swf",
+      "we"
+    ],
+    "dietary": [
+      "pork"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-05",
+    "location": "htwcrb",
+    "counter": "Menü 2",
+    "meal": "Käsespätzle mit Röstzwiebeln",
+    "components": [
+      "Blattsalat",
+      "Kräuterdressing",
+      "Obst"
+    ],
+    "prices": {
+      "s": "3,10",
+      "m": "5,60",
+      "g": "7,80"
+    },
+    "notices": [
+      "ei",
+      "kn",
+      "la",
+      "sl",
+      "snf",
+      "so",
+      "we"
+    ],
+    "dietary": [],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-05",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Flammkuchen „Elsässer Art“",
+    "components": [],
+    "prices": {
+      "s": "4,20",
+      "m": "5,35",
+      "g": "6,05"
+    },
+    "notices": [
+      "ao",
+      "ks",
+      "la",
+      "swf",
+      "we"
+    ],
+    "dietary": [
+      "pork"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-05",
+    "location": "htwgtb",
+    "counter": "Menü 1",
+    "meal": "Hähnchenbrustfilet \" Toscana“",
+    "components": [
+      "Tomatensoße mit Gemüse",
+      "Reis",
+      "Alternativbeilage",
+      "Bunt gemischter Blattsalat",
+      "Weiße Salatsoße",
+      "Klare Salatsoße",
+      "Obst"
+    ],
+    "prices": {
+      "s": "3,65",
+      "m": "6,70",
+      "g": "9,35"
+    },
+    "notices": [
+      "fs",
+      "gf",
+      "kn",
+      "la",
+      "snf"
+    ],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-05",
+    "location": "htwgtb",
+    "counter": "Menü 2",
+    "meal": "Chili sin carne",
+    "components": [
+      "Nachos",
+      "Karottensalat",
+      "Sahnepudding"
+    ],
+    "prices": {
+      "s": "3,10",
+      "m": "5,60",
+      "g": "7,80"
+    },
+    "notices": [
+      "ei",
+      "fs",
+      "gv",
+      "kn",
+      "la",
+      "sm",
+      "snf",
+      "ve",
+      "vn",
+      "we"
+    ],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-05",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Bunter Gemüseteller",
+    "components": [
+      "„rein pflanzlich“ Kräuter-Dip",
+      "Süsskartoffel Pommes"
+    ],
+    "prices": {},
+    "notices": [
+      "ao",
+      "so",
+      "vn"
+    ],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-05",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Hähnchenbrustfilet \" Toscana“",
+    "components": [
+      "Tomatensoße mit Gemüse",
+      "Reis",
+      "Alternativbeilage",
+      "Bunt gemischter Blattsalat",
+      "Weiße Salatsoße",
+      "Klare Salatsoße",
+      "Obst"
+    ],
+    "prices": {
+      "s": "3,65",
+      "m": "6,70",
+      "g": "9,35"
+    },
+    "notices": [
+      "fs",
+      "gf",
+      "kn",
+      "la",
+      "snf"
+    ],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-05",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Chili sin carne",
+    "components": [
+      "Nachos",
+      "Karottensalat",
+      "Sahnepudding"
+    ],
+    "prices": {
+      "s": "3,10",
+      "m": "5,60",
+      "g": "7,80"
+    },
+    "notices": [
+      "ei",
+      "fs",
+      "gv",
+      "kn",
+      "la",
+      "sm",
+      "snf",
+      "ve",
+      "vn",
+      "we"
+    ],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-05",
+    "location": "sb",
+    "counter": "Wahlessen",
+    "meal": "Bulgur-Tomaten-Rucolasalat mit Schweinerückensteak",
+    "components": [],
+    "prices": {},
+    "notices": [
+      "ao",
+      "su",
+      "sw",
+      "swf",
+      "we"
+    ],
+    "dietary": [
+      "pork"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-05",
+    "location": "sb",
+    "counter": "Wahlessen",
+    "meal": "Pizza vegetarisch mit Oliven, Paprika,Broccoli und getrockneten Tomaten",
+    "components": [],
+    "prices": {},
+    "notices": [
+      "ao",
+      "bl",
+      "la",
+      "we"
+    ],
+    "dietary": [
+      "vegetarian"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-05",
+    "location": "sb",
+    "counter": "Wahlessen",
+    "meal": "Pizza „Diavolo“ mit Peperoni, Salami und Paprika",
+    "components": [],
+    "prices": {},
+    "notices": [
+      "ao",
+      "fs",
+      "ks",
+      "la",
+      "swf",
+      "we"
+    ],
+    "dietary": [
+      "pork"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-05",
+    "location": "sb",
+    "counter": "Wahlessen",
+    "meal": "Salatbuffet",
+    "components": [
+      "Tomatensalat",
+      "Weisskraut",
+      "Gurken",
+      "Zwiebelringe",
+      "Karotten",
+      "Gemischter Paprika",
+      "Mais",
+      "Peperoni",
+      "Romasalat",
+      "Kopfsalat",
+      "Radicchio",
+      "Klare Salatsoße"
+    ],
+    "prices": {
+      "s": "3,70",
+      "m": "4,90",
+      "g": "5,70"
+    },
+    "notices": [
+      "snf"
+    ],
+    "dietary": [],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-06",
+    "location": "b4r1sta",
+    "counter": "Café B4.r1sta",
+    "meal": "„rein pflanzlich“ Paprika-Pilzgulasch",
+    "components": [
+      "Bulgur"
+    ],
+    "prices": {},
+    "notices": [
+      "kn",
+      "we"
+    ],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-06",
+    "location": "b4r1sta",
+    "counter": "Café B4.r1sta (Abendessen)",
+    "meal": "Gebratener Reis",
+    "components": [],
+    "prices": {},
+    "notices": [
+      "ei",
+      "gv",
+      "ks",
+      "se",
+      "sl",
+      "snf",
+      "so",
+      "we"
+    ],
+    "dietary": [],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-06",
+    "location": "hbk",
+    "counter": "Menü 1",
+    "meal": "„rein pflanzlich“ Paprika-Pilzgulasch",
+    "components": [
+      "Bulgur",
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Obst"
+    ],
+    "prices": {
+      "s": "3,65",
+      "m": "6,70",
+      "g": "9,35"
+    },
+    "notices": [
+      "kn",
+      "snf",
+      "we"
+    ],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-06",
+    "location": "hbk",
+    "counter": "Menü 2",
+    "meal": "Punjabi Rajma (Indisches Gericht)",
+    "components": [
+      "Reis",
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße",
+      "Obst"
+    ],
+    "prices": {
+      "s": "3,10",
+      "m": "5,60",
+      "g": "7,80"
+    },
+    "notices": [
+      "fs",
+      "kn",
+      "la",
+      "snf",
+      "we"
+    ],
+    "dietary": [],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-06",
+    "location": "hom",
+    "counter": "Menü 1",
+    "meal": "Bologneser Nudelgratin",
+    "components": [
+      "Tomaten-Basilikumsauce",
+      "Salat",
+      "Dressing",
+      "Dessert"
+    ],
+    "prices": {
+      "s": "3,65",
+      "m": "6,70",
+      "g": "9,35"
+    },
+    "notices": [
+      "kn",
+      "la",
+      "sl",
+      "snf",
+      "sw",
+      "we"
+    ],
+    "dietary": [],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-06",
+    "location": "hom",
+    "counter": "Menü 2",
+    "meal": "Engadiner Pilzragout",
+    "components": [
+      "Petersilienknödel",
+      "Salat",
+      "Dressing",
+      "Obst"
+    ],
+    "prices": {
+      "s": "3,10",
+      "m": "5,60",
+      "g": "7,80"
+    },
+    "notices": [
+      "ei",
+      "ha",
+      "sl",
+      "snf",
+      "sw"
+    ],
+    "dietary": [],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-06",
+    "location": "hom",
+    "counter": "Wahlessen",
+    "meal": "Bunter Salatteller",
+    "components": [
+      "mit Thymian-Mozzarellastreifen",
+      "und Brötchen"
+    ],
+    "prices": {
+      "s": "4,50",
+      "m": "5,65",
+      "g": "6,35"
+    },
+    "notices": [
+      "gl",
+      "la",
+      "lab",
+      "se"
+    ],
+    "dietary": [],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-06",
+    "location": "hom",
+    "counter": "Wahlessen",
+    "meal": "Pizza Salami",
+    "components": [
+      "oder Pizza vegetarisch",
+      "auf Vorbestellung",
+      "bis spätestens 10:45 Uhr (06841 1627486)"
+    ],
+    "prices": {
+      "s": "5,10",
+      "m": "6,25",
+      "g": "6,95"
+    },
+    "notices": [],
+    "dietary": [
+      "pork"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-06",
+    "location": "htwcas",
+    "counter": "Menü 1",
+    "meal": "Curry Wurst vom Rind",
+    "components": [
+      "dazu Pommes Frites",
+      "Blattsalat",
+      "Joghurtdressing",
+      "Kräuterdressing",
+      "Tagesdessert"
+    ],
+    "prices": {
+      "s": "3,60",
+      "m": "6,70",
+      "g": "9,35"
+    },
+    "notices": [
+      "ao",
+      "ba",
+      "fs",
+      "gv",
+      "kn",
+      "ks",
+      "la",
+      "sl",
+      "sm",
+      "snf",
+      "su",
+      "sw",
+      "we"
+    ],
+    "dietary": [
+      "beef"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-06",
+    "location": "htwcas",
+    "counter": "Menü 2",
+    "meal": "Chili-Spaghetti mit Rucola und Sonnenblumenkernen",
+    "components": [
+      "Blattsalat",
+      "Joghurtdressing",
+      "Kräuterdressing",
+      "Obst"
+    ],
+    "prices": {
+      "s": "3,10",
+      "m": "5,60",
+      "g": "7,80"
+    },
+    "notices": [
+      "fs",
+      "gv",
+      "kn",
+      "la",
+      "ma",
+      "snf",
+      "su",
+      "sw",
+      "we"
+    ],
+    "dietary": [],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-06",
+    "location": "htwcas",
+    "counter": "Wahlessen",
+    "meal": "Burrito mit Rindfleisch",
+    "components": [],
+    "prices": {},
+    "notices": [
+      "ba",
+      "kn",
+      "ks",
+      "la",
+      "snf",
+      "we"
+    ],
+    "dietary": [
+      "beef"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-06",
+    "location": "htwcas",
+    "counter": "Wahlessen",
+    "meal": "Jeden Mittwoch in der Mensa „Löffelzeit“- Suppe oder Eintopf:",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-06",
+    "location": "htwcrb",
+    "counter": "Menü 1",
+    "meal": "Putengeschnetzeltes in Currysoße",
+    "components": [
+      "Basmatireis",
+      "Blattsalat",
+      "Dressing mit Saure Sahne",
+      "Tagesdessert"
+    ],
+    "prices": {
+      "s": "3,60",
+      "m": "6,70",
+      "g": "9,35"
+    },
+    "notices": [
+      "ao",
+      "ei",
+      "fs",
+      "gf",
+      "kn",
+      "ks",
+      "la",
+      "sl",
+      "sm",
+      "snf",
+      "su",
+      "sw",
+      "we"
+    ],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-06",
+    "location": "htwcrb",
+    "counter": "Menü 2",
+    "meal": "„rein pflanzlich“ Asiatische Eblypfanne mit Cashewkernen",
+    "components": [
+      "Blattsalat",
+      "Kräuterdressing",
+      "Obst"
+    ],
+    "prices": {
+      "s": "3,10",
+      "m": "5,60",
+      "g": "7,80"
+    },
+    "notices": [
+      "al",
+      "kas",
+      "kn",
+      "snf",
+      "so",
+      "sw",
+      "we"
+    ],
+    "dietary": [
+      "vegan",
+      "vegetarian",
+      "alcohol"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-06",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Pommes Loaded (Käsesoße, Rinderhack, Tomaten, Gurken, Jalapenos)",
+    "components": [],
+    "prices": {},
+    "notices": [
+      "fs",
+      "la",
+      "we"
+    ],
+    "dietary": [
+      "beef"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-06",
+    "location": "htwgtb",
+    "counter": "Menü 1",
+    "meal": "Gebackener Fleischkäse „italienischer Art“",
+    "components": [
+      "Ketchup",
+      "Pommes Frites",
+      "Alternativbeilage",
+      "Bohnensalat",
+      "Himbeerquark"
+    ],
+    "prices": {
+      "s": "3,65",
+      "m": "6,70",
+      "g": "9,35"
+    },
+    "notices": [
+      "ba",
+      "ei",
+      "fs",
+      "la",
+      "sm",
+      "snf",
+      "swf",
+      "we"
+    ],
+    "dietary": [
+      "pork"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-06",
+    "location": "htwgtb",
+    "counter": "Menü 2",
+    "meal": "Punjabi Rajma (Indisches Gericht)",
+    "components": [
+      "Reis",
+      "Bunter Rohkostsalat",
+      "Aprikosenkompott"
+    ],
+    "prices": {
+      "s": "3,10",
+      "m": "5,60",
+      "g": "7,80"
+    },
+    "notices": [
+      "ao",
+      "ei",
+      "fs",
+      "kn",
+      "la",
+      "sm",
+      "snf",
+      "we"
+    ],
+    "dietary": [],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-06",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Schupfnudeln „Mexikanische Art“",
+    "components": [],
+    "prices": {},
+    "notices": [
+      "ei",
+      "swf",
+      "we"
+    ],
+    "dietary": [
+      "pork"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-06",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Gebackener Fleischkäse „italienischer Art“",
+    "components": [
+      "Ketchup",
+      "Pommes Frites",
+      "Alternativbeilage",
+      "Bohnensalat",
+      "Himbeerquark"
+    ],
+    "prices": {
+      "s": "3,65",
+      "m": "6,70",
+      "g": "9,35"
+    },
+    "notices": [
+      "ba",
+      "ei",
+      "fs",
+      "la",
+      "sm",
+      "snf",
+      "swf",
+      "we"
+    ],
+    "dietary": [
+      "pork"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-06",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Punjabi Rajma (Indisches Gericht)",
+    "components": [
+      "Reis",
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße",
+      "Obst"
+    ],
+    "prices": {
+      "s": "3,10",
+      "m": "5,60",
+      "g": "7,80"
+    },
+    "notices": [
+      "fs",
+      "kn",
+      "la",
+      "snf",
+      "we"
+    ],
+    "dietary": [],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-06",
+    "location": "sb",
+    "counter": "Wahlessen",
+    "meal": "Burrito mit Hähnchenbrust",
+    "components": [],
+    "prices": {},
+    "notices": [
+      "fs",
+      "gf",
+      "la",
+      "ph",
+      "snf",
+      "we"
+    ],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-06",
+    "location": "sb",
+    "counter": "Wahlessen",
+    "meal": "Salatbuffet",
+    "components": [
+      "Tomatensalat",
+      "Weisskraut",
+      "Gurken",
+      "Zwiebelringe",
+      "Karotten",
+      "Gemischter Paprika",
+      "Mais",
+      "Peperoni",
+      "Lollo Bianco",
+      "Eichblattsalat",
+      "Radicchio",
+      "Klare Salatsoße"
+    ],
+    "prices": {
+      "s": "3,70",
+      "m": "4,90",
+      "g": "5,70"
+    },
+    "notices": [
+      "snf"
+    ],
+    "dietary": [],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-06",
+    "location": "sb",
+    "counter": "Wahlessen",
+    "meal": "„rein pflanzlich“ Spaghetti „Primavera“",
+    "components": [],
+    "prices": {},
+    "notices": [
+      "kn",
+      "se",
+      "so",
+      "we"
+    ],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-07",
+    "location": "b4r1sta",
+    "counter": "Café B4.r1sta",
+    "meal": "„rein pflanzlich“ Erdnusspfännchen mit Gemüse und Soja",
+    "components": [
+      "Basmatireis"
+    ],
+    "prices": {},
+    "notices": [
+      "en",
+      "kn",
+      "so",
+      "we"
+    ],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-07",
+    "location": "b4r1sta",
+    "counter": "Café B4.r1sta (Abendessen)",
+    "meal": "„rein pflanzlich“ Hausgemachte Kartoffelsuppe",
+    "components": [
+      "Tofuwürfel",
+      "Körnerbrötchen"
+    ],
+    "prices": {
+      "s": "4,05",
+      "m": "5,55",
+      "g": "6,50"
+    },
+    "notices": [
+      "ao",
+      "ge",
+      "ro",
+      "se",
+      "sl",
+      "so",
+      "we"
+    ],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-07",
+    "location": "hbk",
+    "counter": "Menü 1",
+    "meal": "„rein pflanzlich“ Erdnusspfännchen mit Gemüse und Soja",
+    "components": [
+      "Basmatireis",
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Obst"
+    ],
+    "prices": {
+      "s": "3,65",
+      "m": "6,70",
+      "g": "9,35"
+    },
+    "notices": [
+      "en",
+      "kn",
+      "snf",
+      "so",
+      "we"
+    ],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-07",
+    "location": "hbk",
+    "counter": "Menü 2",
+    "meal": "„rein pflanzlich“ Gemüse-Paella",
+    "components": [
+      "Kräuterdip",
+      "Pusztasalat",
+      "Pudding Karamel"
+    ],
+    "prices": {
+      "s": "3,10",
+      "m": "5,60",
+      "g": "7,80"
+    },
+    "notices": [
+      "ei",
+      "fs",
+      "kn",
+      "la",
+      "sm",
+      "snf",
+      "vn",
+      "we"
+    ],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-07",
+    "location": "hom",
+    "counter": "Menü 1",
+    "meal": "Paniertes Schweineschnitzel",
+    "components": [
+      "Paprika-Champignonsauce",
+      "Pommes Frites/Alternative",
+      "Salat",
+      "Dressing",
+      "Dessert"
+    ],
+    "prices": {
+      "s": "3,65",
+      "m": "6,70",
+      "g": "9,35"
+    },
+    "notices": [
+      "gl",
+      "kn",
+      "sl",
+      "snf",
+      "swf"
+    ],
+    "dietary": [
+      "pork"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-07",
+    "location": "hom",
+    "counter": "Menü 2",
+    "meal": "Thai-Gemüsecurry",
+    "components": [
+      "mit Mandelreis",
+      "Salat",
+      "Dressing",
+      "Obst"
+    ],
+    "prices": {
+      "s": "3,10",
+      "m": "5,60",
+      "g": "7,80"
+    },
+    "notices": [
+      "kn",
+      "ma",
+      "sl",
+      "snf",
+      "sw"
+    ],
+    "dietary": [],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-07",
+    "location": "hom",
+    "counter": "Wahlessen",
+    "meal": "Bunter Salat mit karamellisierten Walnüssen",
+    "components": [
+      "und geriebenem Gouda",
+      "Brötchen"
+    ],
+    "prices": {
+      "s": "4,70",
+      "m": "5,85",
+      "g": "6,55"
+    },
+    "notices": [
+      "gl",
+      "la",
+      "se",
+      "wa"
+    ],
+    "dietary": [],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-07",
+    "location": "hom",
+    "counter": "Wahlessen",
+    "meal": "Pizza Salami",
+    "components": [
+      "oder Pizza vegetarisch",
+      "auf Vorbestellung",
+      "bis spätestens 10:45 Uhr (06841 1627486)"
+    ],
+    "prices": {
+      "s": "5,10",
+      "m": "6,25",
+      "g": "6,95"
+    },
+    "notices": [],
+    "dietary": [
+      "pork"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-07",
+    "location": "htwcas",
+    "counter": "Menü 1",
+    "meal": "Buntes Putengeschnetzeltes mit Paprika, Champignons und Zucchini",
+    "components": [
+      "dazu Kräuter-Spätzle",
+      "Blattsalat",
+      "Joghurtdressing",
+      "Kräuterdressing",
+      "Tagesdessert"
+    ],
+    "prices": {
+      "s": "3,60",
+      "m": "6,70",
+      "g": "9,35"
+    },
+    "notices": [
+      "ei",
+      "fs",
+      "gf",
+      "gv",
+      "kn",
+      "la",
+      "snf",
+      "su",
+      "sw",
+      "we"
+    ],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-07",
+    "location": "htwcas",
+    "counter": "Menü 2",
+    "meal": "Kartoffeln aus dem Ofen mit würziger Marinade",
+    "components": [
+      "dazu Gemüse in einer Blumenkohl-Currysoße „rein pflanzlich“",
+      "Blattsalat",
+      "Joghurtdressing",
+      "Kräuterdressing",
+      "Obst"
+    ],
+    "prices": {
+      "s": "3,10",
+      "m": "5,60",
+      "g": "7,80"
+    },
+    "notices": [
+      "fs",
+      "gv",
+      "kn",
+      "la",
+      "sl",
+      "snf",
+      "su",
+      "sw",
+      "we"
+    ],
+    "dietary": [],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-07",
+    "location": "htwcas",
+    "counter": "Wahlessen",
+    "meal": "Grüne Buddha Bowl mit Quinoa, Zucchini, Zuckererbsenschoten, Basilikum und Süßkartoffeln",
+    "components": [
+      "mit einem Walnuss-Dressing"
+    ],
+    "prices": {},
+    "notices": [
+      "ei",
+      "la",
+      "sm",
+      "snf",
+      "su",
+      "sw",
+      "wa",
+      "we"
+    ],
+    "dietary": [],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-07",
+    "location": "htwcas",
+    "counter": "Wahlessen",
+    "meal": "Tagesaktuell",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-07",
+    "location": "htwcrb",
+    "counter": "Menü 1",
+    "meal": "Bolognese",
+    "components": [
+      "Pasta",
+      "Blattsalat",
+      "Dressing mit Saure Sahne",
+      "Tagesdessert"
+    ],
+    "prices": {
+      "s": "3,60",
+      "m": "6,70",
+      "g": "9,35"
+    },
+    "notices": [
+      "ei",
+      "fs",
+      "kn",
+      "ks",
+      "la",
+      "lab",
+      "sl",
+      "sm",
+      "snf",
+      "we"
+    ],
+    "dietary": [],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-07",
+    "location": "htwcrb",
+    "counter": "Menü 2",
+    "meal": "„rein pflanzlich“ Curry-Kartoffelgemüse-Topf",
+    "components": [
+      "Blattsalat",
+      "Kräuterdressing",
+      "Obst"
+    ],
+    "prices": {
+      "s": "3,10",
+      "m": "5,60",
+      "g": "7,80"
+    },
+    "notices": [
+      "ha",
+      "kn",
+      "snf"
+    ],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-07",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Schweinefiletpfanne",
+    "components": [
+      "in Rahmsoße",
+      "Spätzle"
+    ],
+    "prices": {},
+    "notices": [
+      "fs",
+      "la",
+      "snf",
+      "swf",
+      "we"
+    ],
+    "dietary": [
+      "pork"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-07",
+    "location": "htwgtb",
+    "counter": "Menü 1",
+    "meal": "Gulasch vom Hähnchen „Gärtnerin Art“",
+    "components": [
+      "Spätzle",
+      "Alternativbeilage",
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße",
+      "Obst"
+    ],
+    "prices": {
+      "s": "3,65",
+      "m": "6,70",
+      "g": "9,35"
+    },
+    "notices": [
+      "ei",
+      "fs",
+      "gf",
+      "la",
+      "snf",
+      "we"
+    ],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-07",
+    "location": "htwgtb",
+    "counter": "Menü 2",
+    "meal": "„rein pflanzlich“ Gemüse-Paella",
+    "components": [
+      "Kräuterdip",
+      "Pusztasalat",
+      "Pudding Karamel"
+    ],
+    "prices": {
+      "s": "3,10",
+      "m": "5,60",
+      "g": "7,80"
+    },
+    "notices": [
+      "ei",
+      "fs",
+      "kn",
+      "la",
+      "sm",
+      "snf",
+      "vn",
+      "we"
+    ],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-07",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "„rein pflanzlich“ Erdnusspfännchen mit Gemüse und Soja",
+    "components": [
+      "Basmatireis"
+    ],
+    "prices": {},
+    "notices": [
+      "en",
+      "kn",
+      "so",
+      "we"
+    ],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-07",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Gulasch vom Hähnchen „Gärtnerin Art“",
+    "components": [
+      "Spätzle",
+      "Alternativbeilage",
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße",
+      "Obst"
+    ],
+    "prices": {
+      "s": "3,65",
+      "m": "6,70",
+      "g": "9,35"
+    },
+    "notices": [
+      "ei",
+      "fs",
+      "gf",
+      "la",
+      "snf",
+      "we"
+    ],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-07",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "„rein pflanzlich“ Gemüse-Paella",
+    "components": [
+      "Kräuterdip",
+      "„rein pflanzlich“ Kräuter-Dip",
+      "Pusztasalat",
+      "Pudding Karamel"
+    ],
+    "prices": {
+      "s": "3,10",
+      "m": "5,60",
+      "g": "7,80"
+    },
+    "notices": [
+      "ao",
+      "ei",
+      "fs",
+      "kn",
+      "la",
+      "sm",
+      "snf",
+      "so",
+      "vn",
+      "we"
+    ],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-07",
+    "location": "sb",
+    "counter": "Wahlessen",
+    "meal": "Flammkuchen mit Mozzarella und Rucola",
+    "components": [],
+    "prices": {},
+    "notices": [
+      "la",
+      "we"
+    ],
+    "dietary": [],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-07",
+    "location": "sb",
+    "counter": "Wahlessen",
+    "meal": "Flammkuchen „Elsässer Art“",
+    "components": [],
+    "prices": {},
+    "notices": [
+      "ao",
+      "ks",
+      "la",
+      "swf",
+      "we"
+    ],
+    "dietary": [
+      "pork"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-07",
+    "location": "sb",
+    "counter": "Wahlessen",
+    "meal": "Pochierter Wildlachs mit Basilikumsoße",
+    "components": [],
+    "prices": {},
+    "notices": [
+      "fi",
+      "la",
+      "we"
+    ],
+    "dietary": [
+      "fish"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-07",
+    "location": "sb",
+    "counter": "Wahlessen",
+    "meal": "Salatbuffet",
+    "components": [
+      "Tomatensalat",
+      "Weisskraut",
+      "Gurken",
+      "Zwiebelringe",
+      "Karotten",
+      "Gemischter Paprika",
+      "Mais",
+      "Peperoni",
+      "Chicoree",
+      "Lollo Bianco",
+      "Radicchio",
+      "Klare Salatsoße"
+    ],
+    "prices": {
+      "s": "3,70",
+      "m": "4,90",
+      "g": "5,70"
+    },
+    "notices": [
+      "snf"
+    ],
+    "dietary": [],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-08",
+    "location": "b4r1sta",
+    "counter": "Café B4.r1sta",
+    "meal": "„rein pflanzlich“ Rote-Bete-Gnocchi-Pfanne mit Spinat, Tomaten und Walnüssen",
+    "components": [],
+    "prices": {},
+    "notices": [
+      "kn",
+      "wa",
+      "we"
+    ],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-08",
+    "location": "b4r1sta",
+    "counter": "Café B4.r1sta (Abendessen)",
+    "meal": "Spaghetti mit Ragout von roten Linsen und Gemüse",
+    "components": [
+      "Hartkäse"
+    ],
+    "prices": {},
+    "notices": [
+      "ao",
+      "la",
+      "lab",
+      "sl",
+      "we"
+    ],
+    "dietary": [],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-08",
+    "location": "hbk",
+    "counter": "Menü 1",
+    "meal": "„rein pflanzlich“ Rote-Bete-Gnocchi-Pfanne mit Spinat, Tomaten und Walnüssen",
+    "components": [
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Obst"
+    ],
+    "prices": {
+      "s": "3,65",
+      "m": "6,70",
+      "g": "9,35"
+    },
+    "notices": [
+      "kn",
+      "snf",
+      "wa",
+      "we"
+    ],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-08",
+    "location": "hbk",
+    "counter": "Menü 2",
+    "meal": "Buntes Gemüse in Cremiger Soße mit gebackenem Tofu und Vollkornpasta",
+    "components": [
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße",
+      "Stracciatella-Quark"
+    ],
+    "prices": {
+      "s": "3,10",
+      "m": "5,60",
+      "g": "7,80"
+    },
+    "notices": [
+      "fs",
+      "la",
+      "snf",
+      "so",
+      "we"
+    ],
+    "dietary": [],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-08",
+    "location": "hom",
+    "counter": "Menü 1",
+    "meal": "Atlantischer Butt",
+    "components": [
+      "Kartoffelsalat/Alternative",
+      "Kräuterdipp",
+      "Salat",
+      "Dressing",
+      "Dessert"
+    ],
+    "prices": {
+      "s": "3,65",
+      "m": "6,70",
+      "g": "9,35"
+    },
+    "notices": [
+      "fi",
+      "fs",
+      "la",
+      "sl",
+      "snf",
+      "sw",
+      "we"
+    ],
+    "dietary": [
+      "fish"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-08",
+    "location": "hom",
+    "counter": "Menü 2",
+    "meal": "Linsen-Chili mit frischem Gemüse",
+    "components": [
+      "rein pflanzlich",
+      "Teigwaren",
+      "Salat",
+      "Dressing",
+      "Obst"
+    ],
+    "prices": {
+      "s": "3,10",
+      "m": "5,60",
+      "g": "7,80"
+    },
+    "notices": [
+      "kn",
+      "sl",
+      "snf",
+      "sw",
+      "we"
+    ],
+    "dietary": [],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-08",
+    "location": "hom",
+    "counter": "Wahlessen",
+    "meal": "Bunter Salatteller",
+    "components": [
+      "mit Brötchen"
+    ],
+    "prices": {
+      "s": "4,50",
+      "m": "5,65",
+      "g": "6,35"
+    },
+    "notices": [
+      "gl",
+      "se"
+    ],
+    "dietary": [],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-08",
+    "location": "hom",
+    "counter": "Wahlessen",
+    "meal": "Pizza Salami",
+    "components": [
+      "oder Pizza vegetarisch",
+      "auf Vorbestellung",
+      "bis spätestens 10:45 Uhr (06841 1627486)"
+    ],
+    "prices": {
+      "s": "5,10",
+      "m": "6,25",
+      "g": "6,95"
+    },
+    "notices": [],
+    "dietary": [
+      "pork"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-08",
+    "location": "htwcas",
+    "counter": "Menü 1",
+    "meal": "Paniertes Seelachsfilet",
+    "components": [
+      "mit Dill-Creme-Soße",
+      "dazu Langkornreis",
+      "Blattsalat",
+      "Joghurtdressing",
+      "Kräuterdressing",
+      "Tagesdessert"
+    ],
+    "prices": {
+      "s": "3,60",
+      "m": "6,70",
+      "g": "9,35"
+    },
+    "notices": [
+      "fi",
+      "fnf",
+      "fs",
+      "gv",
+      "kn",
+      "la",
+      "snf",
+      "su",
+      "sw",
+      "we"
+    ],
+    "dietary": [
+      "fish"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-08",
+    "location": "htwcas",
+    "counter": "Menü 2",
+    "meal": "„rein pflanzlich“: Fein gewürzter Couscous mit frischen Kräutern",
+    "components": [
+      "dazu Ratatouillesoße",
+      "Blattsalat",
+      "Joghurtdressing",
+      "Kräuterdressing",
+      "Obst"
+    ],
+    "prices": {
+      "s": "3,10",
+      "m": "5,60",
+      "g": "7,80"
+    },
+    "notices": [
+      "fs",
+      "gv",
+      "kn",
+      "ks",
+      "la",
+      "snf",
+      "su",
+      "sw",
+      "we"
+    ],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-08",
+    "location": "htwcas",
+    "counter": "Wahlessen",
+    "meal": "Flammkuchen „Elsässer Art“",
+    "components": [],
+    "prices": {},
+    "notices": [
+      "ao",
+      "ks",
+      "la",
+      "swf",
+      "we"
+    ],
+    "dietary": [
+      "pork"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-08",
+    "location": "htwcas",
+    "counter": "Wahlessen",
+    "meal": "Tagesaktuell",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-08",
+    "location": "htwcrb",
+    "counter": "Menü 1",
+    "meal": "Fish and Chips",
+    "components": [
+      "Pommes Frites",
+      "Knoblauch-Dip",
+      "Karottensalat",
+      "Tagesdessert"
+    ],
+    "prices": {
+      "s": "3,60",
+      "m": "6,70",
+      "g": "9,35"
+    },
+    "notices": [
+      "ba",
+      "fi",
+      "kn",
+      "la",
+      "snf",
+      "we"
+    ],
+    "dietary": [
+      "fish"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-08",
+    "location": "htwcrb",
+    "counter": "Menü 2",
+    "meal": "Tofugeschnetzeltes in Kokos-Tomatensoße",
+    "components": [
+      "Basmatireis",
+      "Blattsalat",
+      "Kräuterdressing",
+      "Obst"
+    ],
+    "prices": {
+      "s": "3,10",
+      "m": "5,60",
+      "g": "7,80"
+    },
+    "notices": [
+      "kn",
+      "ks",
+      "sl",
+      "snf",
+      "so"
+    ],
+    "dietary": [],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-08",
+    "location": "htwcrb",
+    "counter": "Wahlessen",
+    "meal": "Putenstreifen in",
+    "components": [
+      "Gemüse-Koskossoße",
+      "Basmatireis"
+    ],
+    "prices": {},
+    "notices": [
+      "gf",
+      "ks",
+      "sl"
+    ],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-08",
+    "location": "htwgtb",
+    "counter": "Menü 1",
+    "meal": "Cevapcici",
+    "components": [
+      "Tzatziki",
+      "Reis",
+      "Mandarinenquark"
+    ],
+    "prices": {
+      "s": "3,65",
+      "m": "6,70",
+      "g": "9,35"
+    },
+    "notices": [
+      "azf",
+      "ei",
+      "kn",
+      "la",
+      "swf"
+    ],
+    "dietary": [
+      "pork"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-08",
+    "location": "htwgtb",
+    "counter": "Menü 2",
+    "meal": "Buntes Gemüse in Cremiger Soße mit gebackenem Tofu und Vollkornpasta",
+    "components": [
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße",
+      "Stracciatella-Quark"
+    ],
+    "prices": {
+      "s": "3,10",
+      "m": "5,60",
+      "g": "7,80"
+    },
+    "notices": [
+      "fs",
+      "la",
+      "snf",
+      "so",
+      "we"
+    ],
+    "dietary": [],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-08",
+    "location": "sb",
+    "counter": "Mensacafé",
+    "meal": "Kichererbsen-Tomateneintopf mit Brötchen",
+    "components": [],
+    "prices": {},
+    "notices": [],
+    "dietary": [],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-08",
+    "location": "sb",
+    "counter": "Menü 1",
+    "meal": "Cevapcici",
+    "components": [
+      "Tzatziki",
+      "Pommes Frites",
+      "Alternativbeilage",
+      "Weisskrautsalat",
+      "Mandarinenquark"
+    ],
+    "prices": {
+      "s": "3,65",
+      "m": "6,70",
+      "g": "9,35"
+    },
+    "notices": [
+      "azf",
+      "ba",
+      "ei",
+      "fs",
+      "kn",
+      "la",
+      "sm",
+      "snf",
+      "swf",
+      "we"
+    ],
+    "dietary": [
+      "pork"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-08",
+    "location": "sb",
+    "counter": "Menü 2",
+    "meal": "Buntes Gemüse in Cremiger Soße mit gebackenem Tofu und Vollkornpasta",
+    "components": [
+      "Bunt gemischter Blattsalat",
+      "Klare Salatsoße",
+      "Weiße Salatsoße",
+      "Stracciatella-Quark"
+    ],
+    "prices": {
+      "s": "3,10",
+      "m": "5,60",
+      "g": "7,80"
+    },
+    "notices": [
+      "fs",
+      "la",
+      "snf",
+      "so",
+      "we"
+    ],
+    "dietary": [],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-08",
+    "location": "sb",
+    "counter": "Wahlessen",
+    "meal": "Hirten-Cordon-Bleu von der Pute (gefüllt mit Blattspinat und Hirtenkäse)",
+    "components": [
+      "Zitrone",
+      "Twister Fries"
+    ],
+    "prices": {},
+    "notices": [
+      "ei",
+      "gf",
+      "kn",
+      "la",
+      "we"
+    ],
+    "dietary": [
+      "poultry"
+    ],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-08",
+    "location": "sb",
+    "counter": "Wahlessen",
+    "meal": "Salatbuffet",
+    "components": [
+      "Tomatensalat",
+      "Weisskraut",
+      "Gurken",
+      "Zwiebelringe",
+      "Karotten",
+      "Gemischter Paprika",
+      "Mais",
+      "Peperoni",
+      "Kopfsalat",
+      "Endiviensalat",
+      "Radicchio",
+      "Klare Salatsoße"
+    ],
+    "prices": {
+      "s": "3,70",
+      "m": "4,90",
+      "g": "5,70"
+    },
+    "notices": [
+      "snf"
+    ],
+    "dietary": [],
+    "source": "api"
+  },
+  {
+    "date": "2027-01-08",
+    "location": "sb",
+    "counter": "Wahlessen",
+    "meal": "„rein pflanzlich“ Rote-Bete-Gnocchi-Pfanne mit Spinat, Tomaten und Walnüssen",
+    "components": [],
+    "prices": {},
+    "notices": [
+      "kn",
+      "wa",
+      "we"
+    ],
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "source": "api"
+  }
+]

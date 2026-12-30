@@ -1,0 +1,6693 @@
+{
+  "updated_at": "2026-12-30T21:33:34+01:00",
+  "today": "2026-12-30",
+  "menus": {
+    "sb": [
+      {
+        "date": "2027-01-04",
+        "is_past": false,
+        "counters": [
+          {
+            "id": "Menü 1",
+            "display_name": "Menü 1",
+            "description": "Aufgang A",
+            "opening_hours": {
+              "start": "11:30",
+              "end": "14:15"
+            },
+            "color": "#d9261a",
+            "meals": [
+              {
+                "name": "Mini Bifteki vom Rind",
+                "notices": [
+                  "azf",
+                  "ei",
+                  "la"
+                ],
+                "all_notices": [
+                  "azf",
+                  "ba",
+                  "ei",
+                  "la",
+                  "sm",
+                  "snf",
+                  "so",
+                  "we"
+                ],
+                "allergens": [
+                  "ei",
+                  "la",
+                  "snf",
+                  "so",
+                  "we"
+                ],
+                "dietary": [
+                  "beef"
+                ],
+                "components": [
+                  {
+                    "name": "Chili-Kräuterdip",
+                    "notices": [
+                      "so",
+                      "la",
+                      "snf",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Pommes Frites",
+                    "notices": [
+                      "ba"
+                    ]
+                  },
+                  {
+                    "name": "Alternativbeilage",
+                    "notices": []
+                  },
+                  {
+                    "name": "Bunter Weißkrautsalat",
+                    "notices": [
+                      "sm",
+                      "ei",
+                      "la",
+                      "snf",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Grieß-Pudding",
+                    "notices": [
+                      "la",
+                      "we"
+                    ]
+                  }
+                ],
+                "prices": {
+                  "s": "3,65",
+                  "m": "6,70",
+                  "g": "9,35"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Menü 2",
+            "display_name": "Menü 2",
+            "description": "Aufgang B",
+            "opening_hours": {
+              "start": "11:30",
+              "end": "14:15"
+            },
+            "color": "#1587cf",
+            "meals": [
+              {
+                "name": "Chili-Pasta mit Knoblauch",
+                "notices": [
+                  "kn",
+                  "vn",
+                  "we",
+                  "pi"
+                ],
+                "all_notices": [
+                  "fs",
+                  "kn",
+                  "la",
+                  "pi",
+                  "snf",
+                  "vn",
+                  "we"
+                ],
+                "allergens": [
+                  "la",
+                  "pi",
+                  "snf",
+                  "we"
+                ],
+                "dietary": [
+                  "vegan",
+                  "vegetarian"
+                ],
+                "components": [
+                  {
+                    "name": "Bunt gemischter Blattsalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Klare Salatsoße",
+                    "notices": [
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Weiße Salatsoße",
+                    "notices": [
+                      "fs",
+                      "la",
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Obst",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,10",
+                  "m": "5,60",
+                  "g": "7,80"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Wahlessen",
+            "display_name": "Wahlessen",
+            "description": "Aufgang C",
+            "opening_hours": {
+              "start": "11:30",
+              "end": "13:45"
+            },
+            "color": "#f5cc2b",
+            "meals": [
+              {
+                "name": "Indisches Butter Chicken",
+                "notices": [
+                  "gf",
+                  "kn",
+                  "la"
+                ],
+                "all_notices": [
+                  "gf",
+                  "kn",
+                  "la"
+                ],
+                "allergens": [
+                  "la"
+                ],
+                "dietary": [
+                  "poultry"
+                ],
+                "components": [
+                  {
+                    "name": "Basmatireis",
+                    "notices": []
+                  }
+                ],
+                "prices": {}
+              },
+              {
+                "name": "„rein pflanzlich“ Hackrolle mit Tomaten-Füllung",
+                "notices": [
+                  "snf",
+                  "we",
+                  "ha"
+                ],
+                "all_notices": [
+                  "ha",
+                  "snf",
+                  "so",
+                  "vn",
+                  "we"
+                ],
+                "allergens": [
+                  "ha",
+                  "snf",
+                  "so",
+                  "we"
+                ],
+                "dietary": [
+                  "vegan",
+                  "vegetarian"
+                ],
+                "components": [
+                  {
+                    "name": "Hausgemachter Kartoffelstampf",
+                    "notices": [
+                      "so"
+                    ]
+                  },
+                  {
+                    "name": "Braune Soße",
+                    "notices": [
+                      "vn"
+                    ]
+                  }
+                ],
+                "prices": {}
+              },
+              {
+                "name": "Salatbuffet",
+                "notices": [],
+                "all_notices": [
+                  "snf"
+                ],
+                "allergens": [
+                  "snf"
+                ],
+                "dietary": [],
+                "components": [
+                  {
+                    "name": "Tomatensalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Weisskraut",
+                    "notices": []
+                  },
+                  {
+                    "name": "Gurken",
+                    "notices": []
+                  },
+                  {
+                    "name": "Zwiebelringe",
+                    "notices": []
+                  },
+                  {
+                    "name": "Karotten",
+                    "notices": []
+                  },
+                  {
+                    "name": "Gemischter Paprika",
+                    "notices": []
+                  },
+                  {
+                    "name": "Mais",
+                    "notices": []
+                  },
+                  {
+                    "name": "Peperoni",
+                    "notices": []
+                  },
+                  {
+                    "name": "Lollo Bianco",
+                    "notices": []
+                  },
+                  {
+                    "name": "Lollo Rosso",
+                    "notices": []
+                  },
+                  {
+                    "name": "Radicchio",
+                    "notices": []
+                  },
+                  {
+                    "name": "Klare Salatsoße",
+                    "notices": [
+                      "snf"
+                    ]
+                  }
+                ],
+                "prices": {
+                  "s": "3,70",
+                  "m": "4,90",
+                  "g": "5,70"
+                }
+              }
+            ]
+          },
+          {
+            "id": "mensacafe",
+            "display_name": "Mensacafé",
+            "description": "Erdgeschoss",
+            "opening_hours": {
+              "start": "11:15",
+              "end": "14:15"
+            },
+            "color": "#106b0a",
+            "meals": [
+              {
+                "name": "Pfannengyros Hähnchen/Soja",
+                "notices": [
+                  "gf",
+                  "azf",
+                  "so",
+                  "la",
+                  "sl",
+                  "snf"
+                ],
+                "all_notices": [
+                  "azf",
+                  "ba",
+                  "ei",
+                  "fs",
+                  "gf",
+                  "kn",
+                  "la",
+                  "sl",
+                  "sm",
+                  "snf",
+                  "so",
+                  "we"
+                ],
+                "allergens": [
+                  "ei",
+                  "la",
+                  "sl",
+                  "snf",
+                  "so",
+                  "we"
+                ],
+                "dietary": [
+                  "poultry"
+                ],
+                "components": [
+                  {
+                    "name": "Knoblauchsoße",
+                    "notices": [
+                      "sm",
+                      "kn",
+                      "ei",
+                      "la",
+                      "snf",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Krautsalat",
+                    "notices": [
+                      "fs",
+                      "sm",
+                      "ei",
+                      "la",
+                      "snf",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Pommes Frites",
+                    "notices": [
+                      "ba"
+                    ]
+                  }
+                ],
+                "prices": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2027-01-05",
+        "is_past": false,
+        "counters": [
+          {
+            "id": "Menü 1",
+            "display_name": "Menü 1",
+            "description": "Aufgang A",
+            "opening_hours": {
+              "start": "11:30",
+              "end": "14:15"
+            },
+            "color": "#d9261a",
+            "meals": [
+              {
+                "name": "Hähnchenbrustfilet \" Toscana“",
+                "notices": [
+                  "gf"
+                ],
+                "all_notices": [
+                  "fs",
+                  "gf",
+                  "kn",
+                  "la",
+                  "snf"
+                ],
+                "allergens": [
+                  "la",
+                  "snf"
+                ],
+                "dietary": [
+                  "poultry"
+                ],
+                "components": [
+                  {
+                    "name": "Tomatensoße mit Gemüse",
+                    "notices": [
+                      "kn"
+                    ]
+                  },
+                  {
+                    "name": "Reis",
+                    "notices": []
+                  },
+                  {
+                    "name": "Alternativbeilage",
+                    "notices": []
+                  },
+                  {
+                    "name": "Bunt gemischter Blattsalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Weiße Salatsoße",
+                    "notices": [
+                      "fs",
+                      "la",
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Klare Salatsoße",
+                    "notices": [
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Obst",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,65",
+                  "m": "6,70",
+                  "g": "9,35"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Menü 2",
+            "display_name": "Menü 2",
+            "description": "Aufgang B",
+            "opening_hours": {
+              "start": "11:30",
+              "end": "14:15"
+            },
+            "color": "#1587cf",
+            "meals": [
+              {
+                "name": "Chili sin carne",
+                "notices": [
+                  "kn",
+                  "ve",
+                  "vn"
+                ],
+                "all_notices": [
+                  "ei",
+                  "fs",
+                  "gv",
+                  "kn",
+                  "la",
+                  "sm",
+                  "snf",
+                  "ve",
+                  "vn",
+                  "we"
+                ],
+                "allergens": [
+                  "ei",
+                  "la",
+                  "snf",
+                  "we"
+                ],
+                "dietary": [
+                  "vegan",
+                  "vegetarian"
+                ],
+                "components": [
+                  {
+                    "name": "Nachos",
+                    "notices": [
+                      "fs",
+                      "gv"
+                    ]
+                  },
+                  {
+                    "name": "Karottensalat",
+                    "notices": [
+                      "fs",
+                      "sm",
+                      "ve",
+                      "ei",
+                      "la",
+                      "snf",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Sahnepudding",
+                    "notices": [
+                      "ve",
+                      "la"
+                    ]
+                  }
+                ],
+                "prices": {
+                  "s": "3,10",
+                  "m": "5,60",
+                  "g": "7,80"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Wahlessen",
+            "display_name": "Wahlessen",
+            "description": "Aufgang C",
+            "opening_hours": {
+              "start": "11:30",
+              "end": "13:45"
+            },
+            "color": "#f5cc2b",
+            "meals": [
+              {
+                "name": "Bulgur-Tomaten-Rucolasalat mit Schweinerückensteak",
+                "notices": [
+                  "ao",
+                  "su",
+                  "swf",
+                  "sw",
+                  "we"
+                ],
+                "all_notices": [
+                  "ao",
+                  "su",
+                  "sw",
+                  "swf",
+                  "we"
+                ],
+                "allergens": [
+                  "sw",
+                  "we"
+                ],
+                "dietary": [
+                  "pork"
+                ],
+                "components": [],
+                "prices": {}
+              },
+              {
+                "name": "Pizza „Diavolo“ mit Peperoni, Salami und Paprika",
+                "notices": [
+                  "fs",
+                  "ks",
+                  "ao",
+                  "swf",
+                  "la",
+                  "we"
+                ],
+                "all_notices": [
+                  "ao",
+                  "fs",
+                  "ks",
+                  "la",
+                  "swf",
+                  "we"
+                ],
+                "allergens": [
+                  "la",
+                  "we"
+                ],
+                "dietary": [
+                  "pork"
+                ],
+                "components": [],
+                "prices": {}
+              },
+              {
+                "name": "Pizza vegetarisch mit Oliven, Paprika,Broccoli und getrockneten Tomaten",
+                "notices": [
+                  "ao",
+                  "bl",
+                  "la",
+                  "we"
+                ],
+                "all_notices": [
+                  "ao",
+                  "bl",
+                  "la",
+                  "we"
+                ],
+                "allergens": [
+                  "la",
+                  "we"
+                ],
+                "dietary": [
+                  "vegetarian"
+                ],
+                "components": [],
+                "prices": {}
+              },
+              {
+                "name": "Salatbuffet",
+                "notices": [],
+                "all_notices": [
+                  "snf"
+                ],
+                "allergens": [
+                  "snf"
+                ],
+                "dietary": [],
+                "components": [
+                  {
+                    "name": "Tomatensalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Weisskraut",
+                    "notices": []
+                  },
+                  {
+                    "name": "Gurken",
+                    "notices": []
+                  },
+                  {
+                    "name": "Zwiebelringe",
+                    "notices": []
+                  },
+                  {
+                    "name": "Karotten",
+                    "notices": []
+                  },
+                  {
+                    "name": "Gemischter Paprika",
+                    "notices": []
+                  },
+                  {
+                    "name": "Mais",
+                    "notices": []
+                  },
+                  {
+                    "name": "Peperoni",
+                    "notices": []
+                  },
+                  {
+                    "name": "Romasalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Kopfsalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Radicchio",
+                    "notices": []
+                  },
+                  {
+                    "name": "Klare Salatsoße",
+                    "notices": [
+                      "snf"
+                    ]
+                  }
+                ],
+                "prices": {
+                  "s": "3,70",
+                  "m": "4,90",
+                  "g": "5,70"
+                }
+              }
+            ]
+          },
+          {
+            "id": "mensacafe",
+            "display_name": "Mensacafé",
+            "description": "Erdgeschoss",
+            "opening_hours": {
+              "start": "11:15",
+              "end": "14:15"
+            },
+            "color": "#106b0a",
+            "meals": [
+              {
+                "name": "Bunter Gemüseteller",
+                "notices": [
+                  "vn"
+                ],
+                "all_notices": [
+                  "ao",
+                  "so",
+                  "vn"
+                ],
+                "allergens": [
+                  "so"
+                ],
+                "dietary": [
+                  "vegan",
+                  "vegetarian"
+                ],
+                "components": [
+                  {
+                    "name": "„rein pflanzlich“ Kräuter-Dip",
+                    "notices": [
+                      "ao",
+                      "so"
+                    ]
+                  },
+                  {
+                    "name": "Süsskartoffel Pommes",
+                    "notices": []
+                  }
+                ],
+                "prices": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2027-01-06",
+        "is_past": false,
+        "counters": [
+          {
+            "id": "Menü 1",
+            "display_name": "Menü 1",
+            "description": "Aufgang A",
+            "opening_hours": {
+              "start": "11:30",
+              "end": "14:15"
+            },
+            "color": "#d9261a",
+            "meals": [
+              {
+                "name": "Gebackener Fleischkäse „italienischer Art“",
+                "notices": [
+                  "swf",
+                  "la"
+                ],
+                "all_notices": [
+                  "ba",
+                  "ei",
+                  "fs",
+                  "la",
+                  "sm",
+                  "snf",
+                  "swf",
+                  "we"
+                ],
+                "allergens": [
+                  "ei",
+                  "la",
+                  "snf",
+                  "we"
+                ],
+                "dietary": [
+                  "pork"
+                ],
+                "components": [
+                  {
+                    "name": "Ketchup",
+                    "notices": []
+                  },
+                  {
+                    "name": "Pommes Frites",
+                    "notices": [
+                      "ba"
+                    ]
+                  },
+                  {
+                    "name": "Alternativbeilage",
+                    "notices": []
+                  },
+                  {
+                    "name": "Bohnensalat",
+                    "notices": [
+                      "fs",
+                      "sm",
+                      "ei",
+                      "snf",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Himbeerquark",
+                    "notices": [
+                      "la"
+                    ]
+                  }
+                ],
+                "prices": {
+                  "s": "3,65",
+                  "m": "6,70",
+                  "g": "9,35"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Menü 2",
+            "display_name": "Menü 2",
+            "description": "Aufgang B",
+            "opening_hours": {
+              "start": "11:30",
+              "end": "14:15"
+            },
+            "color": "#1587cf",
+            "meals": [
+              {
+                "name": "Punjabi Rajma (Indisches Gericht)",
+                "notices": [
+                  "kn",
+                  "we"
+                ],
+                "all_notices": [
+                  "fs",
+                  "kn",
+                  "la",
+                  "snf",
+                  "we"
+                ],
+                "allergens": [
+                  "la",
+                  "snf",
+                  "we"
+                ],
+                "dietary": [],
+                "components": [
+                  {
+                    "name": "Reis",
+                    "notices": []
+                  },
+                  {
+                    "name": "Bunt gemischter Blattsalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Klare Salatsoße",
+                    "notices": [
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Weiße Salatsoße",
+                    "notices": [
+                      "fs",
+                      "la",
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Obst",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,10",
+                  "m": "5,60",
+                  "g": "7,80"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Wahlessen",
+            "display_name": "Wahlessen",
+            "description": "Aufgang C",
+            "opening_hours": {
+              "start": "11:30",
+              "end": "13:45"
+            },
+            "color": "#f5cc2b",
+            "meals": [
+              {
+                "name": "Burrito mit Hähnchenbrust",
+                "notices": [
+                  "fs",
+                  "ph",
+                  "gf",
+                  "la",
+                  "snf",
+                  "we"
+                ],
+                "all_notices": [
+                  "fs",
+                  "gf",
+                  "la",
+                  "ph",
+                  "snf",
+                  "we"
+                ],
+                "allergens": [
+                  "la",
+                  "snf",
+                  "we"
+                ],
+                "dietary": [
+                  "poultry"
+                ],
+                "components": [],
+                "prices": {}
+              },
+              {
+                "name": "„rein pflanzlich“ Spaghetti „Primavera“",
+                "notices": [
+                  "kn",
+                  "so",
+                  "se",
+                  "we"
+                ],
+                "all_notices": [
+                  "kn",
+                  "se",
+                  "so",
+                  "we"
+                ],
+                "allergens": [
+                  "se",
+                  "so",
+                  "we"
+                ],
+                "dietary": [
+                  "vegan",
+                  "vegetarian"
+                ],
+                "components": [],
+                "prices": {}
+              },
+              {
+                "name": "Salatbuffet",
+                "notices": [],
+                "all_notices": [
+                  "snf"
+                ],
+                "allergens": [
+                  "snf"
+                ],
+                "dietary": [],
+                "components": [
+                  {
+                    "name": "Tomatensalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Weisskraut",
+                    "notices": []
+                  },
+                  {
+                    "name": "Gurken",
+                    "notices": []
+                  },
+                  {
+                    "name": "Zwiebelringe",
+                    "notices": []
+                  },
+                  {
+                    "name": "Karotten",
+                    "notices": []
+                  },
+                  {
+                    "name": "Gemischter Paprika",
+                    "notices": []
+                  },
+                  {
+                    "name": "Mais",
+                    "notices": []
+                  },
+                  {
+                    "name": "Peperoni",
+                    "notices": []
+                  },
+                  {
+                    "name": "Lollo Bianco",
+                    "notices": []
+                  },
+                  {
+                    "name": "Eichblattsalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Radicchio",
+                    "notices": []
+                  },
+                  {
+                    "name": "Klare Salatsoße",
+                    "notices": [
+                      "snf"
+                    ]
+                  }
+                ],
+                "prices": {
+                  "s": "3,70",
+                  "m": "4,90",
+                  "g": "5,70"
+                }
+              }
+            ]
+          },
+          {
+            "id": "mensacafe",
+            "display_name": "Mensacafé",
+            "description": "Erdgeschoss",
+            "opening_hours": {
+              "start": "11:15",
+              "end": "14:15"
+            },
+            "color": "#106b0a",
+            "meals": [
+              {
+                "name": "Schupfnudeln „Mexikanische Art“",
+                "notices": [
+                  "swf",
+                  "ei",
+                  "we"
+                ],
+                "all_notices": [
+                  "ei",
+                  "swf",
+                  "we"
+                ],
+                "allergens": [
+                  "ei",
+                  "we"
+                ],
+                "dietary": [
+                  "pork"
+                ],
+                "components": [],
+                "prices": {}
+              },
+              {
+                "name": "Schupfnudeln „Mexikanische Art“",
+                "notices": [
+                  "swf",
+                  "ei",
+                  "we"
+                ],
+                "all_notices": [
+                  "ei",
+                  "swf",
+                  "we"
+                ],
+                "allergens": [
+                  "ei",
+                  "we"
+                ],
+                "dietary": [
+                  "pork"
+                ],
+                "components": [],
+                "prices": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2027-01-07",
+        "is_past": false,
+        "counters": [
+          {
+            "id": "Menü 1",
+            "display_name": "Menü 1",
+            "description": "Aufgang A",
+            "opening_hours": {
+              "start": "11:30",
+              "end": "14:15"
+            },
+            "color": "#d9261a",
+            "meals": [
+              {
+                "name": "Gulasch vom Hähnchen „Gärtnerin Art“",
+                "notices": [
+                  "gf"
+                ],
+                "all_notices": [
+                  "ei",
+                  "fs",
+                  "gf",
+                  "la",
+                  "snf",
+                  "we"
+                ],
+                "allergens": [
+                  "ei",
+                  "la",
+                  "snf",
+                  "we"
+                ],
+                "dietary": [
+                  "poultry"
+                ],
+                "components": [
+                  {
+                    "name": "Spätzle",
+                    "notices": [
+                      "ei",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Alternativbeilage",
+                    "notices": []
+                  },
+                  {
+                    "name": "Bunt gemischter Blattsalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Klare Salatsoße",
+                    "notices": [
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Weiße Salatsoße",
+                    "notices": [
+                      "fs",
+                      "la",
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Obst",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,65",
+                  "m": "6,70",
+                  "g": "9,35"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Menü 2",
+            "display_name": "Menü 2",
+            "description": "Aufgang B",
+            "opening_hours": {
+              "start": "11:30",
+              "end": "14:15"
+            },
+            "color": "#1587cf",
+            "meals": [
+              {
+                "name": "„rein pflanzlich“ Gemüse-Paella",
+                "notices": [
+                  "kn",
+                  "vn"
+                ],
+                "all_notices": [
+                  "ao",
+                  "ei",
+                  "fs",
+                  "kn",
+                  "la",
+                  "sm",
+                  "snf",
+                  "so",
+                  "vn",
+                  "we"
+                ],
+                "allergens": [
+                  "ei",
+                  "la",
+                  "snf",
+                  "so",
+                  "we"
+                ],
+                "dietary": [
+                  "vegan",
+                  "vegetarian"
+                ],
+                "components": [
+                  {
+                    "name": "Kräuterdip",
+                    "notices": [
+                      "fs",
+                      "sm",
+                      "ei",
+                      "la",
+                      "snf",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "„rein pflanzlich“ Kräuter-Dip",
+                    "notices": [
+                      "ao",
+                      "so"
+                    ]
+                  },
+                  {
+                    "name": "Pusztasalat",
+                    "notices": [
+                      "fs",
+                      "sm",
+                      "ei",
+                      "la",
+                      "snf",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Pudding Karamel",
+                    "notices": [
+                      "la"
+                    ]
+                  }
+                ],
+                "prices": {
+                  "s": "3,10",
+                  "m": "5,60",
+                  "g": "7,80"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Wahlessen",
+            "display_name": "Wahlessen",
+            "description": "Aufgang C",
+            "opening_hours": {
+              "start": "11:30",
+              "end": "13:45"
+            },
+            "color": "#f5cc2b",
+            "meals": [
+              {
+                "name": "Pochierter Wildlachs mit Basilikumsoße",
+                "notices": [
+                  "fi",
+                  "la",
+                  "we"
+                ],
+                "all_notices": [
+                  "fi",
+                  "la",
+                  "we"
+                ],
+                "allergens": [
+                  "fi",
+                  "la",
+                  "we"
+                ],
+                "dietary": [
+                  "fish"
+                ],
+                "components": [],
+                "prices": {}
+              },
+              {
+                "name": "Flammkuchen „Elsässer Art“",
+                "notices": [
+                  "ks",
+                  "ao",
+                  "swf",
+                  "la",
+                  "we"
+                ],
+                "all_notices": [
+                  "ao",
+                  "ks",
+                  "la",
+                  "swf",
+                  "we"
+                ],
+                "allergens": [
+                  "la",
+                  "we"
+                ],
+                "dietary": [
+                  "pork"
+                ],
+                "components": [],
+                "prices": {}
+              },
+              {
+                "name": "Flammkuchen mit Mozzarella und Rucola",
+                "notices": [
+                  "la",
+                  "we"
+                ],
+                "all_notices": [
+                  "la",
+                  "we"
+                ],
+                "allergens": [
+                  "la",
+                  "we"
+                ],
+                "dietary": [],
+                "components": [],
+                "prices": {}
+              },
+              {
+                "name": "Salatbuffet",
+                "notices": [],
+                "all_notices": [
+                  "snf"
+                ],
+                "allergens": [
+                  "snf"
+                ],
+                "dietary": [],
+                "components": [
+                  {
+                    "name": "Tomatensalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Weisskraut",
+                    "notices": []
+                  },
+                  {
+                    "name": "Gurken",
+                    "notices": []
+                  },
+                  {
+                    "name": "Zwiebelringe",
+                    "notices": []
+                  },
+                  {
+                    "name": "Karotten",
+                    "notices": []
+                  },
+                  {
+                    "name": "Gemischter Paprika",
+                    "notices": []
+                  },
+                  {
+                    "name": "Mais",
+                    "notices": []
+                  },
+                  {
+                    "name": "Peperoni",
+                    "notices": []
+                  },
+                  {
+                    "name": "Chicoree",
+                    "notices": []
+                  },
+                  {
+                    "name": "Lollo Bianco",
+                    "notices": []
+                  },
+                  {
+                    "name": "Radicchio",
+                    "notices": []
+                  },
+                  {
+                    "name": "Klare Salatsoße",
+                    "notices": [
+                      "snf"
+                    ]
+                  }
+                ],
+                "prices": {
+                  "s": "3,70",
+                  "m": "4,90",
+                  "g": "5,70"
+                }
+              }
+            ]
+          },
+          {
+            "id": "mensacafe",
+            "display_name": "Mensacafé",
+            "description": "Erdgeschoss",
+            "opening_hours": {
+              "start": "11:15",
+              "end": "14:15"
+            },
+            "color": "#106b0a",
+            "meals": [
+              {
+                "name": "„rein pflanzlich“ Erdnusspfännchen mit Gemüse und Soja",
+                "notices": [
+                  "kn",
+                  "en",
+                  "so",
+                  "we"
+                ],
+                "all_notices": [
+                  "en",
+                  "kn",
+                  "so",
+                  "we"
+                ],
+                "allergens": [
+                  "en",
+                  "so",
+                  "we"
+                ],
+                "dietary": [
+                  "vegan",
+                  "vegetarian"
+                ],
+                "components": [
+                  {
+                    "name": "Basmatireis",
+                    "notices": []
+                  }
+                ],
+                "prices": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2027-01-08",
+        "is_past": false,
+        "counters": [
+          {
+            "id": "Menü 1",
+            "display_name": "Menü 1",
+            "description": "Aufgang A",
+            "opening_hours": {
+              "start": "11:30",
+              "end": "14:00"
+            },
+            "color": "#d9261a",
+            "meals": [
+              {
+                "name": "Cevapcici",
+                "notices": [
+                  "swf",
+                  "kn",
+                  "azf",
+                  "ei"
+                ],
+                "all_notices": [
+                  "azf",
+                  "ba",
+                  "ei",
+                  "fs",
+                  "kn",
+                  "la",
+                  "sm",
+                  "snf",
+                  "swf",
+                  "we"
+                ],
+                "allergens": [
+                  "ei",
+                  "la",
+                  "snf",
+                  "we"
+                ],
+                "dietary": [
+                  "pork"
+                ],
+                "components": [
+                  {
+                    "name": "Tzatziki",
+                    "notices": [
+                      "kn",
+                      "la"
+                    ]
+                  },
+                  {
+                    "name": "Pommes Frites",
+                    "notices": [
+                      "ba"
+                    ]
+                  },
+                  {
+                    "name": "Alternativbeilage",
+                    "notices": []
+                  },
+                  {
+                    "name": "Weisskrautsalat",
+                    "notices": [
+                      "fs",
+                      "sm",
+                      "ei",
+                      "la",
+                      "snf",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Mandarinenquark",
+                    "notices": [
+                      "la"
+                    ]
+                  }
+                ],
+                "prices": {
+                  "s": "3,65",
+                  "m": "6,70",
+                  "g": "9,35"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Menü 2",
+            "display_name": "Menü 2",
+            "description": "Aufgang B",
+            "opening_hours": {
+              "start": "11:30",
+              "end": "14:00"
+            },
+            "color": "#1587cf",
+            "meals": [
+              {
+                "name": "Buntes Gemüse in Cremiger Soße mit gebackenem Tofu und Vollkornpasta",
+                "notices": [
+                  "so",
+                  "la",
+                  "we"
+                ],
+                "all_notices": [
+                  "fs",
+                  "la",
+                  "snf",
+                  "so",
+                  "we"
+                ],
+                "allergens": [
+                  "la",
+                  "snf",
+                  "so",
+                  "we"
+                ],
+                "dietary": [],
+                "components": [
+                  {
+                    "name": "Bunt gemischter Blattsalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Klare Salatsoße",
+                    "notices": [
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Weiße Salatsoße",
+                    "notices": [
+                      "fs",
+                      "la",
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Stracciatella-Quark",
+                    "notices": [
+                      "la"
+                    ]
+                  }
+                ],
+                "prices": {
+                  "s": "3,10",
+                  "m": "5,60",
+                  "g": "7,80"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Wahlessen",
+            "display_name": "Wahlessen",
+            "description": "Aufgang C",
+            "opening_hours": {
+              "start": "11:30",
+              "end": "13:45"
+            },
+            "color": "#f5cc2b",
+            "meals": [
+              {
+                "name": "Hirten-Cordon-Bleu von der Pute (gefüllt mit Blattspinat und Hirtenkäse)",
+                "notices": [
+                  "gf",
+                  "kn",
+                  "ei",
+                  "la",
+                  "we"
+                ],
+                "all_notices": [
+                  "ei",
+                  "gf",
+                  "kn",
+                  "la",
+                  "we"
+                ],
+                "allergens": [
+                  "ei",
+                  "la",
+                  "we"
+                ],
+                "dietary": [
+                  "poultry"
+                ],
+                "components": [
+                  {
+                    "name": "Zitrone",
+                    "notices": []
+                  },
+                  {
+                    "name": "Twister Fries",
+                    "notices": [
+                      "kn",
+                      "we"
+                    ]
+                  }
+                ],
+                "prices": {}
+              },
+              {
+                "name": "„rein pflanzlich“ Rote-Bete-Gnocchi-Pfanne mit Spinat, Tomaten und Walnüssen",
+                "notices": [
+                  "kn",
+                  "we",
+                  "wa"
+                ],
+                "all_notices": [
+                  "kn",
+                  "wa",
+                  "we"
+                ],
+                "allergens": [
+                  "wa",
+                  "we"
+                ],
+                "dietary": [
+                  "vegan",
+                  "vegetarian"
+                ],
+                "components": [],
+                "prices": {}
+              },
+              {
+                "name": "Salatbuffet",
+                "notices": [],
+                "all_notices": [
+                  "snf"
+                ],
+                "allergens": [
+                  "snf"
+                ],
+                "dietary": [],
+                "components": [
+                  {
+                    "name": "Tomatensalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Weisskraut",
+                    "notices": []
+                  },
+                  {
+                    "name": "Gurken",
+                    "notices": []
+                  },
+                  {
+                    "name": "Zwiebelringe",
+                    "notices": []
+                  },
+                  {
+                    "name": "Karotten",
+                    "notices": []
+                  },
+                  {
+                    "name": "Gemischter Paprika",
+                    "notices": []
+                  },
+                  {
+                    "name": "Mais",
+                    "notices": []
+                  },
+                  {
+                    "name": "Peperoni",
+                    "notices": []
+                  },
+                  {
+                    "name": "Kopfsalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Endiviensalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Radicchio",
+                    "notices": []
+                  },
+                  {
+                    "name": "Klare Salatsoße",
+                    "notices": [
+                      "snf"
+                    ]
+                  }
+                ],
+                "prices": {
+                  "s": "3,70",
+                  "m": "4,90",
+                  "g": "5,70"
+                }
+              }
+            ]
+          },
+          {
+            "id": "mensacafe",
+            "display_name": "Mensacafé",
+            "description": "Erdgeschoss",
+            "opening_hours": {
+              "start": "11:15",
+              "end": "14:00"
+            },
+            "color": "#106b0a",
+            "meals": [
+              {
+                "name": "Kichererbsen-Tomateneintopf mit Brötchen",
+                "notices": [],
+                "all_notices": [],
+                "allergens": [],
+                "dietary": [],
+                "components": [],
+                "prices": {}
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "htwcrb": [
+      {
+        "date": "2027-01-04",
+        "is_past": false,
+        "counters": [
+          {
+            "id": "Menü 1",
+            "display_name": "Menü 1",
+            "description": "",
+            "opening_hours": {
+              "start": "11:00",
+              "end": "14:15"
+            },
+            "color": "#eeee00",
+            "meals": [
+              {
+                "name": "Paniertes Seelachsfilet",
+                "notices": [
+                  "ba",
+                  "fnf",
+                  "fi",
+                  "la",
+                  "snf",
+                  "we"
+                ],
+                "all_notices": [
+                  "ba",
+                  "ei",
+                  "fi",
+                  "fnf",
+                  "fs",
+                  "la",
+                  "sm",
+                  "snf",
+                  "we"
+                ],
+                "allergens": [
+                  "ei",
+                  "fi",
+                  "la",
+                  "snf",
+                  "we"
+                ],
+                "dietary": [
+                  "fish"
+                ],
+                "components": [
+                  {
+                    "name": "Kartoffeln in Sahnelauchsoße",
+                    "notices": [
+                      "la"
+                    ]
+                  },
+                  {
+                    "name": "Blattsalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Dressing mit Saure Sahne",
+                    "notices": [
+                      "fs",
+                      "sm",
+                      "ei",
+                      "la",
+                      "snf",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Tagesdessert",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,60",
+                  "m": "6,70",
+                  "g": "9,35"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Menü 2",
+            "display_name": "Menü 2",
+            "description": "",
+            "opening_hours": {
+              "start": "11:00",
+              "end": "14:15"
+            },
+            "color": "#ffc125",
+            "meals": [
+              {
+                "name": "„rein pflanzlich“ Chili-Gemüse",
+                "notices": [
+                  "ks"
+                ],
+                "all_notices": [
+                  "ks",
+                  "we"
+                ],
+                "allergens": [
+                  "we"
+                ],
+                "dietary": [
+                  "vegan",
+                  "vegetarian"
+                ],
+                "components": [
+                  {
+                    "name": "Cous Cous",
+                    "notices": [
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Blattsalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Obst",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,10",
+                  "m": "5,60",
+                  "g": "7,80"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Wahlessen",
+            "display_name": "Wahlessen",
+            "description": "",
+            "opening_hours": {
+              "start": "11:00",
+              "end": "14:15"
+            },
+            "color": "#106b0a",
+            "meals": [
+              {
+                "name": "Gebratener Chilli Lyoner mit Ketchup oder Senf",
+                "notices": [],
+                "all_notices": [
+                  "snf"
+                ],
+                "allergens": [
+                  "snf"
+                ],
+                "dietary": [],
+                "components": [
+                  {
+                    "name": "Bratkartoffeln",
+                    "notices": [
+                      "snf"
+                    ]
+                  }
+                ],
+                "prices": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2027-01-05",
+        "is_past": false,
+        "counters": [
+          {
+            "id": "Menü 1",
+            "display_name": "Menü 1",
+            "description": "",
+            "opening_hours": {
+              "start": "11:00",
+              "end": "14:15"
+            },
+            "color": "#eeee00",
+            "meals": [
+              {
+                "name": "Gebratene Käsewurst",
+                "notices": [
+                  "ph",
+                  "swf",
+                  "kn",
+                  "la"
+                ],
+                "all_notices": [
+                  "ei",
+                  "kn",
+                  "la",
+                  "ph",
+                  "sm",
+                  "snf",
+                  "swf",
+                  "we"
+                ],
+                "allergens": [
+                  "ei",
+                  "la",
+                  "snf",
+                  "we"
+                ],
+                "dietary": [
+                  "pork"
+                ],
+                "components": [
+                  {
+                    "name": "Senf/Ketchup/Mayonnaise",
+                    "notices": [
+                      "sm",
+                      "ei",
+                      "snf",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Pommes Wedges",
+                    "notices": [
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Karottensalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Tagesdessert",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,60",
+                  "m": "6,70",
+                  "g": "9,35"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Menü 2",
+            "display_name": "Menü 2",
+            "description": "",
+            "opening_hours": {
+              "start": "11:00",
+              "end": "14:15"
+            },
+            "color": "#ffc125",
+            "meals": [
+              {
+                "name": "Käsespätzle mit Röstzwiebeln",
+                "notices": [
+                  "ei",
+                  "so",
+                  "la",
+                  "sl",
+                  "snf",
+                  "we"
+                ],
+                "all_notices": [
+                  "ei",
+                  "kn",
+                  "la",
+                  "sl",
+                  "snf",
+                  "so",
+                  "we"
+                ],
+                "allergens": [
+                  "ei",
+                  "la",
+                  "sl",
+                  "snf",
+                  "so",
+                  "we"
+                ],
+                "dietary": [],
+                "components": [
+                  {
+                    "name": "Blattsalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Kräuterdressing",
+                    "notices": [
+                      "kn",
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Obst",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,10",
+                  "m": "5,60",
+                  "g": "7,80"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Wahlessen",
+            "display_name": "Wahlessen",
+            "description": "",
+            "opening_hours": {
+              "start": "11:00",
+              "end": "14:15"
+            },
+            "color": "#106b0a",
+            "meals": [
+              {
+                "name": "Flammkuchen „Elsässer Art“",
+                "notices": [
+                  "ks",
+                  "ao",
+                  "swf",
+                  "la",
+                  "we"
+                ],
+                "all_notices": [
+                  "ao",
+                  "ks",
+                  "la",
+                  "swf",
+                  "we"
+                ],
+                "allergens": [
+                  "la",
+                  "we"
+                ],
+                "dietary": [
+                  "pork"
+                ],
+                "components": [],
+                "prices": {
+                  "s": "4,20",
+                  "m": "5,35",
+                  "g": "6,05"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2027-01-06",
+        "is_past": false,
+        "counters": [
+          {
+            "id": "Menü 1",
+            "display_name": "Menü 1",
+            "description": "",
+            "opening_hours": {
+              "start": "11:00",
+              "end": "14:15"
+            },
+            "color": "#eeee00",
+            "meals": [
+              {
+                "name": "Putengeschnetzeltes in Currysoße",
+                "notices": [
+                  "ks",
+                  "gf",
+                  "kn",
+                  "sl"
+                ],
+                "all_notices": [
+                  "ao",
+                  "ei",
+                  "fs",
+                  "gf",
+                  "kn",
+                  "ks",
+                  "la",
+                  "sl",
+                  "sm",
+                  "snf",
+                  "su",
+                  "sw",
+                  "we"
+                ],
+                "allergens": [
+                  "ei",
+                  "la",
+                  "sl",
+                  "snf",
+                  "sw",
+                  "we"
+                ],
+                "dietary": [
+                  "poultry"
+                ],
+                "components": [
+                  {
+                    "name": "Basmatireis",
+                    "notices": []
+                  },
+                  {
+                    "name": "Blattsalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Dressing mit Saure Sahne",
+                    "notices": [
+                      "fs",
+                      "ao",
+                      "su",
+                      "sm",
+                      "ei",
+                      "la",
+                      "snf",
+                      "sw",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Tagesdessert",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,60",
+                  "m": "6,70",
+                  "g": "9,35"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Menü 2",
+            "display_name": "Menü 2",
+            "description": "",
+            "opening_hours": {
+              "start": "11:00",
+              "end": "14:15"
+            },
+            "color": "#ffc125",
+            "meals": [
+              {
+                "name": "„rein pflanzlich“ Asiatische Eblypfanne mit Cashewkernen",
+                "notices": [
+                  "al",
+                  "kn",
+                  "so",
+                  "sw",
+                  "we",
+                  "kas"
+                ],
+                "all_notices": [
+                  "al",
+                  "kas",
+                  "kn",
+                  "snf",
+                  "so",
+                  "sw",
+                  "we"
+                ],
+                "allergens": [
+                  "kas",
+                  "snf",
+                  "so",
+                  "sw",
+                  "we"
+                ],
+                "dietary": [
+                  "vegan",
+                  "vegetarian",
+                  "alcohol"
+                ],
+                "components": [
+                  {
+                    "name": "Blattsalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Kräuterdressing",
+                    "notices": [
+                      "kn",
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Obst",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,10",
+                  "m": "5,60",
+                  "g": "7,80"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Wahlessen",
+            "display_name": "Wahlessen",
+            "description": "",
+            "opening_hours": {
+              "start": "11:00",
+              "end": "14:15"
+            },
+            "color": "#106b0a",
+            "meals": [
+              {
+                "name": "Pommes Loaded (Käsesoße, Rinderhack, Tomaten, Gurken, Jalapenos)",
+                "notices": [
+                  "fs",
+                  "la",
+                  "we"
+                ],
+                "all_notices": [
+                  "fs",
+                  "la",
+                  "we"
+                ],
+                "allergens": [
+                  "la",
+                  "we"
+                ],
+                "dietary": [
+                  "beef"
+                ],
+                "components": [],
+                "prices": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2027-01-07",
+        "is_past": false,
+        "counters": [
+          {
+            "id": "Menü 1",
+            "display_name": "Menü 1",
+            "description": "",
+            "opening_hours": {
+              "start": "11:00",
+              "end": "14:15"
+            },
+            "color": "#eeee00",
+            "meals": [
+              {
+                "name": "Bolognese",
+                "notices": [
+                  "ks",
+                  "kn",
+                  "lab",
+                  "la",
+                  "sl"
+                ],
+                "all_notices": [
+                  "ei",
+                  "fs",
+                  "kn",
+                  "ks",
+                  "la",
+                  "lab",
+                  "sl",
+                  "sm",
+                  "snf",
+                  "we"
+                ],
+                "allergens": [
+                  "ei",
+                  "la",
+                  "lab",
+                  "sl",
+                  "snf",
+                  "we"
+                ],
+                "dietary": [],
+                "components": [
+                  {
+                    "name": "Pasta",
+                    "notices": [
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Blattsalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Dressing mit Saure Sahne",
+                    "notices": [
+                      "fs",
+                      "sm",
+                      "ei",
+                      "la",
+                      "snf",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Tagesdessert",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,60",
+                  "m": "6,70",
+                  "g": "9,35"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Menü 2",
+            "display_name": "Menü 2",
+            "description": "",
+            "opening_hours": {
+              "start": "11:00",
+              "end": "14:15"
+            },
+            "color": "#ffc125",
+            "meals": [
+              {
+                "name": "„rein pflanzlich“ Curry-Kartoffelgemüse-Topf",
+                "notices": [
+                  "kn",
+                  "ha"
+                ],
+                "all_notices": [
+                  "ha",
+                  "kn",
+                  "snf"
+                ],
+                "allergens": [
+                  "ha",
+                  "snf"
+                ],
+                "dietary": [
+                  "vegan",
+                  "vegetarian"
+                ],
+                "components": [
+                  {
+                    "name": "Blattsalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Kräuterdressing",
+                    "notices": [
+                      "kn",
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Obst",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,10",
+                  "m": "5,60",
+                  "g": "7,80"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Wahlessen",
+            "display_name": "Wahlessen",
+            "description": "",
+            "opening_hours": {
+              "start": "11:00",
+              "end": "14:15"
+            },
+            "color": "#106b0a",
+            "meals": [
+              {
+                "name": "Schweinefiletpfanne",
+                "notices": [
+                  "swf"
+                ],
+                "all_notices": [
+                  "fs",
+                  "la",
+                  "snf",
+                  "swf",
+                  "we"
+                ],
+                "allergens": [
+                  "la",
+                  "snf",
+                  "we"
+                ],
+                "dietary": [
+                  "pork"
+                ],
+                "components": [
+                  {
+                    "name": "in Rahmsoße",
+                    "notices": [
+                      "fs",
+                      "la",
+                      "snf",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Spätzle",
+                    "notices": []
+                  }
+                ],
+                "prices": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2027-01-08",
+        "is_past": false,
+        "counters": [
+          {
+            "id": "Menü 1",
+            "display_name": "Menü 1",
+            "description": "",
+            "opening_hours": {
+              "start": "11:00",
+              "end": "14:15"
+            },
+            "color": "#eeee00",
+            "meals": [
+              {
+                "name": "Fish and Chips",
+                "notices": [
+                  "fi",
+                  "la",
+                  "snf",
+                  "we"
+                ],
+                "all_notices": [
+                  "ba",
+                  "fi",
+                  "kn",
+                  "la",
+                  "snf",
+                  "we"
+                ],
+                "allergens": [
+                  "fi",
+                  "la",
+                  "snf",
+                  "we"
+                ],
+                "dietary": [
+                  "fish"
+                ],
+                "components": [
+                  {
+                    "name": "Pommes Frites",
+                    "notices": [
+                      "ba"
+                    ]
+                  },
+                  {
+                    "name": "Knoblauch-Dip",
+                    "notices": [
+                      "kn",
+                      "la"
+                    ]
+                  },
+                  {
+                    "name": "Karottensalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Tagesdessert",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,60",
+                  "m": "6,70",
+                  "g": "9,35"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Menü 2",
+            "display_name": "Menü 2",
+            "description": "",
+            "opening_hours": {
+              "start": "11:00",
+              "end": "14:15"
+            },
+            "color": "#ffc125",
+            "meals": [
+              {
+                "name": "Tofugeschnetzeltes in Kokos-Tomatensoße",
+                "notices": [
+                  "ks",
+                  "kn",
+                  "so",
+                  "sl"
+                ],
+                "all_notices": [
+                  "kn",
+                  "ks",
+                  "sl",
+                  "snf",
+                  "so"
+                ],
+                "allergens": [
+                  "sl",
+                  "snf",
+                  "so"
+                ],
+                "dietary": [],
+                "components": [
+                  {
+                    "name": "Basmatireis",
+                    "notices": []
+                  },
+                  {
+                    "name": "Blattsalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Kräuterdressing",
+                    "notices": [
+                      "kn",
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Obst",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,10",
+                  "m": "5,60",
+                  "g": "7,80"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Wahlessen",
+            "display_name": "Wahlessen",
+            "description": "",
+            "opening_hours": {
+              "start": "11:00",
+              "end": "14:15"
+            },
+            "color": "#106b0a",
+            "meals": [
+              {
+                "name": "Putenstreifen in",
+                "notices": [
+                  "gf"
+                ],
+                "all_notices": [
+                  "gf",
+                  "ks",
+                  "sl"
+                ],
+                "allergens": [
+                  "sl"
+                ],
+                "dietary": [
+                  "poultry"
+                ],
+                "components": [
+                  {
+                    "name": "Gemüse-Koskossoße",
+                    "notices": [
+                      "ks",
+                      "sl"
+                    ]
+                  },
+                  {
+                    "name": "Basmatireis",
+                    "notices": []
+                  }
+                ],
+                "prices": {}
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "hom": [
+      {
+        "date": "2027-01-04",
+        "is_past": false,
+        "counters": [
+          {
+            "id": "menue1",
+            "display_name": "Menü 1",
+            "description": "",
+            "opening_hours": {
+              "start": "11:15",
+              "end": "14:00"
+            },
+            "color": "#ccebff",
+            "meals": [
+              {
+                "name": "Rote Currywurst",
+                "notices": [
+                  "gv",
+                  "sm",
+                  "swf",
+                  "kn",
+                  "so",
+                  "la",
+                  "sl",
+                  "snf",
+                  "sw",
+                  "we"
+                ],
+                "all_notices": [
+                  "gv",
+                  "kn",
+                  "la",
+                  "sl",
+                  "sm",
+                  "snf",
+                  "so",
+                  "sw",
+                  "swf",
+                  "we"
+                ],
+                "allergens": [
+                  "la",
+                  "sl",
+                  "snf",
+                  "so",
+                  "sw",
+                  "we"
+                ],
+                "dietary": [
+                  "pork"
+                ],
+                "components": [
+                  {
+                    "name": "Pommes Frites/Alternative",
+                    "notices": []
+                  },
+                  {
+                    "name": "Salat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Dressing",
+                    "notices": [
+                      "sl",
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Dessert",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,65",
+                  "m": "6,70",
+                  "g": "9,35"
+                }
+              }
+            ]
+          },
+          {
+            "id": "menue2",
+            "display_name": "Menü 2",
+            "description": "",
+            "opening_hours": {
+              "start": "11:15",
+              "end": "14:00"
+            },
+            "color": "#ccff99",
+            "meals": [
+              {
+                "name": "Gerstoni-Kürbispfanne rein pflanzlich",
+                "notices": [],
+                "all_notices": [
+                  "ge",
+                  "gl",
+                  "kn",
+                  "ma",
+                  "sl",
+                  "snf",
+                  "sw"
+                ],
+                "allergens": [
+                  "ge",
+                  "gl",
+                  "ma",
+                  "sl",
+                  "snf",
+                  "sw"
+                ],
+                "dietary": [
+                  "vegan",
+                  "vegetarian"
+                ],
+                "components": [
+                  {
+                    "name": "mit Kräutern",
+                    "notices": [
+                      "kn",
+                      "gl",
+                      "sl",
+                      "snf",
+                      "sw",
+                      "ge"
+                    ]
+                  },
+                  {
+                    "name": "Mandelsahne",
+                    "notices": [
+                      "ma"
+                    ]
+                  },
+                  {
+                    "name": "Salat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Dressing",
+                    "notices": [
+                      "sl",
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Obst",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,10",
+                  "m": "5,60",
+                  "g": "7,80"
+                }
+              }
+            ]
+          },
+          {
+            "id": "wahl",
+            "display_name": "Wahlessen",
+            "description": "",
+            "opening_hours": {
+              "start": "11:10",
+              "end": "14:00"
+            },
+            "color": "#ffff99",
+            "meals": [
+              {
+                "name": "Bunter Salatteller",
+                "notices": [],
+                "all_notices": [
+                  "gl",
+                  "la",
+                  "se"
+                ],
+                "allergens": [
+                  "gl",
+                  "la",
+                  "se"
+                ],
+                "dietary": [],
+                "components": [
+                  {
+                    "name": "mit geriebenem Cheddar",
+                    "notices": [
+                      "la"
+                    ]
+                  },
+                  {
+                    "name": "und Brötchen",
+                    "notices": [
+                      "gl",
+                      "se"
+                    ]
+                  }
+                ],
+                "prices": {
+                  "s": "4,50",
+                  "m": "5,65",
+                  "g": "6,35"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2027-01-05",
+        "is_past": false,
+        "counters": [
+          {
+            "id": "menue1",
+            "display_name": "Menü 1",
+            "description": "",
+            "opening_hours": {
+              "start": "11:15",
+              "end": "14:00"
+            },
+            "color": "#ccebff",
+            "meals": [
+              {
+                "name": "Veggie Day: Feurige Paprika-Pilzpfanne",
+                "notices": [
+                  "kn",
+                  "sw"
+                ],
+                "all_notices": [
+                  "kn",
+                  "sl",
+                  "snf",
+                  "sw"
+                ],
+                "allergens": [
+                  "sl",
+                  "snf",
+                  "sw"
+                ],
+                "dietary": [
+                  "vegetarian"
+                ],
+                "components": [
+                  {
+                    "name": "Reis oder Dampfkartoffel",
+                    "notices": [
+                      "sw"
+                    ]
+                  },
+                  {
+                    "name": "Salat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Dressing",
+                    "notices": [
+                      "sl",
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Dessert",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,65",
+                  "m": "6,70",
+                  "g": "9,35"
+                }
+              }
+            ]
+          },
+          {
+            "id": "menue2",
+            "display_name": "Menü 2",
+            "description": "",
+            "opening_hours": {
+              "start": "11:15",
+              "end": "14:00"
+            },
+            "color": "#ccff99",
+            "meals": [
+              {
+                "name": "Veggie Day: Cheese-Teigwaren mit Röstzwiebeln",
+                "notices": [
+                  "gl",
+                  "la",
+                  "we"
+                ],
+                "all_notices": [
+                  "gl",
+                  "kn",
+                  "la",
+                  "sl",
+                  "snf",
+                  "we"
+                ],
+                "allergens": [
+                  "gl",
+                  "la",
+                  "sl",
+                  "snf",
+                  "we"
+                ],
+                "dietary": [
+                  "vegetarian"
+                ],
+                "components": [
+                  {
+                    "name": "Salat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Dressing",
+                    "notices": [
+                      "kn",
+                      "sl",
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Obst",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,10",
+                  "m": "5,60",
+                  "g": "7,80"
+                }
+              }
+            ]
+          },
+          {
+            "id": "wahl",
+            "display_name": "Wahlessen",
+            "description": "",
+            "opening_hours": {
+              "start": "11:10",
+              "end": "14:00"
+            },
+            "color": "#ffff99",
+            "meals": [
+              {
+                "name": "Bunter Salatteller mit Chili-Glasnudeln",
+                "notices": [],
+                "all_notices": [
+                  "ao",
+                  "fs",
+                  "gl",
+                  "kn",
+                  "su",
+                  "sw"
+                ],
+                "allergens": [
+                  "gl",
+                  "sw"
+                ],
+                "dietary": [],
+                "components": [
+                  {
+                    "name": "und Avocado-Quinoa Topping",
+                    "notices": []
+                  },
+                  {
+                    "name": "Brötchen",
+                    "notices": [
+                      "fs",
+                      "ao",
+                      "su",
+                      "kn",
+                      "gl",
+                      "sw"
+                    ]
+                  }
+                ],
+                "prices": {
+                  "s": "4,50",
+                  "m": "5,65",
+                  "g": "6,35"
+                }
+              },
+              {
+                "name": "Pizza vegetarisch",
+                "notices": [],
+                "all_notices": [],
+                "allergens": [],
+                "dietary": [
+                  "vegetarian"
+                ],
+                "components": [
+                  {
+                    "name": "auf Vorbestellung",
+                    "notices": []
+                  },
+                  {
+                    "name": "bis spätestens 10:45 Uhr (06841 1627486)",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "4,60",
+                  "m": "5,75",
+                  "g": "6,45"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2027-01-06",
+        "is_past": false,
+        "counters": [
+          {
+            "id": "menue1",
+            "display_name": "Menü 1",
+            "description": "",
+            "opening_hours": {
+              "start": "11:15",
+              "end": "14:00"
+            },
+            "color": "#ccebff",
+            "meals": [
+              {
+                "name": "Bologneser Nudelgratin",
+                "notices": [
+                  "kn",
+                  "la",
+                  "sw",
+                  "we"
+                ],
+                "all_notices": [
+                  "kn",
+                  "la",
+                  "sl",
+                  "snf",
+                  "sw",
+                  "we"
+                ],
+                "allergens": [
+                  "la",
+                  "sl",
+                  "snf",
+                  "sw",
+                  "we"
+                ],
+                "dietary": [],
+                "components": [
+                  {
+                    "name": "Tomaten-Basilikumsauce",
+                    "notices": []
+                  },
+                  {
+                    "name": "Salat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Dressing",
+                    "notices": [
+                      "sl",
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Dessert",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,65",
+                  "m": "6,70",
+                  "g": "9,35"
+                }
+              }
+            ]
+          },
+          {
+            "id": "menue2",
+            "display_name": "Menü 2",
+            "description": "",
+            "opening_hours": {
+              "start": "11:15",
+              "end": "14:00"
+            },
+            "color": "#ccff99",
+            "meals": [
+              {
+                "name": "Engadiner Pilzragout",
+                "notices": [
+                  "ha"
+                ],
+                "all_notices": [
+                  "ei",
+                  "ha",
+                  "sl",
+                  "snf",
+                  "sw"
+                ],
+                "allergens": [
+                  "ei",
+                  "ha",
+                  "sl",
+                  "snf",
+                  "sw"
+                ],
+                "dietary": [],
+                "components": [
+                  {
+                    "name": "Petersilienknödel",
+                    "notices": [
+                      "ei",
+                      "sw"
+                    ]
+                  },
+                  {
+                    "name": "Salat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Dressing",
+                    "notices": [
+                      "sl",
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Obst",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,10",
+                  "m": "5,60",
+                  "g": "7,80"
+                }
+              }
+            ]
+          },
+          {
+            "id": "wahl",
+            "display_name": "Wahlessen",
+            "description": "",
+            "opening_hours": {
+              "start": "11:10",
+              "end": "14:00"
+            },
+            "color": "#ffff99",
+            "meals": [
+              {
+                "name": "Bunter Salatteller",
+                "notices": [],
+                "all_notices": [
+                  "gl",
+                  "la",
+                  "lab",
+                  "se"
+                ],
+                "allergens": [
+                  "gl",
+                  "la",
+                  "lab",
+                  "se"
+                ],
+                "dietary": [],
+                "components": [
+                  {
+                    "name": "mit Thymian-Mozzarellastreifen",
+                    "notices": [
+                      "lab",
+                      "la"
+                    ]
+                  },
+                  {
+                    "name": "und Brötchen",
+                    "notices": [
+                      "gl",
+                      "se"
+                    ]
+                  }
+                ],
+                "prices": {
+                  "s": "4,50",
+                  "m": "5,65",
+                  "g": "6,35"
+                }
+              },
+              {
+                "name": "Pizza Salami",
+                "notices": [],
+                "all_notices": [],
+                "allergens": [],
+                "dietary": [
+                  "pork"
+                ],
+                "components": [
+                  {
+                    "name": "oder Pizza vegetarisch",
+                    "notices": []
+                  },
+                  {
+                    "name": "auf Vorbestellung",
+                    "notices": []
+                  },
+                  {
+                    "name": "bis spätestens 10:45 Uhr (06841 1627486)",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "5,10",
+                  "m": "6,25",
+                  "g": "6,95"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2027-01-07",
+        "is_past": false,
+        "counters": [
+          {
+            "id": "menue1",
+            "display_name": "Menü 1",
+            "description": "",
+            "opening_hours": {
+              "start": "11:15",
+              "end": "14:00"
+            },
+            "color": "#ccebff",
+            "meals": [
+              {
+                "name": "Paniertes Schweineschnitzel",
+                "notices": [
+                  "swf",
+                  "gl"
+                ],
+                "all_notices": [
+                  "gl",
+                  "kn",
+                  "sl",
+                  "snf",
+                  "swf"
+                ],
+                "allergens": [
+                  "gl",
+                  "sl",
+                  "snf"
+                ],
+                "dietary": [
+                  "pork"
+                ],
+                "components": [
+                  {
+                    "name": "Paprika-Champignonsauce",
+                    "notices": [
+                      "kn"
+                    ]
+                  },
+                  {
+                    "name": "Pommes Frites/Alternative",
+                    "notices": []
+                  },
+                  {
+                    "name": "Salat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Dressing",
+                    "notices": [
+                      "sl",
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Dessert",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,65",
+                  "m": "6,70",
+                  "g": "9,35"
+                }
+              }
+            ]
+          },
+          {
+            "id": "menue2",
+            "display_name": "Menü 2",
+            "description": "",
+            "opening_hours": {
+              "start": "11:15",
+              "end": "14:00"
+            },
+            "color": "#ccff99",
+            "meals": [
+              {
+                "name": "Thai-Gemüsecurry",
+                "notices": [],
+                "all_notices": [
+                  "kn",
+                  "ma",
+                  "sl",
+                  "snf",
+                  "sw"
+                ],
+                "allergens": [
+                  "ma",
+                  "sl",
+                  "snf",
+                  "sw"
+                ],
+                "dietary": [],
+                "components": [
+                  {
+                    "name": "mit Mandelreis",
+                    "notices": [
+                      "kn",
+                      "sw",
+                      "ma"
+                    ]
+                  },
+                  {
+                    "name": "Salat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Dressing",
+                    "notices": [
+                      "sl",
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Obst",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,10",
+                  "m": "5,60",
+                  "g": "7,80"
+                }
+              }
+            ]
+          },
+          {
+            "id": "wahl",
+            "display_name": "Wahlessen",
+            "description": "",
+            "opening_hours": {
+              "start": "11:10",
+              "end": "14:00"
+            },
+            "color": "#ffff99",
+            "meals": [
+              {
+                "name": "Bunter Salat mit karamellisierten Walnüssen",
+                "notices": [],
+                "all_notices": [
+                  "gl",
+                  "la",
+                  "se",
+                  "wa"
+                ],
+                "allergens": [
+                  "gl",
+                  "la",
+                  "se",
+                  "wa"
+                ],
+                "dietary": [],
+                "components": [
+                  {
+                    "name": "und geriebenem Gouda",
+                    "notices": [
+                      "la",
+                      "wa"
+                    ]
+                  },
+                  {
+                    "name": "Brötchen",
+                    "notices": [
+                      "gl",
+                      "se"
+                    ]
+                  }
+                ],
+                "prices": {
+                  "s": "4,70",
+                  "m": "5,85",
+                  "g": "6,55"
+                }
+              },
+              {
+                "name": "Pizza Salami",
+                "notices": [],
+                "all_notices": [],
+                "allergens": [],
+                "dietary": [
+                  "pork"
+                ],
+                "components": [
+                  {
+                    "name": "oder Pizza vegetarisch",
+                    "notices": []
+                  },
+                  {
+                    "name": "auf Vorbestellung",
+                    "notices": []
+                  },
+                  {
+                    "name": "bis spätestens 10:45 Uhr (06841 1627486)",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "5,10",
+                  "m": "6,25",
+                  "g": "6,95"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2027-01-08",
+        "is_past": false,
+        "counters": [
+          {
+            "id": "menue1",
+            "display_name": "Menü 1",
+            "description": "",
+            "opening_hours": {
+              "start": "11:15",
+              "end": "14:00"
+            },
+            "color": "#ccebff",
+            "meals": [
+              {
+                "name": "Atlantischer Butt",
+                "notices": [
+                  "fi",
+                  "la",
+                  "snf",
+                  "we"
+                ],
+                "all_notices": [
+                  "fi",
+                  "fs",
+                  "la",
+                  "sl",
+                  "snf",
+                  "sw",
+                  "we"
+                ],
+                "allergens": [
+                  "fi",
+                  "la",
+                  "sl",
+                  "snf",
+                  "sw",
+                  "we"
+                ],
+                "dietary": [
+                  "fish"
+                ],
+                "components": [
+                  {
+                    "name": "Kartoffelsalat/Alternative",
+                    "notices": [
+                      "fs",
+                      "snf",
+                      "sw"
+                    ]
+                  },
+                  {
+                    "name": "Kräuterdipp",
+                    "notices": [
+                      "la"
+                    ]
+                  },
+                  {
+                    "name": "Salat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Dressing",
+                    "notices": [
+                      "sl",
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Dessert",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,65",
+                  "m": "6,70",
+                  "g": "9,35"
+                }
+              }
+            ]
+          },
+          {
+            "id": "menue2",
+            "display_name": "Menü 2",
+            "description": "",
+            "opening_hours": {
+              "start": "11:15",
+              "end": "14:00"
+            },
+            "color": "#ccff99",
+            "meals": [
+              {
+                "name": "Linsen-Chili mit frischem Gemüse",
+                "notices": [],
+                "all_notices": [
+                  "kn",
+                  "sl",
+                  "snf",
+                  "sw",
+                  "we"
+                ],
+                "allergens": [
+                  "sl",
+                  "snf",
+                  "sw",
+                  "we"
+                ],
+                "dietary": [],
+                "components": [
+                  {
+                    "name": "rein pflanzlich",
+                    "notices": [
+                      "kn",
+                      "sl",
+                      "sw"
+                    ]
+                  },
+                  {
+                    "name": "Teigwaren",
+                    "notices": [
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Salat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Dressing",
+                    "notices": [
+                      "sl",
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Obst",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,10",
+                  "m": "5,60",
+                  "g": "7,80"
+                }
+              }
+            ]
+          },
+          {
+            "id": "wahl",
+            "display_name": "Wahlessen",
+            "description": "",
+            "opening_hours": {
+              "start": "11:10",
+              "end": "14:00"
+            },
+            "color": "#ffff99",
+            "meals": [
+              {
+                "name": "Bunter Salatteller",
+                "notices": [],
+                "all_notices": [
+                  "gl",
+                  "se"
+                ],
+                "allergens": [
+                  "gl",
+                  "se"
+                ],
+                "dietary": [],
+                "components": [
+                  {
+                    "name": "mit Brötchen",
+                    "notices": [
+                      "gl",
+                      "se"
+                    ]
+                  }
+                ],
+                "prices": {
+                  "s": "4,50",
+                  "m": "5,65",
+                  "g": "6,35"
+                }
+              },
+              {
+                "name": "Pizza Salami",
+                "notices": [],
+                "all_notices": [],
+                "allergens": [],
+                "dietary": [
+                  "pork"
+                ],
+                "components": [
+                  {
+                    "name": "oder Pizza vegetarisch",
+                    "notices": []
+                  },
+                  {
+                    "name": "auf Vorbestellung",
+                    "notices": []
+                  },
+                  {
+                    "name": "bis spätestens 10:45 Uhr (06841 1627486)",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "5,10",
+                  "m": "6,25",
+                  "g": "6,95"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "htwcas": [
+      {
+        "date": "2027-01-04",
+        "is_past": false,
+        "counters": [
+          {
+            "id": "Menü 1",
+            "display_name": "Menü 1",
+            "description": "",
+            "opening_hours": {
+              "start": "11:00",
+              "end": "14:15"
+            },
+            "color": "#7cfc00",
+            "meals": [
+              {
+                "name": "Kassler (Schwein)",
+                "notices": [
+                  "swf"
+                ],
+                "all_notices": [
+                  "fs",
+                  "gv",
+                  "kn",
+                  "la",
+                  "snf",
+                  "su",
+                  "sw",
+                  "swf",
+                  "we"
+                ],
+                "allergens": [
+                  "la",
+                  "snf",
+                  "sw",
+                  "we"
+                ],
+                "dietary": [
+                  "pork"
+                ],
+                "components": [
+                  {
+                    "name": "mit einer Honig-Senfsoße",
+                    "notices": [
+                      "la",
+                      "snf",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "dazu Kartoffel-Wirsing-Pfanne aus dem Ofen gebacken",
+                    "notices": []
+                  },
+                  {
+                    "name": "Blattsalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Joghurtdressing",
+                    "notices": [
+                      "fs",
+                      "gv",
+                      "la",
+                      "snf",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Kräuterdressing",
+                    "notices": [
+                      "su",
+                      "kn",
+                      "snf",
+                      "sw"
+                    ]
+                  },
+                  {
+                    "name": "Tagesdessert",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,60",
+                  "m": "6,70",
+                  "g": "9,35"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Menü$ 2",
+            "display_name": "Menü 2",
+            "description": "",
+            "opening_hours": {
+              "start": "11:00",
+              "end": "14:15"
+            },
+            "color": "#ff47ef",
+            "meals": [
+              {
+                "name": "„rein pflanzlich“:",
+                "notices": [],
+                "all_notices": [
+                  "fs",
+                  "gv",
+                  "kn",
+                  "ks",
+                  "la",
+                  "snf",
+                  "su",
+                  "sw",
+                  "we"
+                ],
+                "allergens": [
+                  "la",
+                  "snf",
+                  "sw",
+                  "we"
+                ],
+                "dietary": [
+                  "vegan",
+                  "vegetarian"
+                ],
+                "components": [
+                  {
+                    "name": "Pasta mit gerösteter Paprikasoße und knusprigen Kichererbsen",
+                    "notices": [
+                      "fs",
+                      "ks",
+                      "kn",
+                      "sw",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Blattsalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Joghurtdressing",
+                    "notices": [
+                      "fs",
+                      "gv",
+                      "la",
+                      "snf",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Kräuterdressing",
+                    "notices": [
+                      "su",
+                      "kn",
+                      "snf",
+                      "sw"
+                    ]
+                  },
+                  {
+                    "name": "Obst",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,10",
+                  "m": "5,60",
+                  "g": "7,80"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Wahlessen",
+            "display_name": "Wahlessen",
+            "description": "",
+            "opening_hours": {
+              "start": "11:00",
+              "end": "14:15"
+            },
+            "color": "#106b0a",
+            "meals": [
+              {
+                "name": "Tagesaktuell",
+                "notices": [],
+                "all_notices": [],
+                "allergens": [],
+                "dietary": [],
+                "components": [],
+                "prices": {}
+              },
+              {
+                "name": "Gebratene Kartoffelgnocchi",
+                "notices": [
+                  "we"
+                ],
+                "all_notices": [
+                  "la",
+                  "we"
+                ],
+                "allergens": [
+                  "la",
+                  "we"
+                ],
+                "dietary": [],
+                "components": [
+                  {
+                    "name": "mit einer Frischkäse-Creme",
+                    "notices": [
+                      "la",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "dazu Rucola",
+                    "notices": []
+                  }
+                ],
+                "prices": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2027-01-05",
+        "is_past": false,
+        "counters": [
+          {
+            "id": "Menü 1",
+            "display_name": "Menü 1",
+            "description": "",
+            "opening_hours": {
+              "start": "11:00",
+              "end": "14:15"
+            },
+            "color": "#7cfc00",
+            "meals": [
+              {
+                "name": "Pasta „Spaghetti“",
+                "notices": [
+                  "we"
+                ],
+                "all_notices": [
+                  "fs",
+                  "gv",
+                  "kn",
+                  "ks",
+                  "la",
+                  "sl",
+                  "snf",
+                  "su",
+                  "sw",
+                  "we"
+                ],
+                "allergens": [
+                  "la",
+                  "sl",
+                  "snf",
+                  "sw",
+                  "we"
+                ],
+                "dietary": [],
+                "components": [
+                  {
+                    "name": "mit Bolognesesoße vom Rind dazu geriebener Käse",
+                    "notices": [
+                      "fs",
+                      "ks",
+                      "kn",
+                      "la",
+                      "sl"
+                    ]
+                  },
+                  {
+                    "name": "Blattsalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Joghurtdressing",
+                    "notices": [
+                      "fs",
+                      "gv",
+                      "la",
+                      "snf",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Kräuterdressing",
+                    "notices": [
+                      "su",
+                      "kn",
+                      "snf",
+                      "sw"
+                    ]
+                  },
+                  {
+                    "name": "Tagesdessert",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,60",
+                  "m": "6,70",
+                  "g": "9,35"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Menü$ 2",
+            "display_name": "Menü 2",
+            "description": "",
+            "opening_hours": {
+              "start": "11:00",
+              "end": "14:15"
+            },
+            "color": "#ff47ef",
+            "meals": [
+              {
+                "name": "„rein pflanzlich“: Gemüse-Paella mit Oliven und Artischocken",
+                "notices": [
+                  "bl",
+                  "al",
+                  "kn",
+                  "sw"
+                ],
+                "all_notices": [
+                  "al",
+                  "bl",
+                  "fs",
+                  "gv",
+                  "kn",
+                  "la",
+                  "snf",
+                  "su",
+                  "sw",
+                  "we"
+                ],
+                "allergens": [
+                  "la",
+                  "snf",
+                  "sw",
+                  "we"
+                ],
+                "dietary": [
+                  "vegan",
+                  "vegetarian",
+                  "alcohol"
+                ],
+                "components": [
+                  {
+                    "name": "Blattsalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Joghurtdressing",
+                    "notices": [
+                      "fs",
+                      "gv",
+                      "la",
+                      "snf",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Kräuterdressing",
+                    "notices": [
+                      "su",
+                      "kn",
+                      "snf",
+                      "sw"
+                    ]
+                  },
+                  {
+                    "name": "Obst",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,10",
+                  "m": "5,60",
+                  "g": "7,80"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Wahlessen",
+            "display_name": "Wahlessen",
+            "description": "",
+            "opening_hours": {
+              "start": "11:00",
+              "end": "14:15"
+            },
+            "color": "#106b0a",
+            "meals": [
+              {
+                "name": "Tagesaktuell",
+                "notices": [],
+                "all_notices": [],
+                "allergens": [],
+                "dietary": [],
+                "components": [],
+                "prices": {}
+              },
+              {
+                "name": "Hähnchenbrustfilet in Tomaten-Sahnesoße mit Hartkäse",
+                "notices": [
+                  "kn",
+                  "la",
+                  "we"
+                ],
+                "all_notices": [
+                  "gf",
+                  "kn",
+                  "la",
+                  "we"
+                ],
+                "allergens": [
+                  "la",
+                  "we"
+                ],
+                "dietary": [
+                  "poultry"
+                ],
+                "components": [
+                  {
+                    "name": "dazu Pasta „Penne“",
+                    "notices": [
+                      "gf",
+                      "we"
+                    ]
+                  }
+                ],
+                "prices": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2027-01-06",
+        "is_past": false,
+        "counters": [
+          {
+            "id": "Menü 1",
+            "display_name": "Menü 1",
+            "description": "",
+            "opening_hours": {
+              "start": "11:00",
+              "end": "14:15"
+            },
+            "color": "#7cfc00",
+            "meals": [
+              {
+                "name": "Curry Wurst vom Rind",
+                "notices": [
+                  "ks",
+                  "ao",
+                  "sm",
+                  "kn",
+                  "sl",
+                  "snf"
+                ],
+                "all_notices": [
+                  "ao",
+                  "ba",
+                  "fs",
+                  "gv",
+                  "kn",
+                  "ks",
+                  "la",
+                  "sl",
+                  "sm",
+                  "snf",
+                  "su",
+                  "sw",
+                  "we"
+                ],
+                "allergens": [
+                  "la",
+                  "sl",
+                  "snf",
+                  "sw",
+                  "we"
+                ],
+                "dietary": [
+                  "beef"
+                ],
+                "components": [
+                  {
+                    "name": "dazu Pommes Frites",
+                    "notices": [
+                      "ba"
+                    ]
+                  },
+                  {
+                    "name": "Blattsalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Joghurtdressing",
+                    "notices": [
+                      "fs",
+                      "gv",
+                      "la",
+                      "snf",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Kräuterdressing",
+                    "notices": [
+                      "su",
+                      "kn",
+                      "snf",
+                      "sw"
+                    ]
+                  },
+                  {
+                    "name": "Tagesdessert",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,60",
+                  "m": "6,70",
+                  "g": "9,35"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Menü$ 2",
+            "display_name": "Menü 2",
+            "description": "",
+            "opening_hours": {
+              "start": "11:00",
+              "end": "14:15"
+            },
+            "color": "#ff47ef",
+            "meals": [
+              {
+                "name": "Chili-Spaghetti mit Rucola und Sonnenblumenkernen",
+                "notices": [
+                  "kn",
+                  "we",
+                  "ma"
+                ],
+                "all_notices": [
+                  "fs",
+                  "gv",
+                  "kn",
+                  "la",
+                  "ma",
+                  "snf",
+                  "su",
+                  "sw",
+                  "we"
+                ],
+                "allergens": [
+                  "la",
+                  "ma",
+                  "snf",
+                  "sw",
+                  "we"
+                ],
+                "dietary": [],
+                "components": [
+                  {
+                    "name": "Blattsalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Joghurtdressing",
+                    "notices": [
+                      "fs",
+                      "gv",
+                      "la",
+                      "snf",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Kräuterdressing",
+                    "notices": [
+                      "su",
+                      "kn",
+                      "snf",
+                      "sw"
+                    ]
+                  },
+                  {
+                    "name": "Obst",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,10",
+                  "m": "5,60",
+                  "g": "7,80"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Wahlessen",
+            "display_name": "Wahlessen",
+            "description": "",
+            "opening_hours": {
+              "start": "11:00",
+              "end": "14:15"
+            },
+            "color": "#106b0a",
+            "meals": [
+              {
+                "name": "Jeden Mittwoch in der Mensa „Löffelzeit“- Suppe oder Eintopf:",
+                "notices": [],
+                "all_notices": [],
+                "allergens": [],
+                "dietary": [],
+                "components": [],
+                "prices": {}
+              },
+              {
+                "name": "Burrito mit Rindfleisch",
+                "notices": [
+                  "ks",
+                  "kn",
+                  "ba",
+                  "la",
+                  "snf",
+                  "we"
+                ],
+                "all_notices": [
+                  "ba",
+                  "kn",
+                  "ks",
+                  "la",
+                  "snf",
+                  "we"
+                ],
+                "allergens": [
+                  "la",
+                  "snf",
+                  "we"
+                ],
+                "dietary": [
+                  "beef"
+                ],
+                "components": [],
+                "prices": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2027-01-07",
+        "is_past": false,
+        "counters": [
+          {
+            "id": "Menü 1",
+            "display_name": "Menü 1",
+            "description": "",
+            "opening_hours": {
+              "start": "11:00",
+              "end": "14:15"
+            },
+            "color": "#7cfc00",
+            "meals": [
+              {
+                "name": "Buntes Putengeschnetzeltes mit Paprika, Champignons und Zucchini",
+                "notices": [
+                  "fs",
+                  "gf",
+                  "la",
+                  "snf",
+                  "we"
+                ],
+                "all_notices": [
+                  "ei",
+                  "fs",
+                  "gf",
+                  "gv",
+                  "kn",
+                  "la",
+                  "snf",
+                  "su",
+                  "sw",
+                  "we"
+                ],
+                "allergens": [
+                  "ei",
+                  "la",
+                  "snf",
+                  "sw",
+                  "we"
+                ],
+                "dietary": [
+                  "poultry"
+                ],
+                "components": [
+                  {
+                    "name": "dazu Kräuter-Spätzle",
+                    "notices": [
+                      "ei",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Blattsalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Joghurtdressing",
+                    "notices": [
+                      "fs",
+                      "gv",
+                      "la",
+                      "snf",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Kräuterdressing",
+                    "notices": [
+                      "su",
+                      "kn",
+                      "snf",
+                      "sw"
+                    ]
+                  },
+                  {
+                    "name": "Tagesdessert",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,60",
+                  "m": "6,70",
+                  "g": "9,35"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Menü$ 2",
+            "display_name": "Menü 2",
+            "description": "",
+            "opening_hours": {
+              "start": "11:00",
+              "end": "14:15"
+            },
+            "color": "#ff47ef",
+            "meals": [
+              {
+                "name": "Kartoffeln aus dem Ofen mit würziger Marinade",
+                "notices": [],
+                "all_notices": [
+                  "fs",
+                  "gv",
+                  "kn",
+                  "la",
+                  "sl",
+                  "snf",
+                  "su",
+                  "sw",
+                  "we"
+                ],
+                "allergens": [
+                  "la",
+                  "sl",
+                  "snf",
+                  "sw",
+                  "we"
+                ],
+                "dietary": [],
+                "components": [
+                  {
+                    "name": "dazu Gemüse in einer Blumenkohl-Currysoße „rein pflanzlich“",
+                    "notices": [
+                      "kn",
+                      "sl",
+                      "snf",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Blattsalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Joghurtdressing",
+                    "notices": [
+                      "fs",
+                      "gv",
+                      "la",
+                      "snf",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Kräuterdressing",
+                    "notices": [
+                      "su",
+                      "kn",
+                      "snf",
+                      "sw"
+                    ]
+                  },
+                  {
+                    "name": "Obst",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,10",
+                  "m": "5,60",
+                  "g": "7,80"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Wahlessen",
+            "display_name": "Wahlessen",
+            "description": "",
+            "opening_hours": {
+              "start": "11:00",
+              "end": "14:15"
+            },
+            "color": "#106b0a",
+            "meals": [
+              {
+                "name": "Tagesaktuell",
+                "notices": [],
+                "all_notices": [],
+                "allergens": [],
+                "dietary": [],
+                "components": [],
+                "prices": {}
+              },
+              {
+                "name": "Grüne Buddha Bowl mit Quinoa, Zucchini, Zuckererbsenschoten, Basilikum und Süßkartoffeln",
+                "notices": [
+                  "sm"
+                ],
+                "all_notices": [
+                  "ei",
+                  "la",
+                  "sm",
+                  "snf",
+                  "su",
+                  "sw",
+                  "wa",
+                  "we"
+                ],
+                "allergens": [
+                  "ei",
+                  "la",
+                  "snf",
+                  "sw",
+                  "wa",
+                  "we"
+                ],
+                "dietary": [],
+                "components": [
+                  {
+                    "name": "mit einem Walnuss-Dressing",
+                    "notices": [
+                      "su",
+                      "sm",
+                      "ei",
+                      "la",
+                      "snf",
+                      "sw",
+                      "we",
+                      "wa"
+                    ]
+                  }
+                ],
+                "prices": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2027-01-08",
+        "is_past": false,
+        "counters": [
+          {
+            "id": "Menü 1",
+            "display_name": "Menü 1",
+            "description": "",
+            "opening_hours": {
+              "start": "11:00",
+              "end": "14:15"
+            },
+            "color": "#7cfc00",
+            "meals": [
+              {
+                "name": "Paniertes Seelachsfilet",
+                "notices": [
+                  "fnf",
+                  "fi",
+                  "we"
+                ],
+                "all_notices": [
+                  "fi",
+                  "fnf",
+                  "fs",
+                  "gv",
+                  "kn",
+                  "la",
+                  "snf",
+                  "su",
+                  "sw",
+                  "we"
+                ],
+                "allergens": [
+                  "fi",
+                  "la",
+                  "snf",
+                  "sw",
+                  "we"
+                ],
+                "dietary": [
+                  "fish"
+                ],
+                "components": [
+                  {
+                    "name": "mit Dill-Creme-Soße",
+                    "notices": [
+                      "la",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "dazu Langkornreis",
+                    "notices": []
+                  },
+                  {
+                    "name": "Blattsalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Joghurtdressing",
+                    "notices": [
+                      "fs",
+                      "gv",
+                      "la",
+                      "snf",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Kräuterdressing",
+                    "notices": [
+                      "su",
+                      "kn",
+                      "snf",
+                      "sw"
+                    ]
+                  },
+                  {
+                    "name": "Tagesdessert",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,60",
+                  "m": "6,70",
+                  "g": "9,35"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Menü$ 2",
+            "display_name": "Menü 2",
+            "description": "",
+            "opening_hours": {
+              "start": "11:00",
+              "end": "14:15"
+            },
+            "color": "#ff47ef",
+            "meals": [
+              {
+                "name": "„rein pflanzlich“: Fein gewürzter Couscous mit frischen Kräutern",
+                "notices": [
+                  "we"
+                ],
+                "all_notices": [
+                  "fs",
+                  "gv",
+                  "kn",
+                  "ks",
+                  "la",
+                  "snf",
+                  "su",
+                  "sw",
+                  "we"
+                ],
+                "allergens": [
+                  "la",
+                  "snf",
+                  "sw",
+                  "we"
+                ],
+                "dietary": [
+                  "vegan",
+                  "vegetarian"
+                ],
+                "components": [
+                  {
+                    "name": "dazu Ratatouillesoße",
+                    "notices": [
+                      "ks",
+                      "kn"
+                    ]
+                  },
+                  {
+                    "name": "Blattsalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Joghurtdressing",
+                    "notices": [
+                      "fs",
+                      "gv",
+                      "la",
+                      "snf",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Kräuterdressing",
+                    "notices": [
+                      "su",
+                      "kn",
+                      "snf",
+                      "sw"
+                    ]
+                  },
+                  {
+                    "name": "Obst",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,10",
+                  "m": "5,60",
+                  "g": "7,80"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Wahlessen",
+            "display_name": "Wahlessen",
+            "description": "",
+            "opening_hours": {
+              "start": "11:00",
+              "end": "14:15"
+            },
+            "color": "#106b0a",
+            "meals": [
+              {
+                "name": "Tagesaktuell",
+                "notices": [],
+                "all_notices": [],
+                "allergens": [],
+                "dietary": [],
+                "components": [],
+                "prices": {}
+              },
+              {
+                "name": "Flammkuchen „Elsässer Art“",
+                "notices": [
+                  "ks",
+                  "ao",
+                  "swf",
+                  "la",
+                  "we"
+                ],
+                "all_notices": [
+                  "ao",
+                  "ks",
+                  "la",
+                  "swf",
+                  "we"
+                ],
+                "allergens": [
+                  "la",
+                  "we"
+                ],
+                "dietary": [
+                  "pork"
+                ],
+                "components": [],
+                "prices": {}
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "b4r1sta": [
+      {
+        "date": "2027-01-04",
+        "is_past": false,
+        "counters": [
+          {
+            "id": "Café B4.r1sta",
+            "display_name": "Café B4.r1sta",
+            "description": "",
+            "opening_hours": {
+              "start": "11:30",
+              "end": "14:00"
+            },
+            "color": "#8000ff",
+            "meals": [
+              {
+                "name": "Chili-Pasta mit Knoblauch",
+                "notices": [
+                  "kn",
+                  "vn",
+                  "we",
+                  "pi"
+                ],
+                "all_notices": [
+                  "kn",
+                  "pi",
+                  "vn",
+                  "we"
+                ],
+                "allergens": [
+                  "pi",
+                  "we"
+                ],
+                "dietary": [
+                  "vegan",
+                  "vegetarian"
+                ],
+                "components": [],
+                "prices": {}
+              }
+            ]
+          },
+          {
+            "id": "Barista Abendessen",
+            "display_name": "Café B4.r1sta (Abendessen)",
+            "description": "",
+            "opening_hours": {
+              "start": "16:00",
+              "end": "18:30"
+            },
+            "color": "#870ac2",
+            "meals": [
+              {
+                "name": "„rein pflanzlich“ Chili sin carne",
+                "notices": [
+                  "kn",
+                  "ve",
+                  "vn"
+                ],
+                "all_notices": [
+                  "fs",
+                  "gv",
+                  "kn",
+                  "ve",
+                  "vn"
+                ],
+                "allergens": [],
+                "dietary": [
+                  "vegan",
+                  "vegetarian"
+                ],
+                "components": [
+                  {
+                    "name": "Nachos",
+                    "notices": [
+                      "fs",
+                      "gv"
+                    ]
+                  }
+                ],
+                "prices": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2027-01-05",
+        "is_past": false,
+        "counters": [
+          {
+            "id": "Café B4.r1sta",
+            "display_name": "Café B4.r1sta",
+            "description": "",
+            "opening_hours": {
+              "start": "11:30",
+              "end": "14:00"
+            },
+            "color": "#8000ff",
+            "meals": [
+              {
+                "name": "Chili sin carne",
+                "notices": [
+                  "kn",
+                  "ve",
+                  "vn"
+                ],
+                "all_notices": [
+                  "fs",
+                  "gv",
+                  "kn",
+                  "ve",
+                  "vn"
+                ],
+                "allergens": [],
+                "dietary": [
+                  "vegan",
+                  "vegetarian"
+                ],
+                "components": [
+                  {
+                    "name": "Nachos",
+                    "notices": [
+                      "fs",
+                      "gv"
+                    ]
+                  }
+                ],
+                "prices": {}
+              }
+            ]
+          },
+          {
+            "id": "Barista Abendessen",
+            "display_name": "Café B4.r1sta (Abendessen)",
+            "description": "",
+            "opening_hours": {
+              "start": "16:00",
+              "end": "18:30"
+            },
+            "color": "#870ac2",
+            "meals": [
+              {
+                "name": "„rein pflanzlich“ Fagottini mit Tomaten-Basilikumfüllung",
+                "notices": [
+                  "kn",
+                  "vn",
+                  "we"
+                ],
+                "all_notices": [
+                  "fs",
+                  "kn",
+                  "la",
+                  "vn",
+                  "we"
+                ],
+                "allergens": [
+                  "la",
+                  "we"
+                ],
+                "dietary": [
+                  "vegan",
+                  "vegetarian"
+                ],
+                "components": [
+                  {
+                    "name": "Gemüse-Tomatensoße",
+                    "notices": [
+                      "fs",
+                      "kn"
+                    ]
+                  },
+                  {
+                    "name": "Geriebener Käse",
+                    "notices": [
+                      "la"
+                    ]
+                  }
+                ],
+                "prices": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2027-01-06",
+        "is_past": false,
+        "counters": [
+          {
+            "id": "Café B4.r1sta",
+            "display_name": "Café B4.r1sta",
+            "description": "",
+            "opening_hours": {
+              "start": "11:30",
+              "end": "14:00"
+            },
+            "color": "#8000ff",
+            "meals": [
+              {
+                "name": "„rein pflanzlich“ Paprika-Pilzgulasch",
+                "notices": [
+                  "kn"
+                ],
+                "all_notices": [
+                  "kn",
+                  "we"
+                ],
+                "allergens": [
+                  "we"
+                ],
+                "dietary": [
+                  "vegan",
+                  "vegetarian"
+                ],
+                "components": [
+                  {
+                    "name": "Bulgur",
+                    "notices": [
+                      "we"
+                    ]
+                  }
+                ],
+                "prices": {}
+              }
+            ]
+          },
+          {
+            "id": "Barista Abendessen",
+            "display_name": "Café B4.r1sta (Abendessen)",
+            "description": "",
+            "opening_hours": {
+              "start": "16:00",
+              "end": "18:30"
+            },
+            "color": "#870ac2",
+            "meals": [
+              {
+                "name": "Gebratener Reis",
+                "notices": [
+                  "ks",
+                  "gv",
+                  "ei",
+                  "so",
+                  "sl",
+                  "snf",
+                  "se",
+                  "we"
+                ],
+                "all_notices": [
+                  "ei",
+                  "gv",
+                  "ks",
+                  "se",
+                  "sl",
+                  "snf",
+                  "so",
+                  "we"
+                ],
+                "allergens": [
+                  "ei",
+                  "se",
+                  "sl",
+                  "snf",
+                  "so",
+                  "we"
+                ],
+                "dietary": [],
+                "components": [],
+                "prices": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2027-01-07",
+        "is_past": false,
+        "counters": [
+          {
+            "id": "Café B4.r1sta",
+            "display_name": "Café B4.r1sta",
+            "description": "",
+            "opening_hours": {
+              "start": "11:30",
+              "end": "14:00"
+            },
+            "color": "#8000ff",
+            "meals": [
+              {
+                "name": "„rein pflanzlich“ Erdnusspfännchen mit Gemüse und Soja",
+                "notices": [
+                  "kn",
+                  "en",
+                  "so",
+                  "we"
+                ],
+                "all_notices": [
+                  "en",
+                  "kn",
+                  "so",
+                  "we"
+                ],
+                "allergens": [
+                  "en",
+                  "so",
+                  "we"
+                ],
+                "dietary": [
+                  "vegan",
+                  "vegetarian"
+                ],
+                "components": [
+                  {
+                    "name": "Basmatireis",
+                    "notices": []
+                  }
+                ],
+                "prices": {}
+              }
+            ]
+          },
+          {
+            "id": "Barista Abendessen",
+            "display_name": "Café B4.r1sta (Abendessen)",
+            "description": "",
+            "opening_hours": {
+              "start": "16:00",
+              "end": "18:30"
+            },
+            "color": "#870ac2",
+            "meals": [
+              {
+                "name": "„rein pflanzlich“ Hausgemachte Kartoffelsuppe",
+                "notices": [
+                  "ao",
+                  "so",
+                  "sl"
+                ],
+                "all_notices": [
+                  "ao",
+                  "ge",
+                  "ro",
+                  "se",
+                  "sl",
+                  "so",
+                  "we"
+                ],
+                "allergens": [
+                  "ge",
+                  "ro",
+                  "se",
+                  "sl",
+                  "so",
+                  "we"
+                ],
+                "dietary": [
+                  "vegan",
+                  "vegetarian"
+                ],
+                "components": [
+                  {
+                    "name": "Tofuwürfel",
+                    "notices": [
+                      "so"
+                    ]
+                  },
+                  {
+                    "name": "Körnerbrötchen",
+                    "notices": [
+                      "se",
+                      "we",
+                      "ro",
+                      "ge"
+                    ]
+                  }
+                ],
+                "prices": {
+                  "s": "4,05",
+                  "m": "5,55",
+                  "g": "6,50"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2027-01-08",
+        "is_past": false,
+        "counters": [
+          {
+            "id": "Café B4.r1sta",
+            "display_name": "Café B4.r1sta",
+            "description": "",
+            "opening_hours": {
+              "start": "11:30",
+              "end": "14:00"
+            },
+            "color": "#8000ff",
+            "meals": [
+              {
+                "name": "„rein pflanzlich“ Rote-Bete-Gnocchi-Pfanne mit Spinat, Tomaten und Walnüssen",
+                "notices": [
+                  "kn",
+                  "we",
+                  "wa"
+                ],
+                "all_notices": [
+                  "kn",
+                  "wa",
+                  "we"
+                ],
+                "allergens": [
+                  "wa",
+                  "we"
+                ],
+                "dietary": [
+                  "vegan",
+                  "vegetarian"
+                ],
+                "components": [],
+                "prices": {}
+              }
+            ]
+          },
+          {
+            "id": "Barista Abendessen",
+            "display_name": "Café B4.r1sta (Abendessen)",
+            "description": "",
+            "opening_hours": {
+              "start": "16:00",
+              "end": "18:30"
+            },
+            "color": "#870ac2",
+            "meals": [
+              {
+                "name": "Spaghetti mit Ragout von roten Linsen und Gemüse",
+                "notices": [
+                  "ao",
+                  "sl",
+                  "we"
+                ],
+                "all_notices": [
+                  "ao",
+                  "la",
+                  "lab",
+                  "sl",
+                  "we"
+                ],
+                "allergens": [
+                  "la",
+                  "lab",
+                  "sl",
+                  "we"
+                ],
+                "dietary": [],
+                "components": [
+                  {
+                    "name": "Hartkäse",
+                    "notices": [
+                      "lab",
+                      "la"
+                    ]
+                  }
+                ],
+                "prices": {}
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "htwgtb": [
+      {
+        "date": "2027-01-04",
+        "is_past": false,
+        "counters": [
+          {
+            "id": "Menü 1",
+            "display_name": "Menü 1",
+            "description": "",
+            "opening_hours": {
+              "start": "11:30",
+              "end": "14:30"
+            },
+            "color": "#d0d269",
+            "meals": [
+              {
+                "name": "Mini Bifteki vom Rind",
+                "notices": [
+                  "azf",
+                  "ei",
+                  "la"
+                ],
+                "all_notices": [
+                  "azf",
+                  "ba",
+                  "ei",
+                  "la",
+                  "sm",
+                  "snf",
+                  "so",
+                  "we"
+                ],
+                "allergens": [
+                  "ei",
+                  "la",
+                  "snf",
+                  "so",
+                  "we"
+                ],
+                "dietary": [
+                  "beef"
+                ],
+                "components": [
+                  {
+                    "name": "Chili-Kräuterdip",
+                    "notices": [
+                      "so",
+                      "la",
+                      "snf",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Pommes Frites",
+                    "notices": [
+                      "ba"
+                    ]
+                  },
+                  {
+                    "name": "Alternativbeilage",
+                    "notices": []
+                  },
+                  {
+                    "name": "Bunter Weißkrautsalat",
+                    "notices": [
+                      "sm",
+                      "ei",
+                      "la",
+                      "snf",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Grieß-Pudding",
+                    "notices": [
+                      "la",
+                      "we"
+                    ]
+                  }
+                ],
+                "prices": {
+                  "s": "3,65",
+                  "m": "6,70",
+                  "g": "9,35"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Menü 2",
+            "display_name": "Menü 2",
+            "description": "",
+            "opening_hours": {
+              "start": "11:30",
+              "end": "14:30"
+            },
+            "color": "#8c8c8c",
+            "meals": [
+              {
+                "name": "Chili-Pasta mit Knoblauch",
+                "notices": [
+                  "kn",
+                  "vn",
+                  "we",
+                  "pi"
+                ],
+                "all_notices": [
+                  "fs",
+                  "kn",
+                  "la",
+                  "pi",
+                  "snf",
+                  "vn",
+                  "we"
+                ],
+                "allergens": [
+                  "la",
+                  "pi",
+                  "snf",
+                  "we"
+                ],
+                "dietary": [
+                  "vegan",
+                  "vegetarian"
+                ],
+                "components": [
+                  {
+                    "name": "Bunt gemischter Blattsalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Klare Salatsoße",
+                    "notices": [
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Weiße Salatsoße",
+                    "notices": [
+                      "fs",
+                      "la",
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Obst",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,10",
+                  "m": "5,60",
+                  "g": "7,80"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2027-01-05",
+        "is_past": false,
+        "counters": [
+          {
+            "id": "Menü 1",
+            "display_name": "Menü 1",
+            "description": "",
+            "opening_hours": {
+              "start": "11:30",
+              "end": "14:30"
+            },
+            "color": "#d0d269",
+            "meals": [
+              {
+                "name": "Hähnchenbrustfilet \" Toscana“",
+                "notices": [
+                  "gf"
+                ],
+                "all_notices": [
+                  "fs",
+                  "gf",
+                  "kn",
+                  "la",
+                  "snf"
+                ],
+                "allergens": [
+                  "la",
+                  "snf"
+                ],
+                "dietary": [
+                  "poultry"
+                ],
+                "components": [
+                  {
+                    "name": "Tomatensoße mit Gemüse",
+                    "notices": [
+                      "kn"
+                    ]
+                  },
+                  {
+                    "name": "Reis",
+                    "notices": []
+                  },
+                  {
+                    "name": "Alternativbeilage",
+                    "notices": []
+                  },
+                  {
+                    "name": "Bunt gemischter Blattsalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Weiße Salatsoße",
+                    "notices": [
+                      "fs",
+                      "la",
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Klare Salatsoße",
+                    "notices": [
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Obst",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,65",
+                  "m": "6,70",
+                  "g": "9,35"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Menü 2",
+            "display_name": "Menü 2",
+            "description": "",
+            "opening_hours": {
+              "start": "11:30",
+              "end": "14:30"
+            },
+            "color": "#8c8c8c",
+            "meals": [
+              {
+                "name": "Chili sin carne",
+                "notices": [
+                  "kn",
+                  "ve",
+                  "vn"
+                ],
+                "all_notices": [
+                  "ei",
+                  "fs",
+                  "gv",
+                  "kn",
+                  "la",
+                  "sm",
+                  "snf",
+                  "ve",
+                  "vn",
+                  "we"
+                ],
+                "allergens": [
+                  "ei",
+                  "la",
+                  "snf",
+                  "we"
+                ],
+                "dietary": [
+                  "vegan",
+                  "vegetarian"
+                ],
+                "components": [
+                  {
+                    "name": "Nachos",
+                    "notices": [
+                      "fs",
+                      "gv"
+                    ]
+                  },
+                  {
+                    "name": "Karottensalat",
+                    "notices": [
+                      "fs",
+                      "sm",
+                      "ve",
+                      "ei",
+                      "la",
+                      "snf",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Sahnepudding",
+                    "notices": [
+                      "ve",
+                      "la"
+                    ]
+                  }
+                ],
+                "prices": {
+                  "s": "3,10",
+                  "m": "5,60",
+                  "g": "7,80"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2027-01-06",
+        "is_past": false,
+        "counters": [
+          {
+            "id": "Menü 1",
+            "display_name": "Menü 1",
+            "description": "",
+            "opening_hours": {
+              "start": "11:30",
+              "end": "14:30"
+            },
+            "color": "#d0d269",
+            "meals": [
+              {
+                "name": "Gebackener Fleischkäse „italienischer Art“",
+                "notices": [
+                  "swf",
+                  "la"
+                ],
+                "all_notices": [
+                  "ba",
+                  "ei",
+                  "fs",
+                  "la",
+                  "sm",
+                  "snf",
+                  "swf",
+                  "we"
+                ],
+                "allergens": [
+                  "ei",
+                  "la",
+                  "snf",
+                  "we"
+                ],
+                "dietary": [
+                  "pork"
+                ],
+                "components": [
+                  {
+                    "name": "Ketchup",
+                    "notices": []
+                  },
+                  {
+                    "name": "Pommes Frites",
+                    "notices": [
+                      "ba"
+                    ]
+                  },
+                  {
+                    "name": "Alternativbeilage",
+                    "notices": []
+                  },
+                  {
+                    "name": "Bohnensalat",
+                    "notices": [
+                      "fs",
+                      "sm",
+                      "ei",
+                      "snf",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Himbeerquark",
+                    "notices": [
+                      "la"
+                    ]
+                  }
+                ],
+                "prices": {
+                  "s": "3,65",
+                  "m": "6,70",
+                  "g": "9,35"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Menü 2",
+            "display_name": "Menü 2",
+            "description": "",
+            "opening_hours": {
+              "start": "11:30",
+              "end": "14:30"
+            },
+            "color": "#8c8c8c",
+            "meals": [
+              {
+                "name": "Punjabi Rajma (Indisches Gericht)",
+                "notices": [
+                  "kn",
+                  "we"
+                ],
+                "all_notices": [
+                  "ao",
+                  "ei",
+                  "fs",
+                  "kn",
+                  "la",
+                  "sm",
+                  "snf",
+                  "we"
+                ],
+                "allergens": [
+                  "ei",
+                  "la",
+                  "snf",
+                  "we"
+                ],
+                "dietary": [],
+                "components": [
+                  {
+                    "name": "Reis",
+                    "notices": []
+                  },
+                  {
+                    "name": "Bunter Rohkostsalat",
+                    "notices": [
+                      "fs",
+                      "sm",
+                      "ei",
+                      "la",
+                      "snf",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Aprikosenkompott",
+                    "notices": [
+                      "ao"
+                    ]
+                  }
+                ],
+                "prices": {
+                  "s": "3,10",
+                  "m": "5,60",
+                  "g": "7,80"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2027-01-07",
+        "is_past": false,
+        "counters": [
+          {
+            "id": "Menü 1",
+            "display_name": "Menü 1",
+            "description": "",
+            "opening_hours": {
+              "start": "11:30",
+              "end": "14:30"
+            },
+            "color": "#d0d269",
+            "meals": [
+              {
+                "name": "Gulasch vom Hähnchen „Gärtnerin Art“",
+                "notices": [
+                  "gf"
+                ],
+                "all_notices": [
+                  "ei",
+                  "fs",
+                  "gf",
+                  "la",
+                  "snf",
+                  "we"
+                ],
+                "allergens": [
+                  "ei",
+                  "la",
+                  "snf",
+                  "we"
+                ],
+                "dietary": [
+                  "poultry"
+                ],
+                "components": [
+                  {
+                    "name": "Spätzle",
+                    "notices": [
+                      "ei",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Alternativbeilage",
+                    "notices": []
+                  },
+                  {
+                    "name": "Bunt gemischter Blattsalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Klare Salatsoße",
+                    "notices": [
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Weiße Salatsoße",
+                    "notices": [
+                      "fs",
+                      "la",
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Obst",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,65",
+                  "m": "6,70",
+                  "g": "9,35"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Menü 2",
+            "display_name": "Menü 2",
+            "description": "",
+            "opening_hours": {
+              "start": "11:30",
+              "end": "14:30"
+            },
+            "color": "#8c8c8c",
+            "meals": [
+              {
+                "name": "„rein pflanzlich“ Gemüse-Paella",
+                "notices": [
+                  "kn",
+                  "vn"
+                ],
+                "all_notices": [
+                  "ei",
+                  "fs",
+                  "kn",
+                  "la",
+                  "sm",
+                  "snf",
+                  "vn",
+                  "we"
+                ],
+                "allergens": [
+                  "ei",
+                  "la",
+                  "snf",
+                  "we"
+                ],
+                "dietary": [
+                  "vegan",
+                  "vegetarian"
+                ],
+                "components": [
+                  {
+                    "name": "Kräuterdip",
+                    "notices": [
+                      "fs",
+                      "sm",
+                      "ei",
+                      "la",
+                      "snf",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Pusztasalat",
+                    "notices": [
+                      "fs",
+                      "sm",
+                      "ei",
+                      "la",
+                      "snf",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Pudding Karamel",
+                    "notices": [
+                      "la"
+                    ]
+                  }
+                ],
+                "prices": {
+                  "s": "3,10",
+                  "m": "5,60",
+                  "g": "7,80"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2027-01-08",
+        "is_past": false,
+        "counters": [
+          {
+            "id": "Menü 1",
+            "display_name": "Menü 1",
+            "description": "",
+            "opening_hours": {
+              "start": "11:30",
+              "end": "14:30"
+            },
+            "color": "#d0d269",
+            "meals": [
+              {
+                "name": "Cevapcici",
+                "notices": [
+                  "swf",
+                  "kn",
+                  "azf",
+                  "ei"
+                ],
+                "all_notices": [
+                  "azf",
+                  "ei",
+                  "kn",
+                  "la",
+                  "swf"
+                ],
+                "allergens": [
+                  "ei",
+                  "la"
+                ],
+                "dietary": [
+                  "pork"
+                ],
+                "components": [
+                  {
+                    "name": "Tzatziki",
+                    "notices": [
+                      "kn",
+                      "la"
+                    ]
+                  },
+                  {
+                    "name": "Reis",
+                    "notices": []
+                  },
+                  {
+                    "name": "Mandarinenquark",
+                    "notices": [
+                      "la"
+                    ]
+                  }
+                ],
+                "prices": {
+                  "s": "3,65",
+                  "m": "6,70",
+                  "g": "9,35"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Menü 2",
+            "display_name": "Menü 2",
+            "description": "",
+            "opening_hours": {
+              "start": "11:30",
+              "end": "14:30"
+            },
+            "color": "#8c8c8c",
+            "meals": [
+              {
+                "name": "Buntes Gemüse in Cremiger Soße mit gebackenem Tofu und Vollkornpasta",
+                "notices": [
+                  "so",
+                  "la",
+                  "we"
+                ],
+                "all_notices": [
+                  "fs",
+                  "la",
+                  "snf",
+                  "so",
+                  "we"
+                ],
+                "allergens": [
+                  "la",
+                  "snf",
+                  "so",
+                  "we"
+                ],
+                "dietary": [],
+                "components": [
+                  {
+                    "name": "Bunt gemischter Blattsalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Klare Salatsoße",
+                    "notices": [
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Weiße Salatsoße",
+                    "notices": [
+                      "fs",
+                      "la",
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Stracciatella-Quark",
+                    "notices": [
+                      "la"
+                    ]
+                  }
+                ],
+                "prices": {
+                  "s": "3,10",
+                  "m": "5,60",
+                  "g": "7,80"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "hbk": [
+      {
+        "date": "2027-01-04",
+        "is_past": false,
+        "counters": [
+          {
+            "id": "Menü 1",
+            "display_name": "Menü 1",
+            "description": "",
+            "opening_hours": {
+              "start": "12:30",
+              "end": "14:30"
+            },
+            "color": "#7fffd4",
+            "meals": [
+              {
+                "name": "„rein pflanzlich“ Hackrolle mit Tomaten-Füllung",
+                "notices": [
+                  "snf",
+                  "we",
+                  "ha"
+                ],
+                "all_notices": [
+                  "ha",
+                  "snf",
+                  "so",
+                  "vn",
+                  "we"
+                ],
+                "allergens": [
+                  "ha",
+                  "snf",
+                  "so",
+                  "we"
+                ],
+                "dietary": [
+                  "vegan",
+                  "vegetarian"
+                ],
+                "components": [
+                  {
+                    "name": "Hausgemachter Kartoffelstampf",
+                    "notices": [
+                      "so"
+                    ]
+                  },
+                  {
+                    "name": "Braune Soße",
+                    "notices": [
+                      "vn"
+                    ]
+                  }
+                ],
+                "prices": {
+                  "s": "3,65",
+                  "m": "6,70",
+                  "g": "9,35"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Menü 2",
+            "display_name": "Menü 2",
+            "description": "",
+            "opening_hours": {
+              "start": "12:30",
+              "end": "14:30"
+            },
+            "color": "#1e90ff",
+            "meals": [
+              {
+                "name": "Chili-Pasta mit Knoblauch",
+                "notices": [
+                  "kn",
+                  "vn",
+                  "we",
+                  "pi"
+                ],
+                "all_notices": [
+                  "fs",
+                  "kn",
+                  "la",
+                  "pi",
+                  "snf",
+                  "vn",
+                  "we"
+                ],
+                "allergens": [
+                  "la",
+                  "pi",
+                  "snf",
+                  "we"
+                ],
+                "dietary": [
+                  "vegan",
+                  "vegetarian"
+                ],
+                "components": [
+                  {
+                    "name": "Bunt gemischter Blattsalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Klare Salatsoße",
+                    "notices": [
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Weiße Salatsoße",
+                    "notices": [
+                      "fs",
+                      "la",
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Obst",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,10",
+                  "m": "5,60",
+                  "g": "7,80"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2027-01-05",
+        "is_past": false,
+        "counters": [
+          {
+            "id": "Menü 1",
+            "display_name": "Menü 1",
+            "description": "",
+            "opening_hours": {
+              "start": "12:30",
+              "end": "14:30"
+            },
+            "color": "#7fffd4",
+            "meals": [
+              {
+                "name": "Chili sin carne",
+                "notices": [
+                  "kn",
+                  "ve",
+                  "vn"
+                ],
+                "all_notices": [
+                  "ei",
+                  "fs",
+                  "gv",
+                  "kn",
+                  "la",
+                  "sm",
+                  "snf",
+                  "ve",
+                  "vn",
+                  "we"
+                ],
+                "allergens": [
+                  "ei",
+                  "la",
+                  "snf",
+                  "we"
+                ],
+                "dietary": [
+                  "vegan",
+                  "vegetarian"
+                ],
+                "components": [
+                  {
+                    "name": "Nachos",
+                    "notices": [
+                      "fs",
+                      "gv"
+                    ]
+                  },
+                  {
+                    "name": "Karottensalat",
+                    "notices": [
+                      "fs",
+                      "sm",
+                      "ve",
+                      "ei",
+                      "la",
+                      "snf",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Sahnepudding",
+                    "notices": [
+                      "ve",
+                      "la"
+                    ]
+                  }
+                ],
+                "prices": {
+                  "s": "3,65",
+                  "m": "6,70",
+                  "g": "9,35"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Menü 2",
+            "display_name": "Menü 2",
+            "description": "",
+            "opening_hours": {
+              "start": "12:30",
+              "end": "14:30"
+            },
+            "color": "#1e90ff",
+            "meals": [
+              {
+                "name": "Pasta„Boccolotti“",
+                "notices": [
+                  "we"
+                ],
+                "all_notices": [
+                  "fs",
+                  "snf",
+                  "we"
+                ],
+                "allergens": [
+                  "snf",
+                  "we"
+                ],
+                "dietary": [],
+                "components": [
+                  {
+                    "name": "Tomatensoße",
+                    "notices": [
+                      "fs"
+                    ]
+                  },
+                  {
+                    "name": "Bunt gemischter Blattsalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Klare Salatsoße",
+                    "notices": [
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Obst",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,65",
+                  "m": "6,70",
+                  "g": "9,35"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2027-01-06",
+        "is_past": false,
+        "counters": [
+          {
+            "id": "Menü 1",
+            "display_name": "Menü 1",
+            "description": "",
+            "opening_hours": {
+              "start": "12:30",
+              "end": "14:30"
+            },
+            "color": "#7fffd4",
+            "meals": [
+              {
+                "name": "„rein pflanzlich“ Paprika-Pilzgulasch",
+                "notices": [
+                  "kn"
+                ],
+                "all_notices": [
+                  "kn",
+                  "snf",
+                  "we"
+                ],
+                "allergens": [
+                  "snf",
+                  "we"
+                ],
+                "dietary": [
+                  "vegan",
+                  "vegetarian"
+                ],
+                "components": [
+                  {
+                    "name": "Bulgur",
+                    "notices": [
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Bunt gemischter Blattsalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Klare Salatsoße",
+                    "notices": [
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Obst",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,65",
+                  "m": "6,70",
+                  "g": "9,35"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Menü 2",
+            "display_name": "Menü 2",
+            "description": "",
+            "opening_hours": {
+              "start": "12:30",
+              "end": "14:30"
+            },
+            "color": "#1e90ff",
+            "meals": [
+              {
+                "name": "Punjabi Rajma (Indisches Gericht)",
+                "notices": [
+                  "kn",
+                  "we"
+                ],
+                "all_notices": [
+                  "fs",
+                  "kn",
+                  "la",
+                  "snf",
+                  "we"
+                ],
+                "allergens": [
+                  "la",
+                  "snf",
+                  "we"
+                ],
+                "dietary": [],
+                "components": [
+                  {
+                    "name": "Reis",
+                    "notices": []
+                  },
+                  {
+                    "name": "Bunt gemischter Blattsalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Klare Salatsoße",
+                    "notices": [
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Weiße Salatsoße",
+                    "notices": [
+                      "fs",
+                      "la",
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Obst",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,10",
+                  "m": "5,60",
+                  "g": "7,80"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2027-01-07",
+        "is_past": false,
+        "counters": [
+          {
+            "id": "Menü 1",
+            "display_name": "Menü 1",
+            "description": "",
+            "opening_hours": {
+              "start": "12:30",
+              "end": "14:30"
+            },
+            "color": "#7fffd4",
+            "meals": [
+              {
+                "name": "„rein pflanzlich“ Erdnusspfännchen mit Gemüse und Soja",
+                "notices": [
+                  "kn",
+                  "en",
+                  "so",
+                  "we"
+                ],
+                "all_notices": [
+                  "en",
+                  "kn",
+                  "snf",
+                  "so",
+                  "we"
+                ],
+                "allergens": [
+                  "en",
+                  "snf",
+                  "so",
+                  "we"
+                ],
+                "dietary": [
+                  "vegan",
+                  "vegetarian"
+                ],
+                "components": [
+                  {
+                    "name": "Basmatireis",
+                    "notices": []
+                  },
+                  {
+                    "name": "Bunt gemischter Blattsalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Klare Salatsoße",
+                    "notices": [
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Obst",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,65",
+                  "m": "6,70",
+                  "g": "9,35"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Menü 2",
+            "display_name": "Menü 2",
+            "description": "",
+            "opening_hours": {
+              "start": "12:30",
+              "end": "14:30"
+            },
+            "color": "#1e90ff",
+            "meals": [
+              {
+                "name": "„rein pflanzlich“ Gemüse-Paella",
+                "notices": [
+                  "kn",
+                  "vn"
+                ],
+                "all_notices": [
+                  "ei",
+                  "fs",
+                  "kn",
+                  "la",
+                  "sm",
+                  "snf",
+                  "vn",
+                  "we"
+                ],
+                "allergens": [
+                  "ei",
+                  "la",
+                  "snf",
+                  "we"
+                ],
+                "dietary": [
+                  "vegan",
+                  "vegetarian"
+                ],
+                "components": [
+                  {
+                    "name": "Kräuterdip",
+                    "notices": [
+                      "fs",
+                      "sm",
+                      "ei",
+                      "la",
+                      "snf",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Pusztasalat",
+                    "notices": [
+                      "fs",
+                      "sm",
+                      "ei",
+                      "la",
+                      "snf",
+                      "we"
+                    ]
+                  },
+                  {
+                    "name": "Pudding Karamel",
+                    "notices": [
+                      "la"
+                    ]
+                  }
+                ],
+                "prices": {
+                  "s": "3,10",
+                  "m": "5,60",
+                  "g": "7,80"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2027-01-08",
+        "is_past": false,
+        "counters": [
+          {
+            "id": "Menü 1",
+            "display_name": "Menü 1",
+            "description": "",
+            "opening_hours": {
+              "start": "12:30",
+              "end": "14:30"
+            },
+            "color": "#7fffd4",
+            "meals": [
+              {
+                "name": "„rein pflanzlich“ Rote-Bete-Gnocchi-Pfanne mit Spinat, Tomaten und Walnüssen",
+                "notices": [
+                  "kn",
+                  "we",
+                  "wa"
+                ],
+                "all_notices": [
+                  "kn",
+                  "snf",
+                  "wa",
+                  "we"
+                ],
+                "allergens": [
+                  "snf",
+                  "wa",
+                  "we"
+                ],
+                "dietary": [
+                  "vegan",
+                  "vegetarian"
+                ],
+                "components": [
+                  {
+                    "name": "Bunt gemischter Blattsalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Klare Salatsoße",
+                    "notices": [
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Obst",
+                    "notices": []
+                  }
+                ],
+                "prices": {
+                  "s": "3,65",
+                  "m": "6,70",
+                  "g": "9,35"
+                }
+              }
+            ]
+          },
+          {
+            "id": "Menü 2",
+            "display_name": "Menü 2",
+            "description": "",
+            "opening_hours": {
+              "start": "12:30",
+              "end": "14:30"
+            },
+            "color": "#1e90ff",
+            "meals": [
+              {
+                "name": "Buntes Gemüse in Cremiger Soße mit gebackenem Tofu und Vollkornpasta",
+                "notices": [
+                  "so",
+                  "la",
+                  "we"
+                ],
+                "all_notices": [
+                  "fs",
+                  "la",
+                  "snf",
+                  "so",
+                  "we"
+                ],
+                "allergens": [
+                  "la",
+                  "snf",
+                  "so",
+                  "we"
+                ],
+                "dietary": [],
+                "components": [
+                  {
+                    "name": "Bunt gemischter Blattsalat",
+                    "notices": []
+                  },
+                  {
+                    "name": "Klare Salatsoße",
+                    "notices": [
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Weiße Salatsoße",
+                    "notices": [
+                      "fs",
+                      "la",
+                      "snf"
+                    ]
+                  },
+                  {
+                    "name": "Stracciatella-Quark",
+                    "notices": [
+                      "la"
+                    ]
+                  }
+                ],
+                "prices": {
+                  "s": "3,10",
+                  "m": "5,60",
+                  "g": "7,80"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mensagarten": [],
+    "musiksb": []
+  }
+}

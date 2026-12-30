@@ -1,0 +1,21 @@
+{
+  "name": "MensaarLecker — Saarland Mensa Companion",
+  "short_name": "MensaarLecker",
+  "description": "Live Saarland University & HTW Saar Mensa menus, allergen filters, student prices, and French Fries analytics.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f5f1",
+  "theme_color": "#003C71",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "src/uds_spirit.jpg",
+      "sizes": "225x225",
+      "type": "image/jpeg"
+    }
+  ]
+}
